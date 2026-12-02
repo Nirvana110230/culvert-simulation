@@ -1,0 +1,196 @@
+{
+  "date_local": "2026-12-02",
+  "timezone": "Asia/Shanghai",
+  "scene": "real-short",
+  "truth_used": "evaluation_only",
+  "p1": "076411d4aae7a640e225b3b59b3da32dc0255d14",
+  "nav2_humble": "1.1.20",
+  "gtsam": "4.3a1",
+  "small_gicp": "1.0.1",
+  "S2_1": {
+    "decision": "CONDITIONAL GO",
+    "short_survey": {
+      "keyframes": 34,
+      "auto_loop_accepted": 2,
+      "independent_truth": {
+        "p1": {
+          "position_rmse_m": 0.03420965214134152,
+          "longitudinal_lateral_vertical_rmse_m": [
+            0.017790352159529368,
+            0.02198765092301986,
+            0.019244398576181734
+          ],
+          "attitude_rmse_deg": 0.4231850855862703,
+          "position_p95_m": 0.051874921745066166,
+          "closure_error_xyz_m": [
+            0.01197978578065051,
+            0.0008876589860171702,
+            -0.003998481696038114
+          ],
+          "closure_error_m": 0.012660610636903932,
+          "trajectory_grade_percent": 0.677531916072164
+        },
+        "loop": {
+          "position_rmse_m": 0.02940628827480471,
+          "longitudinal_lateral_vertical_rmse_m": [
+            0.016243785215039764,
+            0.019138651279048863,
+            0.015316045808482486
+          ],
+          "attitude_rmse_deg": 0.3489635465355394,
+          "position_p95_m": 0.04270466211204661,
+          "closure_error_xyz_m": [
+            0.02088647884670003,
+            -0.0013022616194496364,
+            -0.00833202969603819
+          ],
+          "closure_error_m": 0.022524733134818748,
+          "trajectory_grade_percent": 0.6464017035441835
+        },
+        "structure": {
+          "position_rmse_m": 0.033603972938040946,
+          "longitudinal_lateral_vertical_rmse_m": [
+            0.01627412605595974,
+            0.01680118372731272,
+            0.024126749546849485
+          ],
+          "attitude_rmse_deg": 0.2798301106035707,
+          "position_p95_m": 0.052328827573244495,
+          "closure_error_xyz_m": [
+            0.02122915941842507,
+            -0.0015607788104097312,
+            -0.00808520069603813
+          ],
+          "closure_error_m": 0.022770237381352556,
+          "trajectory_grade_percent": 0.7922534218166435
+        }
+      }
+    },
+    "long_survey": {
+      "map_released": false,
+      "max_truth_x_m": 98.14,
+      "keyframes": 231,
+      "auto_loop_accepted": 0,
+      "independent_truth": {
+        "p1": {
+          "position_rmse_m": 18.371143976250153,
+          "longitudinal_lateral_vertical_rmse_m": [
+            18.36202660187888,
+            0.4421114941617951,
+            0.3734266925846221
+          ],
+          "attitude_rmse_deg": 1.4231216992099138,
+          "position_p95_m": 68.92605470956511,
+          "closure_error_xyz_m": [
+            69.6288462416702,
+            -0.563496808627143,
+            0.4287630153039619
+          ],
+          "closure_error_m": 69.63244642638068,
+          "trajectory_grade_percent": 0.1748704055878903
+        },
+        "loop": {
+          "position_rmse_m": 18.371143976250153,
+          "longitudinal_lateral_vertical_rmse_m": [
+            18.36202660187888,
+            0.4421114941617951,
+            0.3734266925846221
+          ],
+          "attitude_rmse_deg": 1.4231216992099138,
+          "position_p95_m": 68.92605470956511,
+          "closure_error_xyz_m": [
+            69.6288462416702,
+            -0.563496808627143,
+            0.4287630153039619
+          ],
+          "closure_error_m": 69.63244642638068,
+          "trajectory_grade_percent": 0.1748704055878903
+        },
+        "structure": {
+          "position_rmse_m": 18.36757544816887,
+          "longitudinal_lateral_vertical_rmse_m": [
+            18.35999600381774,
+            0.45165858298029743,
+            0.27272533507715474
+          ],
+          "attitude_rmse_deg": 1.182071906917387,
+          "position_p95_m": 68.91765280329204,
+          "closure_error_xyz_m": [
+            69.62217870556798,
+            -0.5092765372414854,
+            0.13465977630396186
+          ],
+          "closure_error_m": 69.62417154664594,
+          "trajectory_grade_percent": 0.37645330346778544
+        }
+      }
+    }
+  },
+  "S2_2": {
+    "decision": "CONDITIONAL GO",
+    "entrance_matches": 121,
+    "entrance_accepted": 0,
+    "junction_matches": 128,
+    "junction_accepted": 116,
+    "junction_first_lock_sim_s": 5.48,
+    "junction_update_hz": 3.002610966057441,
+    "junction_trusted_availability": 0.8727450024378351,
+    "junction_truth": {
+      "samples": 113,
+      "position_rmse_m": 0.05882140234739077,
+      "longitudinal_lateral_vertical_rmse_m": [
+        0.04716111888514013,
+        0.014782514524508017,
+        0.031894568565008316
+      ],
+      "attitude_rmse_deg": 0.7487008260827843,
+      "max_position_error_m": 0.11125133928741403,
+      "max_successive_error_step_m": 0.08329178759832503
+    }
+  },
+  "S2_3": {
+    "decision": "CONDITIONAL GO",
+    "short_route_completed": true,
+    "explicit_resume": true,
+    "forward_m": 1.15,
+    "reverse_m": 1.15,
+    "rtf": 0.9340504930215104,
+    "truth_position_rmse_m": 0.017994126604460408,
+    "lateral_truth_tracking_rmse_m": 0.006321172991865145,
+    "eligible_fraction": 0.8241475684740078,
+    "fault_observations": [
+      {
+        "inject": "gazebo_pause",
+        "moving_before": true,
+        "disarmed_reason": "localization_state",
+        "time_from_injection_request_to_observed_zero_s": 0.4538,
+        "final_state": "BLOCKED",
+        "final_reason": "route_deviation",
+        "resumed": true
+      },
+      {
+        "inject": "p1_output_interrupt",
+        "moving_before": true,
+        "disarmed_reason": "localization_state",
+        "time_from_injection_request_to_observed_zero_s": 0.177,
+        "final_state": "BLOCKED",
+        "final_reason": "localization_state",
+        "resumed": null
+      },
+      {
+        "inject": "nav2_velocity_timeout",
+        "moving_before": true,
+        "disarmed_reason": "cmd_timeout",
+        "time_from_injection_request_to_observed_zero_s": 0.3158,
+        "final_state": "BLOCKED",
+        "final_reason": "cmd_timeout",
+        "resumed": null
+      }
+    ]
+  },
+  "S2_4": {
+    "decision": "NO-GO",
+    "full_mission_executed": false,
+    "full_branch_and_turn_verified": false
+  }
+}

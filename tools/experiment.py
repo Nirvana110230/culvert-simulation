@@ -339,10 +339,20 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('out', type=Path)
     parser.add_argument('--motion', choices=MOTIONS, default='control')
+    parser.add_argument('--motion-file', type=Path)
     parser.add_argument('--wall-cap', type=float, default=150)
     parser.add_argument('--keyboard', action='store_true')
     options = parser.parse_args()
-    if options.keyboard and options.motion != 'control':
+    motion = MOTIONS[options.motion]
+    if options.motion_file:
+        motion = json.loads(options.motion_file.read_text())
+        if not isinstance(motion, list) or not motion or any(
+            not isinstance(row, list) or len(row) != 4 or not isinstance(row[0], str)
+            or not all(isinstance(value, (int, float)) and math.isfinite(value) for value in row[1:])
+            or row[1] <= 0 for row in motion
+        ):
+            parser.error('motion file expects non-empty [name, seconds, linear_x, angular_z] rows')
+    if options.keyboard and (options.motion != 'control' or options.motion_file):
         parser.error('--keyboard requires --motion control')
     options.out.mkdir(parents=True, exist_ok=False)
     rclpy.init()
@@ -358,7 +368,7 @@ def main():
                 raise TimeoutError('Gazebo /clock and bridge command input did not become ready')
             rclpy.spin_once(recorder.node, timeout_sec=.25)
         recorder.collect = True
-        for name, duration, v, w in MOTIONS[options.motion]:
+        for name, duration, v, w in motion:
             recorder.phase = name
             begin = recorder.clock
             command_time = 0

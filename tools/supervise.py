@@ -141,10 +141,23 @@ def serve(run):
                 viewer('gazebo')
             if args['rviz']:
                 viewer('rviz')
+            watched = ['bridge', 'gazebo']
             if args['p1']:
                 viewer('p1')
+                if os.environ.get('S2_SIM_TIME') == '1':
+                    watched.append('p1')
+            if args.get('s2_prior'):
+                launch('localization', ['bash', str(ROOT/'tools/s2/revisit.sh'), str(run),
+                                        args['s2_prior'], str(args['s2_entry_m']),
+                                        str(args['s2_seed_y_m']), str(args['s2_seed_yaw_deg'])])
+                watched.append('localization')
+            if args.get('s2_navigation'):
+                launch('navigation', ['bash', str(ROOT/'tools/s2/navigation.sh'), str(run),
+                                      args['s2_route'] or str(Path(args['s2_prior'])/'route'),
+                                      args['s2_prior']])
+                watched.append('navigation')
             while running:
-                if any(proc[name].poll() is not None for name in ('bridge', 'gazebo')):
+                if any(proc[name].poll() is not None for name in watched):
                     print({name: p.poll() for name, p in proc.items()}, flush=True)
                     return 1
                 try:
@@ -208,6 +221,13 @@ def main():
     run.add_argument('--egl', action='store_true')
     run.add_argument('--rviz', action='store_true')
     run.add_argument('--p1', action='store_true')
+    if os.environ.get('S2_SIM_TIME') == '1':
+        run.add_argument('--s2-prior', help='path to a completed S2.1 optimization directory')
+        run.add_argument('--s2-navigation', action='store_true')
+        run.add_argument('--s2-route', help='explicit directory for a validated route variant')
+        run.add_argument('--s2-entry-m', type=float, default=0.0)
+        run.add_argument('--s2-seed-y-m', type=float, default=-0.08)
+        run.add_argument('--s2-seed-yaw-deg', type=float, default=5.0)
     run.add_argument('--foreground', action='store_true')
     commands.add_parser('stop')
     commands.add_parser('status')
@@ -216,6 +236,8 @@ def main():
     serve_parser.add_argument('run', type=Path)
     serve_parser.add_argument('lock', type=int)
     args = parser.parse_args()
+    if getattr(args, 's2_navigation', False) and not args.s2_prior:
+        parser.error('--s2-navigation requires --s2-prior')
     try:
         if args.command == 'start':
             return start(args)

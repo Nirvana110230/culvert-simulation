@@ -45,11 +45,25 @@ case "${1:-}" in
       export LD_LIBRARY_PATH="$p1_workspace/install/lib:${LD_LIBRARY_PATH:-}"
     fi
     set -u
+    if [[ ${S2_SIM_TIME:-0} == 1 && ! -e "$run/p1" ]]; then
+      mkdir -p "$run/frontend/${run##*/}"
+      ln -s "frontend/${run##*/}" "$run/p1"
+    fi
     mkdir -p "$run/p1/Log/"{pcd,result,colmap}
     python3 "$S1_ROOT/tools/p1_params.py" config "$run/resolved.json" "$run/p1/p1.yaml"
     python3 "$S1_ROOT/tools/wait_imu.py" "$run/p1/startup_gate.json"
     cd "$run/p1"
     unset FAST_LIVO2_OFFLINE_BAG
+    if [[ ${S2_SIM_TIME:-0} == 1 ]]; then
+      export FAST_LIVO2_SESSION_ID="${run##*/}"
+      export FAST_LIVO2_GRAVITY_DIR="$(pwd -P)"
+      export FAST_LIVO2_CONFIG_SHA256="$(sha256sum "$run/p1/p1.yaml" | cut -d' ' -f1)"
+      export FAST_LIVO2_ALGORITHM_SHA256="$(cut -d' ' -f1 "$p1_workspace/binary.sha256")"
+      if [[ ${S2_SAVE_KEYFRAMES:-1} == 1 ]]; then
+        export FAST_LIVO_KEYFRAMES="$run/p1/keyframes"
+        export FAST_LIVO_DIAGNOSTICS_DIR="$run/p1/diagnostics"
+      fi
+    fi
     export OMP_NUM_THREADS="${S1_P1_THREADS:-3}"
     exec "$p1_workspace/install/lib/fast_livo/fastlivo_mapping" --ros-args \
       --params-file "$run/p1/p1.yaml" \

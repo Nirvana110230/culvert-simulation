@@ -3,7 +3,10 @@ S1_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
 export S1_ROOT
 export S1_WORK="${S1_WORK:-$HOME/culvert-s1}"
 export ROS_DOMAIN_ID=86 ROS_LOCALHOST_ONLY=1
-export GZ_PARTITION="culvert_s1_86_$(id -u)" GZ_IP=127.0.0.1
+if [[ ${S2_SIM_TIME:-0} == 1 ]]; then
+  export ROS_DOMAIN_ID=87
+fi
+export GZ_PARTITION="culvert_s1_${ROS_DOMAIN_ID}_$(id -u)" GZ_IP=127.0.0.1
 export QT_QPA_PLATFORM="${QT_QPA_PLATFORM:-xcb}"
 if [[ -e /dev/dxg ]]; then
   export MESA_D3D12_DEFAULT_ADAPTER_NAME="${MESA_D3D12_DEFAULT_ADAPTER_NAME:-NVIDIA}"
