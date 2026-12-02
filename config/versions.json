@@ -1,0 +1,54 @@
+{
+  "project_sources": {
+    "p1": {
+      "repository": "Nirvana110230/culvert-fast-livo2",
+      "commit": "076411d4aae7a640e225b3b59b3da32dc0255d14"
+    },
+    "field_round_5": {
+      "repository": "Nirvana110230/culvert-navigation",
+      "commit": "f5327764b36e9d350f1208792dcf91078b169191"
+    },
+    "continuous_localization": {
+      "repository": "Nirvana110230/culvert-navigation",
+      "commit": "22c96a4aea4a642287a26c537d1ef5b35fa5446b"
+    },
+    "route_navigation": {
+      "repository": "Nirvana110230/culvert-navigation",
+      "commit": "2fb25f7ebd06686d62b2aab2a78f3b18fe06d4cc"
+    },
+    "integration": {
+      "repository": "Nirvana110230/culvert-inspection-robot",
+      "commit": "308c3459090565ce5f75c88c6460bfcd2829a10b"
+    },
+    "wheel_firmware": {
+      "repository": "Nirvana110230/culvert-wheel-firmware",
+      "commit": "3f451e24dc33f046e5c389608a31a6151c5eed17"
+    }
+  },
+  "references": {
+    "mathaimp": {
+      "repository": "mathaimp/livox_gz_sim",
+      "commit": "3f06f1ac4d3f6854f7275ca9aa097484791a1abd",
+      "license": "MIT plus separate Livox pattern notice",
+      "stack": "Jazzy/Harmonic"
+    },
+    "ikunio": {
+      "repository": "Ikunio/Lidar_nav2_ws",
+      "commit": "a383f3667513eecad42defb5947233f1d0649ac3",
+      "license": "MIT",
+      "stack": "Humble/Fortress"
+    },
+    "lihanchen": {
+      "repository": "LihanChen2004/livox_laser_simulation_ros2",
+      "commit": "cee09dc9eea6e0a9822735bbc98c925441bbb019",
+      "license": "MIT",
+      "stack": "Foxy/Humble/Classic"
+    },
+    "pugdevgit": {
+      "repository": "pugdevgit/fast-livo2-ros2",
+      "commit": "90038d1457a139610ba89170e202fc541d0b05fc",
+      "license": "repository metadata unspecified",
+      "stack": "Humble/Harmonic/PX4"
+    }
+  }
+}

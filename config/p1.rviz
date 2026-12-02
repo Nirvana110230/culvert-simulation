@@ -1,0 +1,49 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Grid
+      Alpha: 0.4
+      Cell Size: 0.5
+      Reference Frame: <Fixed Frame>
+      Value: true
+    - Class: rviz_default_plugins/PointCloud2
+      Name: P1 coloured map
+      Topic:
+        Value: /s1/p1/cloud
+        Reliability Policy: Reliable
+      Color Transformer: RGB8
+      Decay Time: 40
+      Style: Flat Squares
+      Size (m): 0.025
+      Value: true
+    - Class: rviz_default_plugins/Path
+      Name: P1 estimate
+      Topic:
+        Value: /s1/p1/path
+        Reliability Policy: Reliable
+      Color: 255; 222; 75
+      Line Style: Billboards
+      Line Width: 0.035
+      Value: true
+  Enabled: true
+  Global Options:
+    Background Color: 24; 27; 34
+    Fixed Frame: camera_init
+    Frame Rate: 25
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 5.4
+      Focal Point: {X: 0.6, Y: 0, Z: 0.2}
+      Pitch: 0.84
+      Yaw: 2.1
+Window Geometry:
+  Height: 820
+  Width: 1250

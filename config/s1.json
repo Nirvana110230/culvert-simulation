@@ -1,0 +1,144 @@
+{
+  "channel_prefix": "/s1",
+  "robot": {
+    "length": 0.8,
+    "width": 0.6,
+    "height": 0.67,
+    "mass": 65,
+    "track_width": 0.11,
+    "friction": 0.85,
+    "steering_efficiency": 0.72,
+    "maximum_speed": 0.45,
+    "maximum_yaw_rate": 0.8
+  },
+  "lidar": {
+    "base_position": [
+      0.22,
+      0,
+      0.68
+    ],
+    "pitch_deg": 21.3,
+    "min_range": 0.1,
+    "max_range": 40,
+    "vertical_min_deg": -7,
+    "vertical_max_deg": 52,
+    "noise_m": 0.015,
+    "drop_probability": 0.005,
+    "R_IL": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "T_IL": [
+      -0.011,
+      -0.02329,
+      0.04412
+    ],
+    "R_CL": [
+      -0.010020297203748349,
+      -0.9998641757830284,
+      0.013085244731187556,
+      0.3631629997011949,
+      -0.015831249198199115,
+      -0.9315911158855339,
+      0.9316717390218398,
+      -0.0045827431251422995,
+      0.3632723071931998
+    ],
+    "T_CL": [
+      0.005266584459228521,
+      -0.09118587453180663,
+      0.00029624756364787785
+    ]
+  },
+  "imu": {
+    "rate": 200,
+    "acc_noise": 0.015,
+    "gyro_noise": 0.0014,
+    "acc_bias": 0.02,
+    "gyro_bias": 0.001,
+    "acc_walk": 0.0003,
+    "gyro_walk": 0.00004
+  },
+  "camera": {
+    "width": 1280,
+    "height": 1024,
+    "fx": 1297.754900243953,
+    "fy": 1299.166933102416,
+    "cx": 655.3979063879893,
+    "cy": 501.2026449669307,
+    "gain": 1,
+    "noise": 0.7,
+    "rate": 10
+  },
+  "profiles": {
+    "standard": {
+      "scale": 1,
+      "h_samples": 600,
+      "v_samples": 40,
+      "subframes": 5,
+      "points_per_sec": 200000
+    },
+    "low": {
+      "scale": 0.5,
+      "h_samples": 360,
+      "v_samples": 25,
+      "subframes": 2,
+      "points_per_sec": 60000
+    }
+  },
+  "worlds": {
+    "01": {
+      "length": 20,
+      "width": 2,
+      "height": 2.05,
+      "ambient": 0.58,
+      "features": true,
+      "texture_density": 32,
+      "spawn": [
+        1.25,
+        0,
+        0.008,
+        0
+      ],
+      "obstacles": [],
+      "branches": []
+    },
+    "03": {
+      "length": 24,
+      "width": 2,
+      "height": 2.05,
+      "ambient": 0.48,
+      "features": true,
+      "texture_density": 25,
+      "spawn": [
+        1.25,
+        0,
+        0.008,
+        0
+      ],
+      "obstacles": [],
+      "branches": [
+        {
+          "x": 7,
+          "side": 1,
+          "width": 0.8,
+          "length": 12
+        },
+        {
+          "x": 15,
+          "side": -1,
+          "width": 0.8,
+          "length": 15,
+          "turn": 0.9
+        }
+      ]
+    }
+  }
+}

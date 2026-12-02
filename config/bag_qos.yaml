@@ -1,0 +1,25 @@
+/clock:
+  reliability: best_effort
+  history: keep_last
+  depth: 200
+/s1/imu:
+  reliability: reliable
+  history: keep_last
+  depth: 1000
+/s1/livox/custom:
+  reliability: reliable
+  history: keep_last
+  depth: 30
+/s1/camera/image:
+  reliability: reliable
+  history: keep_last
+  depth: 30
+/s1/camera/camera_info:
+  reliability: reliable
+  history: keep_last
+  depth: 30
+/tf_static:
+  durability: transient_local
+  reliability: reliable
+  history: keep_last
+  depth: 10

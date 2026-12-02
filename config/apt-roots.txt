@@ -1,0 +1,4 @@
+gz-harmonic=1.0.0-1~jammy
+libgz-sim8=8.15.0-1~jammy
+libgz-rendering8-ogre2=8.3.0-1~jammy
+ros-humble-ros-gzharmonic=0.244.12-3jammy

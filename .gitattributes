@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.ps1 text eol=crlf
+src/livox_ros_driver2/LICENSE.txt -text whitespace=-blank-at-eol
+src/livox_ros_driver2/msg/*.msg -text whitespace=-blank-at-eof

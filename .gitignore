@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+build/
+install/
+log/
+runs/
+.runtime/
+*.db3
+*.mcap
+*.pcd
+*.bag
+*.vhdx
+*.tar*
+.env
