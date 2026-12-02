@@ -35,6 +35,20 @@ class InspectionTest(unittest.TestCase):
         self.assertAlmostEqual(ptz_target('L_wall',(5,0,0),self.scene,self.cfg)[0],math.pi/2)
         self.assertAlmostEqual(ptz_target('R_wall',(5,0,math.pi),self.scene,self.cfg)[0],math.pi/2)
 
+    def test_representative_survey_turns_only_in_main_and_returns_forward(self):
+        override = json.loads((ROOT/'config/s2/main_survey.json').read_text())
+        route = plan('representative',self.resolved,self.cfg | override)
+        self.assertEqual([s.name for s in route if s.mode=='drive' and s.speed<0],['branch_reverse'])
+        self.assertEqual([s.name for s in route if s.mode=='turn'],
+                         ['align_in_main','rejoin_in_main','terminal_turn'])
+        names = [s.name for s in route]
+        self.assertLess(names.index('main_to_turn_stop'),names.index('terminal_turn'))
+        self.assertLess(names.index('terminal_turn_settle'),names.index('main_return'))
+        for stage in route:
+            if stage.mode=='drive' and stage.name.startswith(('return_', 'main_return')):
+                self.assertGreater(stage.speed,0)
+                self.assertAlmostEqual(stage.axis,math.pi)
+
     def test_nominal_route_and_right_branch(self):
         for side in (1,-1):
             self.branch['side']=side

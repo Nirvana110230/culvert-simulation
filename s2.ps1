@@ -1,7 +1,7 @@
 param(
   [string]$Distro = 'Ubuntu-22.04',
   [string]$LinuxUser = 'nirvana',
-  [Parameter(Mandatory = $true)][ValidateSet('prepare','build','start','experiment','trial','route','optimize','status','view','stop','collect')][string]$Action,
+  [Parameter(Mandatory = $true)][ValidateSet('prepare','build','start','experiment','survey','trial','route','optimize','freeze','status','view','stop','collect')][string]$Action,
   [Parameter(ValueFromRemainingArguments=$true)][string[]]$Options
 )
 $ErrorActionPreference = 'Stop'

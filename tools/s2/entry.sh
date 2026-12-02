@@ -11,14 +11,32 @@ case "$action" in
   stop) exec bash "$root/stop.sh" "$@" ;;
   status) exec bash "$root/status.sh" "$@" ;;
   view) exec bash "$root/view.sh" "$@" ;;
-  experiment)
+  experiment|survey)
     run=$(cat "$S1_WORK/latest.txt")
-    python3 - "$run/options.json" <<'PY'
+    python3 - "$run/options.json" "$action" <<'PY'
 import json, sys
-if json.load(open(sys.argv[1])).get('s2_navigation'):
+options = json.load(open(sys.argv[1]))
+if options.get('s2_navigation'):
     raise SystemExit('S2 navigation owns the virtual chassis. Use trial to collect evidence.')
+if sys.argv[2] == 'survey' and (
+    options['world'] != 'real-short' or options['profile'] != 'standard'
+    or not options['p1'] or options.get('s2_prior')
+):
+    raise SystemExit('Survey requires a dedicated real-short standard P1 mapping run.')
 PY
-    python3 "$root/tools/experiment.py" "$run/evaluation" --motion-file "$root/config/s2/short_mapping.json" "$@"
+    if [[ $action == survey ]]; then
+      for ((attempt=0; attempt<100; attempt++)); do
+        [[ -s "$run/p1/gravity_events.jsonl" ]] && break
+        sleep .3
+      done
+      test -s "$run/p1/gravity_events.jsonl" || {
+        echo 'Wait for the P1 IMU initialization gate before surveying.' >&2
+        exit 1
+      }
+      exec python3 "$root/tools/inspection.py" "$run/evaluation" --resolved "$run/resolved.json" \
+        --config "$root/config/s2/main_survey.json" --route representative --mapping-only "$@"
+    fi
+    exec python3 "$root/tools/experiment.py" "$run/evaluation" --motion-file "$root/config/s2/short_mapping.json" "$@"
     ;;
   trial)
     set +u
@@ -48,6 +66,7 @@ PY
     ;;
   build) exec bash "$root/tools/s2/build.sh" "$@" ;;
   optimize) exec bash "$root/tools/s2/optimize.sh" "$@" ;;
+  freeze) exec python3 "$root/tools/s2/freeze_prior.py" "$S1_WORK/upstream/nav" "$@" ;;
   collect)
     run=$(cat "$S1_WORK/latest.txt")
     # Copy only compact output. Maps remain in the run directory.

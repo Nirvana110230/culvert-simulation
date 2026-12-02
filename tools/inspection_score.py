@@ -190,6 +190,13 @@ def evaluate(out):
             endpoint_error=abs(c*last['x']+s*last['y']-phase['goal'])
             phase_score.update(max_abs_cross_track_m=cross,final_axial_error_m=endpoint_error)
             passed &= endpoint_error<.12 and cross<(.085 if name.startswith('branch_') else .2)
+            if inputs.get('mapping_only'):
+                direction=math.copysign(1,phase['speed'])
+                opposite=max(0.,max(-direction*p['vx'] for p in samples))
+                projected=direction*(c*(last['x']-first['x'])+s*(last['y']-first['y']))
+                phase_score.update(commanded_body_direction=int(direction),
+                                   max_opposite_body_vx_mps=opposite,signed_progress_m=projected)
+                passed &= opposite<.06 and projected>0
         if name in ('branch_enter','branch_enter_stop','branch_front','branch_reverse','branch_reverse_stop'):
             for p in samples:
                 if abs(p['x']-b['x'])>1.5:

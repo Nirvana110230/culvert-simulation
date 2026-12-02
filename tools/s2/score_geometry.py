@@ -5,6 +5,7 @@ from pathlib import Path
 
 import numpy as np
 from scipy.spatial.transform import Rotation
+from score_mapping import read_truth
 
 
 def pcd_xyz(path):
@@ -48,9 +49,26 @@ def summarize_cloud(xyz, scene, s0, s1):
                 slices.append(dict(x_m=float(lo), side=sign, samples=int(keep.sum()),
                                    offset_p10_p50_p90_m=q.tolist(),
                                    transverse_band_p90_minus_p10_m=float(q[2] - q[0])))
-    return dict(walls=slices, observed_surface_bins=floor,
+    branch_walls = []
+    for branch in scene['branches']:
+        depth = branch['side'] * y - scene['width'] / 2
+        for lo in range(int(np.ceil(branch['length']))):
+            band = (depth >= lo) & (depth < lo + 1) & (z_local >= .26) & (z_local <= .92)
+            for side in (-1, 1):
+                offset = side * (x - branch['x']) - branch['width'] / 2
+                keep = band & (abs(offset) < .16)
+                if keep.sum() >= 20:
+                    q = np.quantile(offset[keep], [.10, .50, .90])
+                    branch_walls.append(dict(branch_mouth_x_m=branch['x'], depth_m=lo,
+                                             side=side, samples=int(keep.sum()),
+                                             offset_p10_p50_p90_m=q.tolist(),
+                                             transverse_band_p90_minus_p10_m=float(q[2] - q[0])))
+    return dict(walls=slices, observed_surface_bins=floor, branch_wall_slices=branch_walls,
                 median_slice_wall_band_m=float(np.median([
                     row['transverse_band_p90_minus_p10_m'] for row in slices])) if slices else None,
+                median_branch_wall_band_m=float(np.median([
+                    row['transverse_band_p90_minus_p10_m'] for row in branch_walls]))
+                if branch_walls else None,
                 observed_surface_grade_percent=float(100 * np.polyfit(
                     [row[0] for row in floor], [row[1] for row in floor], 1)[0]) if len(floor) >= 3 else None)
 
@@ -64,13 +82,15 @@ def main():
     scene = json.loads((args.run / 'resolved.json').read_text())['scene']
     if scene['alignment'] != 'straight':
         raise ValueError('straight reference section required')
-    truth = np.loadtxt(args.run / 'evaluation/truth.tum')
-    begin, end = np.quantile(truth[:, 1], [.03, .97])
+    truth = read_truth(args.run)
+    limits = [0., 1.] if (args.run / 'evaluation/mission.json').is_file() else [.03, .97]
+    begin, end = np.quantile(truth[:, 1], limits)
     rotate = Rotation.from_quat(alignment['rotation_xyzw'])
     shift = alignment['translation_m']
     result = {'route_reference_range_x_m': [float(begin), float(end)],
               'scene_grade_percent': 100 * scene['grade'],
-              'wall_width_method': 'P90−P10 lateral band per observed slice, an aggregate thickness proxy',
+              'wall_width_method': 'P90−P10 per 1 m slice near each independent wall reference; '
+              'missing slices may indicate lack of returns or offsets outside the evaluation band',
               'stages': {}}
     for key, path in [('p1', 'pgo/map_before.pcd'), ('pgo', 'pgo/map_after.pcd'),
                       ('structure', 'structure/map_after.pcd')]:

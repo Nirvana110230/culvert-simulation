@@ -2,6 +2,7 @@
 import argparse
 from collections import deque
 import csv
+from dataclasses import replace
 import json
 import math
 from pathlib import Path
@@ -39,8 +40,9 @@ def nearest(items, t):
 
 
 class Mission:
-    def __init__(self, out, resolved, cfg):
+    def __init__(self, out, resolved, cfg, mapping_only=False):
         self.out, self.scene, self.cfg = out, resolved['scene'], cfg
+        self.mapping_only = mapping_only
         self.node = rclpy.create_node('s11_inspection_control')
         self.drive = self.node.create_publisher(Twist, '/s1/control/cmd_vel', 1)
         self.ptz = self.node.create_publisher(Vector3, '/s1/inspection/command', 1)
@@ -68,10 +70,11 @@ class Mission:
         self.node.create_subscription(Imu,'/s1/imu',self.imu,50)
         self.node.create_subscription(Odometry,'/s1/track/odom',self.track,15)
         self.node.create_subscription(PointCloud2,'/s1/livox/points',self.cloud,LATEST)
-        self.node.create_subscription(JointState,'/s1/inspection/joint_states',self.joints,20)
-        for k, topic in [('ptz','/s1/inspection/image'),('fixed','/s1/camera/image')]:
-            self.node.create_subscription(Image,topic,lambda msg,k=k: self.images[k].append(
-                (stamp(msg.header.stamp),msg)), LATEST)
+        if not mapping_only:
+            self.node.create_subscription(JointState,'/s1/inspection/joint_states',self.joints,20)
+            for k, topic in [('ptz','/s1/inspection/image'),('fixed','/s1/camera/image')]:
+                self.node.create_subscription(Image,topic,lambda msg,k=k: self.images[k].append(
+                    (stamp(msg.header.stamp),msg)), LATEST)
         static_qos = QoSProfile(depth=20, durability=DurabilityPolicy.TRANSIENT_LOCAL)
         self.node.create_subscription(TFMessage, '/tf_static', self.static_tf, static_qos)
         self.node.create_subscription(TFMessage, '/tf', self.dynamic_tf, qos_profile_sensor_data)
@@ -145,7 +148,7 @@ class Mission:
         cmd = Twist()
         cmd.linear.x,cmd.angular.z = float(v),float(w)
         self.drive.publish(cmd)
-        if a is not None:
+        if a is not None and not self.mapping_only:
             self.ptz.publish(Vector3(x=float(a[0]),y=float(a[1])))
             self.lamps.publish(Bool(data=lights))
 
@@ -244,18 +247,30 @@ def main():
     ap.add_argument('--config',type=Path,default=ROOT/'config/inspection.json')
     ap.add_argument('--route',choices=['representative','branch','terminal','short','optics'],default='representative')
     ap.add_argument('--wall-cap',type=float,default=2400)
+    ap.add_argument('--mapping-only', action='store_true',
+                    help='keep representative motion and stops without inspection images or PTZ commands')
     args=ap.parse_args()
     cfg=json.loads(args.config.read_text())
+    if args.mapping_only:
+        cfg=json.loads((ROOT/'config/inspection.json').read_text()) | cfg
     resolved=json.loads(args.resolved.read_text())
     stages=plan(args.route,resolved,cfg)
+    if args.mapping_only:
+        if args.route != 'representative':
+            ap.error('--mapping-only requires the representative route')
+        stages = [replace(stage, mode='stop') if stage.mode == 'photo' else stage for stage in stages]
     args.out.mkdir(parents=True,exist_ok=False)
-    write_json(args.out/'mission_input.json',dict(route=args.route,settings=cfg,resolved=resolved))
-    recorder=subprocess.Popen([sys.executable,str(ROOT/'tools/inspection_record.py'),str(args.out)])
+    write_json(args.out/'mission_input.json',dict(route=args.route,settings=cfg,resolved=resolved,
+                                                mapping_only=args.mapping_only))
+    recorder_command = [sys.executable,str(ROOT/'tools/inspection_record.py'),str(args.out)]
+    if args.mapping_only:
+        recorder_command.append('--imu')
+    recorder=subprocess.Popen(recorder_command)
     run=None
     error=None
     try:
         rclpy.init()
-        run=Mission(args.out,resolved,cfg)
+        run=Mission(args.out,resolved,cfg,args.mapping_only)
         deadline=time.monotonic()+15
         while not (args.out/'evaluation_ready').exists():
             if recorder.poll() is not None or time.monotonic()>deadline:

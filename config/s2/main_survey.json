@@ -1,7 +1,5 @@
-[
-  ["static", 5.0, 0.0, 0.0],
-  ["main_forward", 285.0, 0.34, 0.0],
-  ["end_stop", 4.0, 0.0, 0.0],
-  ["main_reverse", 284.0, -0.34, 0.0],
-  ["return_stop", 5.0, 0.0, 0.0]
-]
+{
+  "scope": "S2 representative survey with both main-culvert legs forward and branch exit in reverse",
+  "main_speed_mps": 0.34,
+  "still_s": 1.80
+}

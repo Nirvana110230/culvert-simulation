@@ -39,7 +39,18 @@ def main():
         lio_times = [int(row['stamp_ns']) * 1e-9 for row in csv.DictReader(stream)
                      if row['stage'] == 'LIO']
     imu = read_imu(args.run / 'evaluation/imu.csv')
-    capture = json.loads((args.run / 'evaluation/metrics.json').read_text())
+    evaluation = args.run / 'evaluation'
+    mission_path = evaluation / 'mission.json'
+    if mission_path.is_file():
+        mission = json.loads(mission_path.read_text())
+        capture = {
+            'complete': mission['completed'],
+            'phases': [{'v': 0., 'w': 0., 'start_sim_s': p['start'],
+                        'duration_sim_s': p['end'] - p['start']}
+                       for p in mission['phases'] if p['mode'] == 'stop' and 'end' in p],
+        }
+    else:
+        capture = json.loads((evaluation / 'metrics.json').read_text())
     if not capture['complete']:
         raise ValueError('mapping motion did not finish')
     static = []
