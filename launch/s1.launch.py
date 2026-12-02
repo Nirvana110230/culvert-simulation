@@ -9,7 +9,7 @@ from launch.substitutions import LaunchConfiguration
 def generate_launch_description():
     root = Path(__file__).resolve().parents[1]
     return LaunchDescription([
-        DeclareLaunchArgument('world', default_value='01'),
+        DeclareLaunchArgument('world', default_value='real-short'),
         DeclareLaunchArgument('profile', default_value='low'),
         DeclareLaunchArgument('mode', default_value='--headless'),
         ExecuteProcess(

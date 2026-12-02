@@ -1,0 +1,24 @@
+{
+  "profile": "low",
+  "spawn_s": 10,
+  "ray_count": 9000,
+  "surface_material_returns": 462,
+  "bottom_material_returns": 0,
+  "matched_finite_water_rays": 459,
+  "median_water_slant_range_increase_m": 0.2817962169647217,
+  "median_unmarked_absolute_difference_m": 0.0,
+  "gate_variant": "底层组闭门；非水射线可能同时看到栅门",
+  "gate_reverse_stop_x_m": 0.3378380126021256,
+  "gate_contact_pairs": [
+    {
+      "robot": "culvert::culvert_robot::base_link::case_collision",
+      "gate": "culvert::culvert_structure::shell::gate_bar_4_collision",
+      "frames": 167
+    },
+    {
+      "robot": "culvert::culvert_robot::base_link::case_collision",
+      "gate": "culvert::culvert_structure::shell::gate_bar_5_collision",
+      "frames": 167
+    }
+  ]
+}

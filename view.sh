@@ -2,6 +2,9 @@
 set -euo pipefail
 source "$(dirname "${BASH_SOURCE[0]}")/env.sh"
 case "${1:-rviz}" in
+  portal|follow)
+    exec python3 "$S1_ROOT/tools/viewpoint.py" "$1"
+    ;;
   teleop)
     shift
     exec python3 "$S1_ROOT/tools/teleop.py" "$@"

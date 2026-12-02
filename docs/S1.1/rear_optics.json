@@ -1,0 +1,4898 @@
+{
+  "completed": true,
+  "captures": [
+    {
+      "view": "front",
+      "mode": "front_only",
+      "reference_sim_ns": 240500000000,
+      "requested_angles_rad": [
+        0.0,
+        0.0
+      ],
+      "physical_side": null,
+      "joints": {
+        "sim_stamp_ns": 240516000000,
+        "yaw_pitch_rad": [
+          7.663475865493726e-24,
+          -1.5320693654033877e-21
+        ]
+      },
+      "applied_rear_modes": {
+        "upper": {
+          "sim_stamp_ns": 240500000000,
+          "values": {
+            "mode": "off",
+            "white_light_on": "false"
+          }
+        },
+        "lower": {
+          "sim_stamp_ns": 240500000000,
+          "values": {
+            "mode": "off",
+            "white_light_on": "false"
+          }
+        }
+      },
+      "front_feedback": {
+        "enabled": true,
+        "clock_at_receipt_ns": 240500000000
+      },
+      "eval_pose": {
+        "sim_stamp_ns": 240500000000,
+        "xyz": [
+          10.000002045468598,
+          3.805342029221936e-20,
+          0.049999939203360336
+        ],
+        "quaternion_xyzw": [
+          1.116061080621141e-17,
+          -0.0024998823305145204,
+          9.09498933865799e-20,
+          0.9999968752892849
+        ]
+      },
+      "images": {
+        "fixed": {
+          "file": "frames/front_front_only_fixed.png",
+          "topic": "/s1/camera/image",
+          "frame_id": "sim_camera_optical",
+          "sim_stamp_ns": 240500000000,
+          "encoding": "rgb8",
+          "width": 640,
+          "height": 512,
+          "luma_dn": {
+            "pixels": 327680,
+            "mean": 111.76167602539063,
+            "p5": 56.0,
+            "p25": 102.0,
+            "p50": 117.0,
+            "p75": 129.0,
+            "p95": 143.0,
+            "under_16_fraction": 0.0117156982421875,
+            "at_least_32_fraction": 0.9816986083984375,
+            "at_least_64_fraction": 0.93551025390625,
+            "over_245_fraction": 0.0
+          }
+        },
+        "ptz": {
+          "file": "frames/front_front_only_ptz.png",
+          "topic": "/s1/inspection/image",
+          "frame_id": "sim_ptz_optical",
+          "sim_stamp_ns": 240500000000,
+          "encoding": "rgb8",
+          "width": 480,
+          "height": 320,
+          "luma_dn": {
+            "pixels": 153600,
+            "mean": 97.88703776041666,
+            "p5": 8.0,
+            "p25": 84.0,
+            "p50": 109.0,
+            "p75": 124.0,
+            "p95": 146.0,
+            "under_16_fraction": 0.1225390625,
+            "at_least_32_fraction": 0.8715625,
+            "at_least_64_fraction": 0.8260286458333334,
+            "over_245_fraction": 0.0
+          }
+        },
+        "upper": {
+          "file": "frames/front_front_only_upper.png",
+          "topic": "/s1/rear/upper/image",
+          "frame_id": "sim_rear_upper_optical",
+          "sim_stamp_ns": 240500000000,
+          "encoding": "rgb8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 9.225163966049383,
+            "p5": 5.0,
+            "p25": 5.0,
+            "p50": 7.0,
+            "p75": 8.0,
+            "p95": 9.0,
+            "under_16_fraction": 0.9599247685185185,
+            "at_least_32_fraction": 0.022750289351851853,
+            "at_least_64_fraction": 0.02252121913580247,
+            "over_245_fraction": 0.0
+          }
+        },
+        "lower": {
+          "file": "frames/front_front_only_lower.png",
+          "topic": "/s1/rear/lower/image",
+          "frame_id": "sim_rear_lower_optical",
+          "sim_stamp_ns": 240500000000,
+          "encoding": "rgb8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 4.955367476851852,
+            "p5": 4.0,
+            "p25": 5.0,
+            "p50": 5.0,
+            "p75": 5.0,
+            "p95": 5.0,
+            "under_16_fraction": 1.0,
+            "at_least_32_fraction": 0.0,
+            "at_least_64_fraction": 0.0,
+            "over_245_fraction": 0.0
+          }
+        }
+      },
+      "frame_span_ms": 0.0
+    },
+    {
+      "view": "front",
+      "mode": "four_white",
+      "reference_sim_ns": 241500000000,
+      "requested_angles_rad": [
+        0.0,
+        0.0
+      ],
+      "physical_side": null,
+      "joints": {
+        "sim_stamp_ns": 241502000000,
+        "yaw_pitch_rad": [
+          5.742887506650064e-23,
+          5.6684430069106994e-21
+        ]
+      },
+      "applied_rear_modes": {
+        "upper": {
+          "sim_stamp_ns": 241500000000,
+          "values": {
+            "mode": "white",
+            "white_light_on": "true"
+          }
+        },
+        "lower": {
+          "sim_stamp_ns": 241500000000,
+          "values": {
+            "mode": "white",
+            "white_light_on": "true"
+          }
+        }
+      },
+      "front_feedback": {
+        "enabled": true,
+        "clock_at_receipt_ns": 241500000000
+      },
+      "eval_pose": {
+        "sim_stamp_ns": 241500000000,
+        "xyz": [
+          10.000002045468598,
+          3.805342029221936e-20,
+          0.049999939203360336
+        ],
+        "quaternion_xyzw": [
+          1.116061080621141e-17,
+          -0.0024998823305145204,
+          9.09498933865799e-20,
+          0.9999968752892849
+        ]
+      },
+      "images": {
+        "fixed": {
+          "file": "frames/front_four_white_fixed.png",
+          "topic": "/s1/camera/image",
+          "frame_id": "sim_camera_optical",
+          "sim_stamp_ns": 241500000000,
+          "encoding": "rgb8",
+          "width": 640,
+          "height": 512,
+          "luma_dn": {
+            "pixels": 327680,
+            "mean": 111.75924377441406,
+            "p5": 56.0,
+            "p25": 102.0,
+            "p50": 117.0,
+            "p75": 129.0,
+            "p95": 143.0,
+            "under_16_fraction": 0.011712646484375,
+            "at_least_32_fraction": 0.98172607421875,
+            "at_least_64_fraction": 0.9354736328125,
+            "over_245_fraction": 0.0
+          }
+        },
+        "ptz": {
+          "file": "frames/front_four_white_ptz.png",
+          "topic": "/s1/inspection/image",
+          "frame_id": "sim_ptz_optical",
+          "sim_stamp_ns": 241500000000,
+          "encoding": "rgb8",
+          "width": 480,
+          "height": 320,
+          "luma_dn": {
+            "pixels": 153600,
+            "mean": 97.88662760416666,
+            "p5": 8.0,
+            "p25": 84.0,
+            "p50": 109.0,
+            "p75": 124.0,
+            "p95": 146.0,
+            "under_16_fraction": 0.12254557291666666,
+            "at_least_32_fraction": 0.8715625,
+            "at_least_64_fraction": 0.82603515625,
+            "over_245_fraction": 0.0
+          }
+        },
+        "upper": {
+          "file": "frames/front_four_white_upper.png",
+          "topic": "/s1/rear/upper/image",
+          "frame_id": "sim_rear_upper_optical",
+          "sim_stamp_ns": 241500000000,
+          "encoding": "rgb8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 90.21221547067901,
+            "p5": 54.0,
+            "p25": 81.0,
+            "p50": 93.0,
+            "p75": 102.0,
+            "p95": 123.0,
+            "under_16_fraction": 0.0051480516975308645,
+            "at_least_32_fraction": 0.9892698688271605,
+            "at_least_64_fraction": 0.9079378858024691,
+            "over_245_fraction": 0.0
+          }
+        },
+        "lower": {
+          "file": "frames/front_four_white_lower.png",
+          "topic": "/s1/rear/lower/image",
+          "frame_id": "sim_rear_lower_optical",
+          "sim_stamp_ns": 241500000000,
+          "encoding": "rgb8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 107.79646508487654,
+            "p5": 60.0,
+            "p25": 91.0,
+            "p50": 113.0,
+            "p75": 130.0,
+            "p95": 140.0,
+            "under_16_fraction": 0.0036048418209876543,
+            "at_least_32_fraction": 0.9948519483024691,
+            "at_least_64_fraction": 0.9338951581790124,
+            "over_245_fraction": 0.0
+          }
+        }
+      },
+      "frame_span_ms": 0.0
+    },
+    {
+      "view": "front",
+      "mode": "rear_ir",
+      "reference_sim_ns": 242500000000,
+      "requested_angles_rad": [
+        0.0,
+        0.0
+      ],
+      "physical_side": null,
+      "joints": {
+        "sim_stamp_ns": 242488000000,
+        "yaw_pitch_rad": [
+          -1.1405037314022562e-23,
+          -2.003711002150013e-21
+        ]
+      },
+      "applied_rear_modes": {
+        "upper": {
+          "sim_stamp_ns": 242500000000,
+          "values": {
+            "mode": "ir",
+            "white_light_on": "false"
+          }
+        },
+        "lower": {
+          "sim_stamp_ns": 242500000000,
+          "values": {
+            "mode": "ir",
+            "white_light_on": "false"
+          }
+        }
+      },
+      "front_feedback": {
+        "enabled": true,
+        "clock_at_receipt_ns": 242500000000
+      },
+      "eval_pose": {
+        "sim_stamp_ns": 242500000000,
+        "xyz": [
+          10.000002045468598,
+          3.805342029221936e-20,
+          0.049999939203360336
+        ],
+        "quaternion_xyzw": [
+          1.116061080621141e-17,
+          -0.0024998823305145204,
+          9.09498933865799e-20,
+          0.9999968752892849
+        ]
+      },
+      "images": {
+        "fixed": {
+          "file": "frames/front_rear_ir_fixed.png",
+          "topic": "/s1/camera/image",
+          "frame_id": "sim_camera_optical",
+          "sim_stamp_ns": 242500000000,
+          "encoding": "rgb8",
+          "width": 640,
+          "height": 512,
+          "luma_dn": {
+            "pixels": 327680,
+            "mean": 111.758349609375,
+            "p5": 56.0,
+            "p25": 102.0,
+            "p50": 117.0,
+            "p75": 129.0,
+            "p95": 143.0,
+            "under_16_fraction": 0.011724853515625,
+            "at_least_32_fraction": 0.9817138671875,
+            "at_least_64_fraction": 0.93541259765625,
+            "over_245_fraction": 0.0
+          }
+        },
+        "ptz": {
+          "file": "frames/front_rear_ir_ptz.png",
+          "topic": "/s1/inspection/image",
+          "frame_id": "sim_ptz_optical",
+          "sim_stamp_ns": 242500000000,
+          "encoding": "rgb8",
+          "width": 480,
+          "height": 320,
+          "luma_dn": {
+            "pixels": 153600,
+            "mean": 97.88606770833333,
+            "p5": 8.0,
+            "p25": 84.0,
+            "p50": 109.0,
+            "p75": 124.0,
+            "p95": 146.0,
+            "under_16_fraction": 0.12255208333333334,
+            "at_least_32_fraction": 0.8715494791666667,
+            "at_least_64_fraction": 0.8260221354166667,
+            "over_245_fraction": 0.0
+          }
+        },
+        "upper": {
+          "file": "frames/front_rear_ir_upper.png",
+          "topic": "/s1/rear/upper/image",
+          "frame_id": "sim_rear_upper_optical",
+          "sim_stamp_ns": 242500000000,
+          "encoding": "mono8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 79.31406732253086,
+            "p5": 10.0,
+            "p25": 57.0,
+            "p50": 92.0,
+            "p75": 106.0,
+            "p95": 117.0,
+            "under_16_fraction": 0.0738329475308642,
+            "at_least_32_fraction": 0.8555772569444444,
+            "at_least_64_fraction": 0.7180266203703703,
+            "over_245_fraction": 0.0
+          }
+        },
+        "lower": {
+          "file": "frames/front_rear_ir_lower.png",
+          "topic": "/s1/rear/lower/image",
+          "frame_id": "sim_rear_lower_optical",
+          "sim_stamp_ns": 242500000000,
+          "encoding": "mono8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 146.4454089506173,
+            "p5": 87.0,
+            "p25": 114.0,
+            "p50": 147.0,
+            "p75": 180.0,
+            "p95": 202.0,
+            "under_16_fraction": 0.0,
+            "at_least_32_fraction": 1.0,
+            "at_least_64_fraction": 0.9987340856481481,
+            "over_245_fraction": 0.0
+          }
+        }
+      },
+      "frame_span_ms": 0.0
+    },
+    {
+      "view": "front",
+      "mode": "front_only_repeat",
+      "reference_sim_ns": 243500000000,
+      "requested_angles_rad": [
+        0.0,
+        0.0
+      ],
+      "physical_side": null,
+      "joints": {
+        "sim_stamp_ns": 243508000000,
+        "yaw_pitch_rad": [
+          -2.778050606475413e-23,
+          -1.5783199114906707e-22
+        ]
+      },
+      "applied_rear_modes": {
+        "upper": {
+          "sim_stamp_ns": 243500000000,
+          "values": {
+            "mode": "off",
+            "white_light_on": "false"
+          }
+        },
+        "lower": {
+          "sim_stamp_ns": 243500000000,
+          "values": {
+            "mode": "off",
+            "white_light_on": "false"
+          }
+        }
+      },
+      "front_feedback": {
+        "enabled": true,
+        "clock_at_receipt_ns": 243500000000
+      },
+      "eval_pose": {
+        "sim_stamp_ns": 243500000000,
+        "xyz": [
+          10.000002045468598,
+          3.805342029221936e-20,
+          0.049999939203360336
+        ],
+        "quaternion_xyzw": [
+          1.116061080621141e-17,
+          -0.0024998823305145204,
+          9.09498933865799e-20,
+          0.9999968752892849
+        ]
+      },
+      "images": {
+        "fixed": {
+          "file": "frames/front_front_only_repeat_fixed.png",
+          "topic": "/s1/camera/image",
+          "frame_id": "sim_camera_optical",
+          "sim_stamp_ns": 243500000000,
+          "encoding": "rgb8",
+          "width": 640,
+          "height": 512,
+          "luma_dn": {
+            "pixels": 327680,
+            "mean": 111.76094665527344,
+            "p5": 56.0,
+            "p25": 102.0,
+            "p50": 117.0,
+            "p75": 129.0,
+            "p95": 143.0,
+            "under_16_fraction": 0.01170654296875,
+            "at_least_32_fraction": 0.9817108154296875,
+            "at_least_64_fraction": 0.9355682373046875,
+            "over_245_fraction": 0.0
+          }
+        },
+        "ptz": {
+          "file": "frames/front_front_only_repeat_ptz.png",
+          "topic": "/s1/inspection/image",
+          "frame_id": "sim_ptz_optical",
+          "sim_stamp_ns": 243500000000,
+          "encoding": "rgb8",
+          "width": 480,
+          "height": 320,
+          "luma_dn": {
+            "pixels": 153600,
+            "mean": 97.88626302083334,
+            "p5": 8.0,
+            "p25": 84.0,
+            "p50": 109.0,
+            "p75": 124.0,
+            "p95": 146.0,
+            "under_16_fraction": 0.12253255208333333,
+            "at_least_32_fraction": 0.8715690104166667,
+            "at_least_64_fraction": 0.8260872395833333,
+            "over_245_fraction": 0.0
+          }
+        },
+        "upper": {
+          "file": "frames/front_front_only_repeat_upper.png",
+          "topic": "/s1/rear/upper/image",
+          "frame_id": "sim_rear_upper_optical",
+          "sim_stamp_ns": 243500000000,
+          "encoding": "rgb8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 9.225151909722221,
+            "p5": 5.0,
+            "p25": 5.0,
+            "p50": 7.0,
+            "p75": 8.0,
+            "p95": 9.0,
+            "under_16_fraction": 0.9599247685185185,
+            "at_least_32_fraction": 0.022750289351851853,
+            "at_least_64_fraction": 0.02252121913580247,
+            "over_245_fraction": 0.0
+          }
+        },
+        "lower": {
+          "file": "frames/front_front_only_repeat_lower.png",
+          "topic": "/s1/rear/lower/image",
+          "frame_id": "sim_rear_lower_optical",
+          "sim_stamp_ns": 243500000000,
+          "encoding": "rgb8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 4.955367476851852,
+            "p5": 4.0,
+            "p25": 5.0,
+            "p50": 5.0,
+            "p75": 5.0,
+            "p95": 5.0,
+            "under_16_fraction": 1.0,
+            "at_least_32_fraction": 0.0,
+            "at_least_64_fraction": 0.0,
+            "over_245_fraction": 0.0
+          }
+        }
+      },
+      "frame_span_ms": 0.0
+    },
+    {
+      "view": "L_wall",
+      "mode": "front_only",
+      "reference_sim_ns": 245500000000,
+      "requested_angles_rad": [
+        1.5707963267948966,
+        -0.0897581741899506
+      ],
+      "physical_side": "L",
+      "joints": {
+        "sim_stamp_ns": 245514000000,
+        "yaw_pitch_rad": [
+          1.5707963267948966,
+          -0.0897581741899506
+        ]
+      },
+      "applied_rear_modes": {
+        "upper": {
+          "sim_stamp_ns": 245500000000,
+          "values": {
+            "mode": "off",
+            "white_light_on": "false"
+          }
+        },
+        "lower": {
+          "sim_stamp_ns": 245500000000,
+          "values": {
+            "mode": "off",
+            "white_light_on": "false"
+          }
+        }
+      },
+      "front_feedback": {
+        "enabled": true,
+        "clock_at_receipt_ns": 245500000000
+      },
+      "eval_pose": {
+        "sim_stamp_ns": 245500000000,
+        "xyz": [
+          10.000002045468598,
+          3.805342029221936e-20,
+          0.049999939203360336
+        ],
+        "quaternion_xyzw": [
+          1.116061080621141e-17,
+          -0.0024998823305145204,
+          9.09498933865799e-20,
+          0.9999968752892849
+        ]
+      },
+      "images": {
+        "fixed": {
+          "file": "frames/L_wall_front_only_fixed.png",
+          "topic": "/s1/camera/image",
+          "frame_id": "sim_camera_optical",
+          "sim_stamp_ns": 245500000000,
+          "encoding": "rgb8",
+          "width": 640,
+          "height": 512,
+          "luma_dn": {
+            "pixels": 327680,
+            "mean": 111.75535583496094,
+            "p5": 56.0,
+            "p25": 102.0,
+            "p50": 117.0,
+            "p75": 129.0,
+            "p95": 143.0,
+            "under_16_fraction": 0.01170654296875,
+            "at_least_32_fraction": 0.98175048828125,
+            "at_least_64_fraction": 0.9353973388671875,
+            "over_245_fraction": 0.0
+          }
+        },
+        "ptz": {
+          "file": "frames/L_wall_front_only_ptz.png",
+          "topic": "/s1/inspection/image",
+          "frame_id": "sim_ptz_optical",
+          "sim_stamp_ns": 245500000000,
+          "encoding": "rgb8",
+          "width": 480,
+          "height": 320,
+          "luma_dn": {
+            "pixels": 153600,
+            "mean": 6.553736979166667,
+            "p5": 5.0,
+            "p25": 6.0,
+            "p50": 7.0,
+            "p75": 7.0,
+            "p95": 8.0,
+            "under_16_fraction": 1.0,
+            "at_least_32_fraction": 0.0,
+            "at_least_64_fraction": 0.0,
+            "over_245_fraction": 0.0
+          }
+        },
+        "upper": {
+          "file": "frames/L_wall_front_only_upper.png",
+          "topic": "/s1/rear/upper/image",
+          "frame_id": "sim_rear_upper_optical",
+          "sim_stamp_ns": 245500000000,
+          "encoding": "rgb8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 9.226429880401234,
+            "p5": 5.0,
+            "p25": 5.0,
+            "p50": 7.0,
+            "p75": 8.0,
+            "p95": 9.0,
+            "under_16_fraction": 0.9598283179012346,
+            "at_least_32_fraction": 0.022762345679012346,
+            "at_least_64_fraction": 0.02252121913580247,
+            "over_245_fraction": 0.0
+          }
+        },
+        "lower": {
+          "file": "frames/L_wall_front_only_lower.png",
+          "topic": "/s1/rear/lower/image",
+          "frame_id": "sim_rear_lower_optical",
+          "sim_stamp_ns": 245500000000,
+          "encoding": "rgb8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 4.955186631944445,
+            "p5": 4.0,
+            "p25": 5.0,
+            "p50": 5.0,
+            "p75": 5.0,
+            "p95": 5.0,
+            "under_16_fraction": 1.0,
+            "at_least_32_fraction": 0.0,
+            "at_least_64_fraction": 0.0,
+            "over_245_fraction": 0.0
+          }
+        }
+      },
+      "frame_span_ms": 0.0
+    },
+    {
+      "view": "L_wall",
+      "mode": "four_white",
+      "reference_sim_ns": 246500000000,
+      "requested_angles_rad": [
+        1.5707963267948966,
+        -0.0897581741899506
+      ],
+      "physical_side": "L",
+      "joints": {
+        "sim_stamp_ns": 246500000000,
+        "yaw_pitch_rad": [
+          1.5707963267948966,
+          -0.0897581741899506
+        ]
+      },
+      "applied_rear_modes": {
+        "upper": {
+          "sim_stamp_ns": 246500000000,
+          "values": {
+            "mode": "white",
+            "white_light_on": "true"
+          }
+        },
+        "lower": {
+          "sim_stamp_ns": 246500000000,
+          "values": {
+            "mode": "white",
+            "white_light_on": "true"
+          }
+        }
+      },
+      "front_feedback": {
+        "enabled": true,
+        "clock_at_receipt_ns": 246500000000
+      },
+      "eval_pose": {
+        "sim_stamp_ns": 246500000000,
+        "xyz": [
+          10.000002045468598,
+          3.805342029221936e-20,
+          0.049999939203360336
+        ],
+        "quaternion_xyzw": [
+          1.116061080621141e-17,
+          -0.0024998823305145204,
+          9.09498933865799e-20,
+          0.9999968752892849
+        ]
+      },
+      "images": {
+        "fixed": {
+          "file": "frames/L_wall_four_white_fixed.png",
+          "topic": "/s1/camera/image",
+          "frame_id": "sim_camera_optical",
+          "sim_stamp_ns": 246500000000,
+          "encoding": "rgb8",
+          "width": 640,
+          "height": 512,
+          "luma_dn": {
+            "pixels": 327680,
+            "mean": 111.7625518798828,
+            "p5": 56.0,
+            "p25": 102.0,
+            "p50": 117.0,
+            "p75": 129.0,
+            "p95": 143.0,
+            "under_16_fraction": 0.01168212890625,
+            "at_least_32_fraction": 0.9817413330078125,
+            "at_least_64_fraction": 0.9354248046875,
+            "over_245_fraction": 0.0
+          }
+        },
+        "ptz": {
+          "file": "frames/L_wall_four_white_ptz.png",
+          "topic": "/s1/inspection/image",
+          "frame_id": "sim_ptz_optical",
+          "sim_stamp_ns": 246500000000,
+          "encoding": "rgb8",
+          "width": 480,
+          "height": 320,
+          "luma_dn": {
+            "pixels": 153600,
+            "mean": 6.553736979166667,
+            "p5": 5.0,
+            "p25": 6.0,
+            "p50": 7.0,
+            "p75": 7.0,
+            "p95": 8.0,
+            "under_16_fraction": 1.0,
+            "at_least_32_fraction": 0.0,
+            "at_least_64_fraction": 0.0,
+            "over_245_fraction": 0.0
+          }
+        },
+        "upper": {
+          "file": "frames/L_wall_four_white_upper.png",
+          "topic": "/s1/rear/upper/image",
+          "frame_id": "sim_rear_upper_optical",
+          "sim_stamp_ns": 246500000000,
+          "encoding": "rgb8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 90.2140480324074,
+            "p5": 54.0,
+            "p25": 81.0,
+            "p50": 93.0,
+            "p75": 102.0,
+            "p95": 123.0,
+            "under_16_fraction": 0.0051480516975308645,
+            "at_least_32_fraction": 0.9892698688271605,
+            "at_least_64_fraction": 0.9079258294753086,
+            "over_245_fraction": 0.0
+          }
+        },
+        "lower": {
+          "file": "frames/L_wall_four_white_lower.png",
+          "topic": "/s1/rear/lower/image",
+          "frame_id": "sim_rear_lower_optical",
+          "sim_stamp_ns": 246500000000,
+          "encoding": "rgb8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 107.80178192515432,
+            "p5": 60.0,
+            "p25": 91.0,
+            "p50": 113.0,
+            "p75": 130.0,
+            "p95": 140.0,
+            "under_16_fraction": 0.0036048418209876543,
+            "at_least_32_fraction": 0.9948398919753086,
+            "at_least_64_fraction": 0.9340518904320988,
+            "over_245_fraction": 0.0
+          }
+        }
+      },
+      "frame_span_ms": 0.0
+    },
+    {
+      "view": "L_wall",
+      "mode": "rear_ir",
+      "reference_sim_ns": 247500000000,
+      "requested_angles_rad": [
+        1.5707963267948966,
+        -0.0897581741899506
+      ],
+      "physical_side": "L",
+      "joints": {
+        "sim_stamp_ns": 247486000000,
+        "yaw_pitch_rad": [
+          1.5707963267948966,
+          -0.0897581741899506
+        ]
+      },
+      "applied_rear_modes": {
+        "upper": {
+          "sim_stamp_ns": 247500000000,
+          "values": {
+            "mode": "ir",
+            "white_light_on": "false"
+          }
+        },
+        "lower": {
+          "sim_stamp_ns": 247500000000,
+          "values": {
+            "mode": "ir",
+            "white_light_on": "false"
+          }
+        }
+      },
+      "front_feedback": {
+        "enabled": true,
+        "clock_at_receipt_ns": 247500000000
+      },
+      "eval_pose": {
+        "sim_stamp_ns": 247500000000,
+        "xyz": [
+          10.000002045468598,
+          3.805342029221936e-20,
+          0.049999939203360336
+        ],
+        "quaternion_xyzw": [
+          1.116061080621141e-17,
+          -0.0024998823305145204,
+          9.09498933865799e-20,
+          0.9999968752892849
+        ]
+      },
+      "images": {
+        "fixed": {
+          "file": "frames/L_wall_rear_ir_fixed.png",
+          "topic": "/s1/camera/image",
+          "frame_id": "sim_camera_optical",
+          "sim_stamp_ns": 247500000000,
+          "encoding": "rgb8",
+          "width": 640,
+          "height": 512,
+          "luma_dn": {
+            "pixels": 327680,
+            "mean": 111.76239318847657,
+            "p5": 56.0,
+            "p25": 102.0,
+            "p50": 117.0,
+            "p75": 129.0,
+            "p95": 143.0,
+            "under_16_fraction": 0.0117095947265625,
+            "at_least_32_fraction": 0.9817230224609375,
+            "at_least_64_fraction": 0.935528564453125,
+            "over_245_fraction": 0.0
+          }
+        },
+        "ptz": {
+          "file": "frames/L_wall_rear_ir_ptz.png",
+          "topic": "/s1/inspection/image",
+          "frame_id": "sim_ptz_optical",
+          "sim_stamp_ns": 247500000000,
+          "encoding": "rgb8",
+          "width": 480,
+          "height": 320,
+          "luma_dn": {
+            "pixels": 153600,
+            "mean": 6.553736979166667,
+            "p5": 5.0,
+            "p25": 6.0,
+            "p50": 7.0,
+            "p75": 7.0,
+            "p95": 8.0,
+            "under_16_fraction": 1.0,
+            "at_least_32_fraction": 0.0,
+            "at_least_64_fraction": 0.0,
+            "over_245_fraction": 0.0
+          }
+        },
+        "upper": {
+          "file": "frames/L_wall_rear_ir_upper.png",
+          "topic": "/s1/rear/upper/image",
+          "frame_id": "sim_rear_upper_optical",
+          "sim_stamp_ns": 247500000000,
+          "encoding": "mono8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 79.32605131172839,
+            "p5": 10.0,
+            "p25": 57.0,
+            "p50": 92.0,
+            "p75": 106.0,
+            "p95": 117.0,
+            "under_16_fraction": 0.07380883487654322,
+            "at_least_32_fraction": 0.8556134259259259,
+            "at_least_64_fraction": 0.7180869020061729,
+            "over_245_fraction": 0.0
+          }
+        },
+        "lower": {
+          "file": "frames/L_wall_rear_ir_lower.png",
+          "topic": "/s1/rear/lower/image",
+          "frame_id": "sim_rear_lower_optical",
+          "sim_stamp_ns": 247500000000,
+          "encoding": "mono8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 146.46981095679013,
+            "p5": 87.0,
+            "p25": 114.0,
+            "p50": 147.0,
+            "p75": 180.0,
+            "p95": 202.0,
+            "under_16_fraction": 0.0,
+            "at_least_32_fraction": 1.0,
+            "at_least_64_fraction": 0.9987581983024691,
+            "over_245_fraction": 0.0
+          }
+        }
+      },
+      "frame_span_ms": 0.0
+    },
+    {
+      "view": "L_wall",
+      "mode": "front_only_repeat",
+      "reference_sim_ns": 249500000000,
+      "requested_angles_rad": [
+        1.5707963267948966,
+        -0.0897581741899506
+      ],
+      "physical_side": "L",
+      "joints": {
+        "sim_stamp_ns": 249492000000,
+        "yaw_pitch_rad": [
+          1.5707963267948966,
+          -0.0897581741899506
+        ]
+      },
+      "applied_rear_modes": {
+        "upper": {
+          "sim_stamp_ns": 249500000000,
+          "values": {
+            "mode": "off",
+            "white_light_on": "false"
+          }
+        },
+        "lower": {
+          "sim_stamp_ns": 249500000000,
+          "values": {
+            "mode": "off",
+            "white_light_on": "false"
+          }
+        }
+      },
+      "front_feedback": {
+        "enabled": true,
+        "clock_at_receipt_ns": 249500000000
+      },
+      "eval_pose": {
+        "sim_stamp_ns": 249500000000,
+        "xyz": [
+          10.000002045468598,
+          3.805342029221936e-20,
+          0.049999939203360336
+        ],
+        "quaternion_xyzw": [
+          1.116061080621141e-17,
+          -0.0024998823305145204,
+          9.09498933865799e-20,
+          0.9999968752892849
+        ]
+      },
+      "images": {
+        "fixed": {
+          "file": "frames/L_wall_front_only_repeat_fixed.png",
+          "topic": "/s1/camera/image",
+          "frame_id": "sim_camera_optical",
+          "sim_stamp_ns": 249500000000,
+          "encoding": "rgb8",
+          "width": 640,
+          "height": 512,
+          "luma_dn": {
+            "pixels": 327680,
+            "mean": 111.76016540527344,
+            "p5": 56.0,
+            "p25": 102.0,
+            "p50": 117.0,
+            "p75": 129.0,
+            "p95": 143.0,
+            "under_16_fraction": 0.0117218017578125,
+            "at_least_32_fraction": 0.981707763671875,
+            "at_least_64_fraction": 0.9354217529296875,
+            "over_245_fraction": 0.0
+          }
+        },
+        "ptz": {
+          "file": "frames/L_wall_front_only_repeat_ptz.png",
+          "topic": "/s1/inspection/image",
+          "frame_id": "sim_ptz_optical",
+          "sim_stamp_ns": 249500000000,
+          "encoding": "rgb8",
+          "width": 480,
+          "height": 320,
+          "luma_dn": {
+            "pixels": 153600,
+            "mean": 6.553736979166667,
+            "p5": 5.0,
+            "p25": 6.0,
+            "p50": 7.0,
+            "p75": 7.0,
+            "p95": 8.0,
+            "under_16_fraction": 1.0,
+            "at_least_32_fraction": 0.0,
+            "at_least_64_fraction": 0.0,
+            "over_245_fraction": 0.0
+          }
+        },
+        "upper": {
+          "file": "frames/L_wall_front_only_repeat_upper.png",
+          "topic": "/s1/rear/upper/image",
+          "frame_id": "sim_rear_upper_optical",
+          "sim_stamp_ns": 249500000000,
+          "encoding": "rgb8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 9.225718557098766,
+            "p5": 5.0,
+            "p25": 5.0,
+            "p50": 7.0,
+            "p75": 8.0,
+            "p95": 9.0,
+            "under_16_fraction": 0.9598644868827161,
+            "at_least_32_fraction": 0.022750289351851853,
+            "at_least_64_fraction": 0.02252121913580247,
+            "over_245_fraction": 0.0
+          }
+        },
+        "lower": {
+          "file": "frames/L_wall_front_only_repeat_lower.png",
+          "topic": "/s1/rear/lower/image",
+          "frame_id": "sim_rear_lower_optical",
+          "sim_stamp_ns": 249500000000,
+          "encoding": "rgb8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 4.955295138888889,
+            "p5": 4.0,
+            "p25": 5.0,
+            "p50": 5.0,
+            "p75": 5.0,
+            "p95": 5.0,
+            "under_16_fraction": 1.0,
+            "at_least_32_fraction": 0.0,
+            "at_least_64_fraction": 0.0,
+            "over_245_fraction": 0.0
+          }
+        }
+      },
+      "frame_span_ms": 0.0
+    },
+    {
+      "view": "L_arch",
+      "mode": "front_only",
+      "reference_sim_ns": 250500000000,
+      "requested_angles_rad": [
+        1.5707963267948966,
+        0.9064253832066532
+      ],
+      "physical_side": "L",
+      "joints": {
+        "sim_stamp_ns": 250512000000,
+        "yaw_pitch_rad": [
+          1.5707963267948966,
+          0.9064253832066532
+        ]
+      },
+      "applied_rear_modes": {
+        "upper": {
+          "sim_stamp_ns": 250500000000,
+          "values": {
+            "mode": "off",
+            "white_light_on": "false"
+          }
+        },
+        "lower": {
+          "sim_stamp_ns": 250500000000,
+          "values": {
+            "mode": "off",
+            "white_light_on": "false"
+          }
+        }
+      },
+      "front_feedback": {
+        "enabled": true,
+        "clock_at_receipt_ns": 250500000000
+      },
+      "eval_pose": {
+        "sim_stamp_ns": 250500000000,
+        "xyz": [
+          10.000002045468598,
+          3.805342029221936e-20,
+          0.049999939203360336
+        ],
+        "quaternion_xyzw": [
+          1.116061080621141e-17,
+          -0.0024998823305145204,
+          9.09498933865799e-20,
+          0.9999968752892849
+        ]
+      },
+      "images": {
+        "fixed": {
+          "file": "frames/L_arch_front_only_fixed.png",
+          "topic": "/s1/camera/image",
+          "frame_id": "sim_camera_optical",
+          "sim_stamp_ns": 250500000000,
+          "encoding": "rgb8",
+          "width": 640,
+          "height": 512,
+          "luma_dn": {
+            "pixels": 327680,
+            "mean": 111.76184997558593,
+            "p5": 56.0,
+            "p25": 102.0,
+            "p50": 117.0,
+            "p75": 129.0,
+            "p95": 143.0,
+            "under_16_fraction": 0.01170654296875,
+            "at_least_32_fraction": 0.981695556640625,
+            "at_least_64_fraction": 0.9354461669921875,
+            "over_245_fraction": 0.0
+          }
+        },
+        "ptz": {
+          "file": "frames/L_arch_front_only_ptz.png",
+          "topic": "/s1/inspection/image",
+          "frame_id": "sim_ptz_optical",
+          "sim_stamp_ns": 250500000000,
+          "encoding": "rgb8",
+          "width": 480,
+          "height": 320,
+          "luma_dn": {
+            "pixels": 153600,
+            "mean": 6.9308854166666665,
+            "p5": 6.0,
+            "p25": 6.0,
+            "p50": 7.0,
+            "p75": 7.0,
+            "p95": 8.0,
+            "under_16_fraction": 1.0,
+            "at_least_32_fraction": 0.0,
+            "at_least_64_fraction": 0.0,
+            "over_245_fraction": 0.0
+          }
+        },
+        "upper": {
+          "file": "frames/L_arch_front_only_upper.png",
+          "topic": "/s1/rear/upper/image",
+          "frame_id": "sim_rear_upper_optical",
+          "sim_stamp_ns": 250500000000,
+          "encoding": "rgb8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 9.225356867283951,
+            "p5": 5.0,
+            "p25": 5.0,
+            "p50": 7.0,
+            "p75": 8.0,
+            "p95": 9.0,
+            "under_16_fraction": 0.9598885995370371,
+            "at_least_32_fraction": 0.022750289351851853,
+            "at_least_64_fraction": 0.02252121913580247,
+            "over_245_fraction": 0.0
+          }
+        },
+        "lower": {
+          "file": "frames/L_arch_front_only_lower.png",
+          "topic": "/s1/rear/lower/image",
+          "frame_id": "sim_rear_lower_optical",
+          "sim_stamp_ns": 250500000000,
+          "encoding": "rgb8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 4.955343364197531,
+            "p5": 4.0,
+            "p25": 5.0,
+            "p50": 5.0,
+            "p75": 5.0,
+            "p95": 5.0,
+            "under_16_fraction": 1.0,
+            "at_least_32_fraction": 0.0,
+            "at_least_64_fraction": 0.0,
+            "over_245_fraction": 0.0
+          }
+        }
+      },
+      "frame_span_ms": 0.0
+    },
+    {
+      "view": "L_arch",
+      "mode": "four_white",
+      "reference_sim_ns": 251500000000,
+      "requested_angles_rad": [
+        1.5707963267948966,
+        0.9064253832066532
+      ],
+      "physical_side": "L",
+      "joints": {
+        "sim_stamp_ns": 251498000000,
+        "yaw_pitch_rad": [
+          1.5707963267948966,
+          0.9064253832066532
+        ]
+      },
+      "applied_rear_modes": {
+        "upper": {
+          "sim_stamp_ns": 251500000000,
+          "values": {
+            "mode": "white",
+            "white_light_on": "true"
+          }
+        },
+        "lower": {
+          "sim_stamp_ns": 251500000000,
+          "values": {
+            "mode": "white",
+            "white_light_on": "true"
+          }
+        }
+      },
+      "front_feedback": {
+        "enabled": true,
+        "clock_at_receipt_ns": 251500000000
+      },
+      "eval_pose": {
+        "sim_stamp_ns": 251500000000,
+        "xyz": [
+          10.000002045468598,
+          3.805342029221936e-20,
+          0.049999939203360336
+        ],
+        "quaternion_xyzw": [
+          1.116061080621141e-17,
+          -0.0024998823305145204,
+          9.09498933865799e-20,
+          0.9999968752892849
+        ]
+      },
+      "images": {
+        "fixed": {
+          "file": "frames/L_arch_four_white_fixed.png",
+          "topic": "/s1/camera/image",
+          "frame_id": "sim_camera_optical",
+          "sim_stamp_ns": 251500000000,
+          "encoding": "rgb8",
+          "width": 640,
+          "height": 512,
+          "luma_dn": {
+            "pixels": 327680,
+            "mean": 111.7595703125,
+            "p5": 56.0,
+            "p25": 102.0,
+            "p50": 117.0,
+            "p75": 129.0,
+            "p95": 143.0,
+            "under_16_fraction": 0.011688232421875,
+            "at_least_32_fraction": 0.981683349609375,
+            "at_least_64_fraction": 0.9353790283203125,
+            "over_245_fraction": 0.0
+          }
+        },
+        "ptz": {
+          "file": "frames/L_arch_four_white_ptz.png",
+          "topic": "/s1/inspection/image",
+          "frame_id": "sim_ptz_optical",
+          "sim_stamp_ns": 251500000000,
+          "encoding": "rgb8",
+          "width": 480,
+          "height": 320,
+          "luma_dn": {
+            "pixels": 153600,
+            "mean": 6.9308854166666665,
+            "p5": 6.0,
+            "p25": 6.0,
+            "p50": 7.0,
+            "p75": 7.0,
+            "p95": 8.0,
+            "under_16_fraction": 1.0,
+            "at_least_32_fraction": 0.0,
+            "at_least_64_fraction": 0.0,
+            "over_245_fraction": 0.0
+          }
+        },
+        "upper": {
+          "file": "frames/L_arch_four_white_upper.png",
+          "topic": "/s1/rear/upper/image",
+          "frame_id": "sim_rear_upper_optical",
+          "sim_stamp_ns": 251500000000,
+          "encoding": "rgb8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 90.21109423225309,
+            "p5": 54.0,
+            "p25": 81.0,
+            "p50": 93.0,
+            "p75": 102.0,
+            "p95": 123.0,
+            "under_16_fraction": 0.0051480516975308645,
+            "at_least_32_fraction": 0.9892698688271605,
+            "at_least_64_fraction": 0.9079499421296297,
+            "over_245_fraction": 0.0
+          }
+        },
+        "lower": {
+          "file": "frames/L_arch_four_white_lower.png",
+          "topic": "/s1/rear/lower/image",
+          "frame_id": "sim_rear_lower_optical",
+          "sim_stamp_ns": 251500000000,
+          "encoding": "rgb8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 107.78973765432099,
+            "p5": 60.0,
+            "p25": 91.0,
+            "p50": 113.0,
+            "p75": 130.0,
+            "p95": 140.0,
+            "under_16_fraction": 0.0036048418209876543,
+            "at_least_32_fraction": 0.9948398919753086,
+            "at_least_64_fraction": 0.9339916087962963,
+            "over_245_fraction": 0.0
+          }
+        }
+      },
+      "frame_span_ms": 0.0
+    },
+    {
+      "view": "L_arch",
+      "mode": "rear_ir",
+      "reference_sim_ns": 252500000000,
+      "requested_angles_rad": [
+        1.5707963267948966,
+        0.9064253832066532
+      ],
+      "physical_side": "L",
+      "joints": {
+        "sim_stamp_ns": 252484000000,
+        "yaw_pitch_rad": [
+          1.5707963267948966,
+          0.9064253832066532
+        ]
+      },
+      "applied_rear_modes": {
+        "upper": {
+          "sim_stamp_ns": 252500000000,
+          "values": {
+            "mode": "ir",
+            "white_light_on": "false"
+          }
+        },
+        "lower": {
+          "sim_stamp_ns": 252500000000,
+          "values": {
+            "mode": "ir",
+            "white_light_on": "false"
+          }
+        }
+      },
+      "front_feedback": {
+        "enabled": true,
+        "clock_at_receipt_ns": 252500000000
+      },
+      "eval_pose": {
+        "sim_stamp_ns": 252500000000,
+        "xyz": [
+          10.000002045468598,
+          3.805342029221936e-20,
+          0.049999939203360336
+        ],
+        "quaternion_xyzw": [
+          1.116061080621141e-17,
+          -0.0024998823305145204,
+          9.09498933865799e-20,
+          0.9999968752892849
+        ]
+      },
+      "images": {
+        "fixed": {
+          "file": "frames/L_arch_rear_ir_fixed.png",
+          "topic": "/s1/camera/image",
+          "frame_id": "sim_camera_optical",
+          "sim_stamp_ns": 252500000000,
+          "encoding": "rgb8",
+          "width": 640,
+          "height": 512,
+          "luma_dn": {
+            "pixels": 327680,
+            "mean": 111.75827331542969,
+            "p5": 56.0,
+            "p25": 102.0,
+            "p50": 117.0,
+            "p75": 129.0,
+            "p95": 143.0,
+            "under_16_fraction": 0.0116851806640625,
+            "at_least_32_fraction": 0.981689453125,
+            "at_least_64_fraction": 0.935333251953125,
+            "over_245_fraction": 0.0
+          }
+        },
+        "ptz": {
+          "file": "frames/L_arch_rear_ir_ptz.png",
+          "topic": "/s1/inspection/image",
+          "frame_id": "sim_ptz_optical",
+          "sim_stamp_ns": 252500000000,
+          "encoding": "rgb8",
+          "width": 480,
+          "height": 320,
+          "luma_dn": {
+            "pixels": 153600,
+            "mean": 6.9308854166666665,
+            "p5": 6.0,
+            "p25": 6.0,
+            "p50": 7.0,
+            "p75": 7.0,
+            "p95": 8.0,
+            "under_16_fraction": 1.0,
+            "at_least_32_fraction": 0.0,
+            "at_least_64_fraction": 0.0,
+            "over_245_fraction": 0.0
+          }
+        },
+        "upper": {
+          "file": "frames/L_arch_rear_ir_upper.png",
+          "topic": "/s1/rear/upper/image",
+          "frame_id": "sim_rear_upper_optical",
+          "sim_stamp_ns": 252500000000,
+          "encoding": "mono8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 79.31751543209876,
+            "p5": 10.0,
+            "p25": 57.0,
+            "p50": 92.0,
+            "p75": 106.0,
+            "p95": 117.0,
+            "under_16_fraction": 0.0738329475308642,
+            "at_least_32_fraction": 0.8555893132716049,
+            "at_least_64_fraction": 0.7180145640432098,
+            "over_245_fraction": 0.0
+          }
+        },
+        "lower": {
+          "file": "frames/L_arch_rear_ir_lower.png",
+          "topic": "/s1/rear/lower/image",
+          "frame_id": "sim_rear_lower_optical",
+          "sim_stamp_ns": 252500000000,
+          "encoding": "mono8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 146.45177469135803,
+            "p5": 87.0,
+            "p25": 114.0,
+            "p50": 147.0,
+            "p75": 180.0,
+            "p95": 202.0,
+            "under_16_fraction": 0.0,
+            "at_least_32_fraction": 1.0,
+            "at_least_64_fraction": 0.9987461419753086,
+            "over_245_fraction": 0.0
+          }
+        }
+      },
+      "frame_span_ms": 0.0
+    },
+    {
+      "view": "L_arch",
+      "mode": "front_only_repeat",
+      "reference_sim_ns": 253500000000,
+      "requested_angles_rad": [
+        1.5707963267948966,
+        0.9064253832066532
+      ],
+      "physical_side": "L",
+      "joints": {
+        "sim_stamp_ns": 253504000000,
+        "yaw_pitch_rad": [
+          1.5707963267948966,
+          0.9064253832066532
+        ]
+      },
+      "applied_rear_modes": {
+        "upper": {
+          "sim_stamp_ns": 253500000000,
+          "values": {
+            "mode": "off",
+            "white_light_on": "false"
+          }
+        },
+        "lower": {
+          "sim_stamp_ns": 253500000000,
+          "values": {
+            "mode": "off",
+            "white_light_on": "false"
+          }
+        }
+      },
+      "front_feedback": {
+        "enabled": true,
+        "clock_at_receipt_ns": 253500000000
+      },
+      "eval_pose": {
+        "sim_stamp_ns": 253500000000,
+        "xyz": [
+          10.000002045468598,
+          3.805342029221936e-20,
+          0.049999939203360336
+        ],
+        "quaternion_xyzw": [
+          1.116061080621141e-17,
+          -0.0024998823305145204,
+          9.09498933865799e-20,
+          0.9999968752892849
+        ]
+      },
+      "images": {
+        "fixed": {
+          "file": "frames/L_arch_front_only_repeat_fixed.png",
+          "topic": "/s1/camera/image",
+          "frame_id": "sim_camera_optical",
+          "sim_stamp_ns": 253500000000,
+          "encoding": "rgb8",
+          "width": 640,
+          "height": 512,
+          "luma_dn": {
+            "pixels": 327680,
+            "mean": 111.76324768066407,
+            "p5": 56.0,
+            "p25": 102.0,
+            "p50": 117.0,
+            "p75": 129.0,
+            "p95": 143.0,
+            "under_16_fraction": 0.0116729736328125,
+            "at_least_32_fraction": 0.98173828125,
+            "at_least_64_fraction": 0.9354644775390625,
+            "over_245_fraction": 0.0
+          }
+        },
+        "ptz": {
+          "file": "frames/L_arch_front_only_repeat_ptz.png",
+          "topic": "/s1/inspection/image",
+          "frame_id": "sim_ptz_optical",
+          "sim_stamp_ns": 253500000000,
+          "encoding": "rgb8",
+          "width": 480,
+          "height": 320,
+          "luma_dn": {
+            "pixels": 153600,
+            "mean": 6.9308854166666665,
+            "p5": 6.0,
+            "p25": 6.0,
+            "p50": 7.0,
+            "p75": 7.0,
+            "p95": 8.0,
+            "under_16_fraction": 1.0,
+            "at_least_32_fraction": 0.0,
+            "at_least_64_fraction": 0.0,
+            "over_245_fraction": 0.0
+          }
+        },
+        "upper": {
+          "file": "frames/L_arch_front_only_repeat_upper.png",
+          "topic": "/s1/rear/upper/image",
+          "frame_id": "sim_rear_upper_optical",
+          "sim_stamp_ns": 253500000000,
+          "encoding": "rgb8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 9.225188078703704,
+            "p5": 5.0,
+            "p25": 5.0,
+            "p50": 7.0,
+            "p75": 8.0,
+            "p95": 9.0,
+            "under_16_fraction": 0.9599247685185185,
+            "at_least_32_fraction": 0.022750289351851853,
+            "at_least_64_fraction": 0.02252121913580247,
+            "over_245_fraction": 0.0
+          }
+        },
+        "lower": {
+          "file": "frames/L_arch_front_only_repeat_lower.png",
+          "topic": "/s1/rear/lower/image",
+          "frame_id": "sim_rear_lower_optical",
+          "sim_stamp_ns": 253500000000,
+          "encoding": "rgb8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 4.9553554205246915,
+            "p5": 4.0,
+            "p25": 5.0,
+            "p50": 5.0,
+            "p75": 5.0,
+            "p95": 5.0,
+            "under_16_fraction": 1.0,
+            "at_least_32_fraction": 0.0,
+            "at_least_64_fraction": 0.0,
+            "over_245_fraction": 0.0
+          }
+        }
+      },
+      "frame_span_ms": 0.0
+    },
+    {
+      "view": "R_wall",
+      "mode": "front_only",
+      "reference_sim_ns": 255500000000,
+      "requested_angles_rad": [
+        -1.5707963267948966,
+        -0.0897581741899506
+      ],
+      "physical_side": "R",
+      "joints": {
+        "sim_stamp_ns": 255510000000,
+        "yaw_pitch_rad": [
+          -1.5707963267948966,
+          -0.0897581741899506
+        ]
+      },
+      "applied_rear_modes": {
+        "upper": {
+          "sim_stamp_ns": 255500000000,
+          "values": {
+            "mode": "off",
+            "white_light_on": "false"
+          }
+        },
+        "lower": {
+          "sim_stamp_ns": 255500000000,
+          "values": {
+            "mode": "off",
+            "white_light_on": "false"
+          }
+        }
+      },
+      "front_feedback": {
+        "enabled": true,
+        "clock_at_receipt_ns": 255500000000
+      },
+      "eval_pose": {
+        "sim_stamp_ns": 255500000000,
+        "xyz": [
+          10.000002045468598,
+          3.805342029221936e-20,
+          0.049999939203360336
+        ],
+        "quaternion_xyzw": [
+          1.116061080621141e-17,
+          -0.0024998823305145204,
+          9.09498933865799e-20,
+          0.9999968752892849
+        ]
+      },
+      "images": {
+        "fixed": {
+          "file": "frames/R_wall_front_only_fixed.png",
+          "topic": "/s1/camera/image",
+          "frame_id": "sim_camera_optical",
+          "sim_stamp_ns": 255500000000,
+          "encoding": "rgb8",
+          "width": 640,
+          "height": 512,
+          "luma_dn": {
+            "pixels": 327680,
+            "mean": 111.75545349121094,
+            "p5": 56.0,
+            "p25": 102.0,
+            "p50": 117.0,
+            "p75": 129.0,
+            "p95": 143.0,
+            "under_16_fraction": 0.0117340087890625,
+            "at_least_32_fraction": 0.9817474365234375,
+            "at_least_64_fraction": 0.935345458984375,
+            "over_245_fraction": 0.0
+          }
+        },
+        "ptz": {
+          "file": "frames/R_wall_front_only_ptz.png",
+          "topic": "/s1/inspection/image",
+          "frame_id": "sim_ptz_optical",
+          "sim_stamp_ns": 255500000000,
+          "encoding": "rgb8",
+          "width": 480,
+          "height": 320,
+          "luma_dn": {
+            "pixels": 153600,
+            "mean": 6.7405078125,
+            "p5": 6.0,
+            "p25": 6.0,
+            "p50": 7.0,
+            "p75": 7.0,
+            "p95": 8.0,
+            "under_16_fraction": 1.0,
+            "at_least_32_fraction": 0.0,
+            "at_least_64_fraction": 0.0,
+            "over_245_fraction": 0.0
+          }
+        },
+        "upper": {
+          "file": "frames/R_wall_front_only_upper.png",
+          "topic": "/s1/rear/upper/image",
+          "frame_id": "sim_rear_upper_optical",
+          "sim_stamp_ns": 255500000000,
+          "encoding": "rgb8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 9.22632137345679,
+            "p5": 5.0,
+            "p25": 5.0,
+            "p50": 7.0,
+            "p75": 8.0,
+            "p95": 9.0,
+            "under_16_fraction": 0.9598283179012346,
+            "at_least_32_fraction": 0.022750289351851853,
+            "at_least_64_fraction": 0.02252121913580247,
+            "over_245_fraction": 0.0
+          }
+        },
+        "lower": {
+          "file": "frames/R_wall_front_only_lower.png",
+          "topic": "/s1/rear/lower/image",
+          "frame_id": "sim_rear_lower_optical",
+          "sim_stamp_ns": 255500000000,
+          "encoding": "rgb8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 4.955198688271605,
+            "p5": 4.0,
+            "p25": 5.0,
+            "p50": 5.0,
+            "p75": 5.0,
+            "p95": 5.0,
+            "under_16_fraction": 1.0,
+            "at_least_32_fraction": 0.0,
+            "at_least_64_fraction": 0.0,
+            "over_245_fraction": 0.0
+          }
+        }
+      },
+      "frame_span_ms": 0.0
+    },
+    {
+      "view": "R_wall",
+      "mode": "four_white",
+      "reference_sim_ns": 256500000000,
+      "requested_angles_rad": [
+        -1.5707963267948966,
+        -0.0897581741899506
+      ],
+      "physical_side": "R",
+      "joints": {
+        "sim_stamp_ns": 256496000000,
+        "yaw_pitch_rad": [
+          -1.5707963267948966,
+          -0.0897581741899506
+        ]
+      },
+      "applied_rear_modes": {
+        "upper": {
+          "sim_stamp_ns": 256500000000,
+          "values": {
+            "mode": "white",
+            "white_light_on": "true"
+          }
+        },
+        "lower": {
+          "sim_stamp_ns": 256500000000,
+          "values": {
+            "mode": "white",
+            "white_light_on": "true"
+          }
+        }
+      },
+      "front_feedback": {
+        "enabled": true,
+        "clock_at_receipt_ns": 256500000000
+      },
+      "eval_pose": {
+        "sim_stamp_ns": 256500000000,
+        "xyz": [
+          10.000002045468598,
+          3.805342029221936e-20,
+          0.049999939203360336
+        ],
+        "quaternion_xyzw": [
+          1.116061080621141e-17,
+          -0.0024998823305145204,
+          9.09498933865799e-20,
+          0.9999968752892849
+        ]
+      },
+      "images": {
+        "fixed": {
+          "file": "frames/R_wall_four_white_fixed.png",
+          "topic": "/s1/camera/image",
+          "frame_id": "sim_camera_optical",
+          "sim_stamp_ns": 256500000000,
+          "encoding": "rgb8",
+          "width": 640,
+          "height": 512,
+          "luma_dn": {
+            "pixels": 327680,
+            "mean": 111.76025695800782,
+            "p5": 56.0,
+            "p25": 102.0,
+            "p50": 117.0,
+            "p75": 129.0,
+            "p95": 143.0,
+            "under_16_fraction": 0.011688232421875,
+            "at_least_32_fraction": 0.9816864013671875,
+            "at_least_64_fraction": 0.93553466796875,
+            "over_245_fraction": 0.0
+          }
+        },
+        "ptz": {
+          "file": "frames/R_wall_four_white_ptz.png",
+          "topic": "/s1/inspection/image",
+          "frame_id": "sim_ptz_optical",
+          "sim_stamp_ns": 256500000000,
+          "encoding": "rgb8",
+          "width": 480,
+          "height": 320,
+          "luma_dn": {
+            "pixels": 153600,
+            "mean": 6.7405078125,
+            "p5": 6.0,
+            "p25": 6.0,
+            "p50": 7.0,
+            "p75": 7.0,
+            "p95": 8.0,
+            "under_16_fraction": 1.0,
+            "at_least_32_fraction": 0.0,
+            "at_least_64_fraction": 0.0,
+            "over_245_fraction": 0.0
+          }
+        },
+        "upper": {
+          "file": "frames/R_wall_four_white_upper.png",
+          "topic": "/s1/rear/upper/image",
+          "frame_id": "sim_rear_upper_optical",
+          "sim_stamp_ns": 256500000000,
+          "encoding": "rgb8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 90.21378279320987,
+            "p5": 54.0,
+            "p25": 81.0,
+            "p50": 93.0,
+            "p75": 102.0,
+            "p95": 123.0,
+            "under_16_fraction": 0.0051480516975308645,
+            "at_least_32_fraction": 0.9892698688271605,
+            "at_least_64_fraction": 0.9079619984567902,
+            "over_245_fraction": 0.0
+          }
+        },
+        "lower": {
+          "file": "frames/R_wall_four_white_lower.png",
+          "topic": "/s1/rear/lower/image",
+          "frame_id": "sim_rear_lower_optical",
+          "sim_stamp_ns": 256500000000,
+          "encoding": "rgb8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 107.7984905478395,
+            "p5": 60.0,
+            "p25": 91.0,
+            "p50": 113.0,
+            "p75": 130.0,
+            "p95": 140.0,
+            "under_16_fraction": 0.0036048418209876543,
+            "at_least_32_fraction": 0.9948398919753086,
+            "at_least_64_fraction": 0.9339916087962963,
+            "over_245_fraction": 0.0
+          }
+        }
+      },
+      "frame_span_ms": 0.0
+    },
+    {
+      "view": "R_wall",
+      "mode": "rear_ir",
+      "reference_sim_ns": 257500000000,
+      "requested_angles_rad": [
+        -1.5707963267948966,
+        -0.0897581741899506
+      ],
+      "physical_side": "R",
+      "joints": {
+        "sim_stamp_ns": 257516000000,
+        "yaw_pitch_rad": [
+          -1.5707963267948966,
+          -0.0897581741899506
+        ]
+      },
+      "applied_rear_modes": {
+        "upper": {
+          "sim_stamp_ns": 257500000000,
+          "values": {
+            "mode": "ir",
+            "white_light_on": "false"
+          }
+        },
+        "lower": {
+          "sim_stamp_ns": 257500000000,
+          "values": {
+            "mode": "ir",
+            "white_light_on": "false"
+          }
+        }
+      },
+      "front_feedback": {
+        "enabled": true,
+        "clock_at_receipt_ns": 257500000000
+      },
+      "eval_pose": {
+        "sim_stamp_ns": 257500000000,
+        "xyz": [
+          10.000002045468598,
+          3.805342029221936e-20,
+          0.049999939203360336
+        ],
+        "quaternion_xyzw": [
+          1.116061080621141e-17,
+          -0.0024998823305145204,
+          9.09498933865799e-20,
+          0.9999968752892849
+        ]
+      },
+      "images": {
+        "fixed": {
+          "file": "frames/R_wall_rear_ir_fixed.png",
+          "topic": "/s1/camera/image",
+          "frame_id": "sim_camera_optical",
+          "sim_stamp_ns": 257500000000,
+          "encoding": "rgb8",
+          "width": 640,
+          "height": 512,
+          "luma_dn": {
+            "pixels": 327680,
+            "mean": 111.75910034179688,
+            "p5": 56.0,
+            "p25": 102.0,
+            "p50": 117.0,
+            "p75": 129.0,
+            "p95": 143.0,
+            "under_16_fraction": 0.0116973876953125,
+            "at_least_32_fraction": 0.9817138671875,
+            "at_least_64_fraction": 0.93536376953125,
+            "over_245_fraction": 0.0
+          }
+        },
+        "ptz": {
+          "file": "frames/R_wall_rear_ir_ptz.png",
+          "topic": "/s1/inspection/image",
+          "frame_id": "sim_ptz_optical",
+          "sim_stamp_ns": 257500000000,
+          "encoding": "rgb8",
+          "width": 480,
+          "height": 320,
+          "luma_dn": {
+            "pixels": 153600,
+            "mean": 6.7405078125,
+            "p5": 6.0,
+            "p25": 6.0,
+            "p50": 7.0,
+            "p75": 7.0,
+            "p95": 8.0,
+            "under_16_fraction": 1.0,
+            "at_least_32_fraction": 0.0,
+            "at_least_64_fraction": 0.0,
+            "over_245_fraction": 0.0
+          }
+        },
+        "upper": {
+          "file": "frames/R_wall_rear_ir_upper.png",
+          "topic": "/s1/rear/upper/image",
+          "frame_id": "sim_rear_upper_optical",
+          "sim_stamp_ns": 257500000000,
+          "encoding": "mono8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 79.32476128472223,
+            "p5": 10.0,
+            "p25": 57.0,
+            "p50": 92.0,
+            "p75": 106.0,
+            "p95": 117.0,
+            "under_16_fraction": 0.0738329475308642,
+            "at_least_32_fraction": 0.8556013695987654,
+            "at_least_64_fraction": 0.7180989583333334,
+            "over_245_fraction": 0.0
+          }
+        },
+        "lower": {
+          "file": "frames/R_wall_rear_ir_lower.png",
+          "topic": "/s1/rear/lower/image",
+          "frame_id": "sim_rear_lower_optical",
+          "sim_stamp_ns": 257500000000,
+          "encoding": "mono8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 146.4681351273148,
+            "p5": 87.0,
+            "p25": 114.0,
+            "p50": 147.0,
+            "p75": 180.0,
+            "p95": 202.0,
+            "under_16_fraction": 0.0,
+            "at_least_32_fraction": 1.0,
+            "at_least_64_fraction": 0.9987581983024691,
+            "over_245_fraction": 0.0
+          }
+        }
+      },
+      "frame_span_ms": 0.0
+    },
+    {
+      "view": "R_wall",
+      "mode": "front_only_repeat",
+      "reference_sim_ns": 258500000000,
+      "requested_angles_rad": [
+        -1.5707963267948966,
+        -0.0897581741899506
+      ],
+      "physical_side": "R",
+      "joints": {
+        "sim_stamp_ns": 258502000000,
+        "yaw_pitch_rad": [
+          -1.5707963267948966,
+          -0.0897581741899506
+        ]
+      },
+      "applied_rear_modes": {
+        "upper": {
+          "sim_stamp_ns": 258500000000,
+          "values": {
+            "mode": "off",
+            "white_light_on": "false"
+          }
+        },
+        "lower": {
+          "sim_stamp_ns": 258500000000,
+          "values": {
+            "mode": "off",
+            "white_light_on": "false"
+          }
+        }
+      },
+      "front_feedback": {
+        "enabled": true,
+        "clock_at_receipt_ns": 258500000000
+      },
+      "eval_pose": {
+        "sim_stamp_ns": 258500000000,
+        "xyz": [
+          10.000002045468598,
+          3.805342029221936e-20,
+          0.049999939203360336
+        ],
+        "quaternion_xyzw": [
+          1.116061080621141e-17,
+          -0.0024998823305145204,
+          9.09498933865799e-20,
+          0.9999968752892849
+        ]
+      },
+      "images": {
+        "fixed": {
+          "file": "frames/R_wall_front_only_repeat_fixed.png",
+          "topic": "/s1/camera/image",
+          "frame_id": "sim_camera_optical",
+          "sim_stamp_ns": 258500000000,
+          "encoding": "rgb8",
+          "width": 640,
+          "height": 512,
+          "luma_dn": {
+            "pixels": 327680,
+            "mean": 111.75506896972657,
+            "p5": 56.0,
+            "p25": 102.0,
+            "p50": 117.0,
+            "p75": 129.0,
+            "p95": 143.0,
+            "under_16_fraction": 0.0116973876953125,
+            "at_least_32_fraction": 0.981689453125,
+            "at_least_64_fraction": 0.935467529296875,
+            "over_245_fraction": 0.0
+          }
+        },
+        "ptz": {
+          "file": "frames/R_wall_front_only_repeat_ptz.png",
+          "topic": "/s1/inspection/image",
+          "frame_id": "sim_ptz_optical",
+          "sim_stamp_ns": 258500000000,
+          "encoding": "rgb8",
+          "width": 480,
+          "height": 320,
+          "luma_dn": {
+            "pixels": 153600,
+            "mean": 6.7405078125,
+            "p5": 6.0,
+            "p25": 6.0,
+            "p50": 7.0,
+            "p75": 7.0,
+            "p95": 8.0,
+            "under_16_fraction": 1.0,
+            "at_least_32_fraction": 0.0,
+            "at_least_64_fraction": 0.0,
+            "over_245_fraction": 0.0
+          }
+        },
+        "upper": {
+          "file": "frames/R_wall_front_only_repeat_upper.png",
+          "topic": "/s1/rear/upper/image",
+          "frame_id": "sim_rear_upper_optical",
+          "sim_stamp_ns": 258500000000,
+          "encoding": "rgb8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 9.226453993055555,
+            "p5": 5.0,
+            "p25": 5.0,
+            "p50": 7.0,
+            "p75": 8.0,
+            "p95": 9.0,
+            "under_16_fraction": 0.9598283179012346,
+            "at_least_32_fraction": 0.022762345679012346,
+            "at_least_64_fraction": 0.02252121913580247,
+            "over_245_fraction": 0.0
+          }
+        },
+        "lower": {
+          "file": "frames/R_wall_front_only_repeat_lower.png",
+          "topic": "/s1/rear/lower/image",
+          "frame_id": "sim_rear_lower_optical",
+          "sim_stamp_ns": 258500000000,
+          "encoding": "rgb8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 4.955174575617284,
+            "p5": 4.0,
+            "p25": 5.0,
+            "p50": 5.0,
+            "p75": 5.0,
+            "p95": 5.0,
+            "under_16_fraction": 1.0,
+            "at_least_32_fraction": 0.0,
+            "at_least_64_fraction": 0.0,
+            "over_245_fraction": 0.0
+          }
+        }
+      },
+      "frame_span_ms": 0.0
+    },
+    {
+      "view": "R_arch",
+      "mode": "front_only",
+      "reference_sim_ns": 259500000000,
+      "requested_angles_rad": [
+        -1.5707963267948966,
+        0.9064253832066532
+      ],
+      "physical_side": "R",
+      "joints": {
+        "sim_stamp_ns": 259488000000,
+        "yaw_pitch_rad": [
+          -1.5707963267948966,
+          0.9064253832066532
+        ]
+      },
+      "applied_rear_modes": {
+        "upper": {
+          "sim_stamp_ns": 259500000000,
+          "values": {
+            "mode": "off",
+            "white_light_on": "false"
+          }
+        },
+        "lower": {
+          "sim_stamp_ns": 259500000000,
+          "values": {
+            "mode": "off",
+            "white_light_on": "false"
+          }
+        }
+      },
+      "front_feedback": {
+        "enabled": true,
+        "clock_at_receipt_ns": 259500000000
+      },
+      "eval_pose": {
+        "sim_stamp_ns": 259500000000,
+        "xyz": [
+          10.000002045468598,
+          3.805342029221936e-20,
+          0.049999939203360336
+        ],
+        "quaternion_xyzw": [
+          1.116061080621141e-17,
+          -0.0024998823305145204,
+          9.09498933865799e-20,
+          0.9999968752892849
+        ]
+      },
+      "images": {
+        "fixed": {
+          "file": "frames/R_arch_front_only_fixed.png",
+          "topic": "/s1/camera/image",
+          "frame_id": "sim_camera_optical",
+          "sim_stamp_ns": 259500000000,
+          "encoding": "rgb8",
+          "width": 640,
+          "height": 512,
+          "luma_dn": {
+            "pixels": 327680,
+            "mean": 111.76138610839844,
+            "p5": 56.0,
+            "p25": 102.0,
+            "p50": 117.0,
+            "p75": 129.0,
+            "p95": 143.0,
+            "under_16_fraction": 0.0116729736328125,
+            "at_least_32_fraction": 0.9817413330078125,
+            "at_least_64_fraction": 0.9353607177734375,
+            "over_245_fraction": 0.0
+          }
+        },
+        "ptz": {
+          "file": "frames/R_arch_front_only_ptz.png",
+          "topic": "/s1/inspection/image",
+          "frame_id": "sim_ptz_optical",
+          "sim_stamp_ns": 259500000000,
+          "encoding": "rgb8",
+          "width": 480,
+          "height": 320,
+          "luma_dn": {
+            "pixels": 153600,
+            "mean": 6.931393229166667,
+            "p5": 6.0,
+            "p25": 6.0,
+            "p50": 7.0,
+            "p75": 7.0,
+            "p95": 8.0,
+            "under_16_fraction": 1.0,
+            "at_least_32_fraction": 0.0,
+            "at_least_64_fraction": 0.0,
+            "over_245_fraction": 0.0
+          }
+        },
+        "upper": {
+          "file": "frames/R_arch_front_only_upper.png",
+          "topic": "/s1/rear/upper/image",
+          "frame_id": "sim_rear_upper_optical",
+          "sim_stamp_ns": 259500000000,
+          "encoding": "rgb8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 9.225513599537036,
+            "p5": 5.0,
+            "p25": 5.0,
+            "p50": 7.0,
+            "p75": 8.0,
+            "p95": 9.0,
+            "under_16_fraction": 0.9599006558641975,
+            "at_least_32_fraction": 0.022750289351851853,
+            "at_least_64_fraction": 0.02252121913580247,
+            "over_245_fraction": 0.0
+          }
+        },
+        "lower": {
+          "file": "frames/R_arch_front_only_lower.png",
+          "topic": "/s1/rear/lower/image",
+          "frame_id": "sim_rear_lower_optical",
+          "sim_stamp_ns": 259500000000,
+          "encoding": "rgb8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 4.95531925154321,
+            "p5": 4.0,
+            "p25": 5.0,
+            "p50": 5.0,
+            "p75": 5.0,
+            "p95": 5.0,
+            "under_16_fraction": 1.0,
+            "at_least_32_fraction": 0.0,
+            "at_least_64_fraction": 0.0,
+            "over_245_fraction": 0.0
+          }
+        }
+      },
+      "frame_span_ms": 0.0
+    },
+    {
+      "view": "R_arch",
+      "mode": "four_white",
+      "reference_sim_ns": 260500000000,
+      "requested_angles_rad": [
+        -1.5707963267948966,
+        0.9064253832066532
+      ],
+      "physical_side": "R",
+      "joints": {
+        "sim_stamp_ns": 260508000000,
+        "yaw_pitch_rad": [
+          -1.5707963267948966,
+          0.9064253832066532
+        ]
+      },
+      "applied_rear_modes": {
+        "upper": {
+          "sim_stamp_ns": 260500000000,
+          "values": {
+            "mode": "white",
+            "white_light_on": "true"
+          }
+        },
+        "lower": {
+          "sim_stamp_ns": 260500000000,
+          "values": {
+            "mode": "white",
+            "white_light_on": "true"
+          }
+        }
+      },
+      "front_feedback": {
+        "enabled": true,
+        "clock_at_receipt_ns": 260500000000
+      },
+      "eval_pose": {
+        "sim_stamp_ns": 260500000000,
+        "xyz": [
+          10.000002045468598,
+          3.805342029221936e-20,
+          0.049999939203360336
+        ],
+        "quaternion_xyzw": [
+          1.116061080621141e-17,
+          -0.0024998823305145204,
+          9.09498933865799e-20,
+          0.9999968752892849
+        ]
+      },
+      "images": {
+        "fixed": {
+          "file": "frames/R_arch_four_white_fixed.png",
+          "topic": "/s1/camera/image",
+          "frame_id": "sim_camera_optical",
+          "sim_stamp_ns": 260500000000,
+          "encoding": "rgb8",
+          "width": 640,
+          "height": 512,
+          "luma_dn": {
+            "pixels": 327680,
+            "mean": 111.76173400878906,
+            "p5": 56.0,
+            "p25": 102.0,
+            "p50": 117.0,
+            "p75": 129.0,
+            "p95": 143.0,
+            "under_16_fraction": 0.0117034912109375,
+            "at_least_32_fraction": 0.98167724609375,
+            "at_least_64_fraction": 0.9354095458984375,
+            "over_245_fraction": 0.0
+          }
+        },
+        "ptz": {
+          "file": "frames/R_arch_four_white_ptz.png",
+          "topic": "/s1/inspection/image",
+          "frame_id": "sim_ptz_optical",
+          "sim_stamp_ns": 260500000000,
+          "encoding": "rgb8",
+          "width": 480,
+          "height": 320,
+          "luma_dn": {
+            "pixels": 153600,
+            "mean": 6.931393229166667,
+            "p5": 6.0,
+            "p25": 6.0,
+            "p50": 7.0,
+            "p75": 7.0,
+            "p95": 8.0,
+            "under_16_fraction": 1.0,
+            "at_least_32_fraction": 0.0,
+            "at_least_64_fraction": 0.0,
+            "over_245_fraction": 0.0
+          }
+        },
+        "upper": {
+          "file": "frames/R_arch_four_white_upper.png",
+          "topic": "/s1/rear/upper/image",
+          "frame_id": "sim_rear_upper_optical",
+          "sim_stamp_ns": 260500000000,
+          "encoding": "rgb8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 90.21326437114197,
+            "p5": 54.0,
+            "p25": 81.0,
+            "p50": 93.0,
+            "p75": 102.0,
+            "p95": 123.0,
+            "under_16_fraction": 0.0051480516975308645,
+            "at_least_32_fraction": 0.9892698688271605,
+            "at_least_64_fraction": 0.9079740547839507,
+            "over_245_fraction": 0.0
+          }
+        },
+        "lower": {
+          "file": "frames/R_arch_four_white_lower.png",
+          "topic": "/s1/rear/lower/image",
+          "frame_id": "sim_rear_lower_optical",
+          "sim_stamp_ns": 260500000000,
+          "encoding": "rgb8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 107.79929832175925,
+            "p5": 60.0,
+            "p25": 91.0,
+            "p50": 113.0,
+            "p75": 130.0,
+            "p95": 140.0,
+            "under_16_fraction": 0.0036048418209876543,
+            "at_least_32_fraction": 0.9948398919753086,
+            "at_least_64_fraction": 0.9340398341049383,
+            "over_245_fraction": 0.0
+          }
+        }
+      },
+      "frame_span_ms": 0.0
+    },
+    {
+      "view": "R_arch",
+      "mode": "rear_ir",
+      "reference_sim_ns": 261500000000,
+      "requested_angles_rad": [
+        -1.5707963267948966,
+        0.9064253832066532
+      ],
+      "physical_side": "R",
+      "joints": {
+        "sim_stamp_ns": 261494000000,
+        "yaw_pitch_rad": [
+          -1.5707963267948966,
+          0.9064253832066532
+        ]
+      },
+      "applied_rear_modes": {
+        "upper": {
+          "sim_stamp_ns": 261500000000,
+          "values": {
+            "mode": "ir",
+            "white_light_on": "false"
+          }
+        },
+        "lower": {
+          "sim_stamp_ns": 261500000000,
+          "values": {
+            "mode": "ir",
+            "white_light_on": "false"
+          }
+        }
+      },
+      "front_feedback": {
+        "enabled": true,
+        "clock_at_receipt_ns": 261501000000
+      },
+      "eval_pose": {
+        "sim_stamp_ns": 261500000000,
+        "xyz": [
+          10.000002045468598,
+          3.805342029221936e-20,
+          0.049999939203360336
+        ],
+        "quaternion_xyzw": [
+          1.116061080621141e-17,
+          -0.0024998823305145204,
+          9.09498933865799e-20,
+          0.9999968752892849
+        ]
+      },
+      "images": {
+        "fixed": {
+          "file": "frames/R_arch_rear_ir_fixed.png",
+          "topic": "/s1/camera/image",
+          "frame_id": "sim_camera_optical",
+          "sim_stamp_ns": 261500000000,
+          "encoding": "rgb8",
+          "width": 640,
+          "height": 512,
+          "luma_dn": {
+            "pixels": 327680,
+            "mean": 111.75790405273438,
+            "p5": 56.0,
+            "p25": 102.0,
+            "p50": 117.0,
+            "p75": 129.0,
+            "p95": 143.0,
+            "under_16_fraction": 0.011688232421875,
+            "at_least_32_fraction": 0.981683349609375,
+            "at_least_64_fraction": 0.93533935546875,
+            "over_245_fraction": 0.0
+          }
+        },
+        "ptz": {
+          "file": "frames/R_arch_rear_ir_ptz.png",
+          "topic": "/s1/inspection/image",
+          "frame_id": "sim_ptz_optical",
+          "sim_stamp_ns": 261500000000,
+          "encoding": "rgb8",
+          "width": 480,
+          "height": 320,
+          "luma_dn": {
+            "pixels": 153600,
+            "mean": 6.931393229166667,
+            "p5": 6.0,
+            "p25": 6.0,
+            "p50": 7.0,
+            "p75": 7.0,
+            "p95": 8.0,
+            "under_16_fraction": 1.0,
+            "at_least_32_fraction": 0.0,
+            "at_least_64_fraction": 0.0,
+            "over_245_fraction": 0.0
+          }
+        },
+        "upper": {
+          "file": "frames/R_arch_rear_ir_upper.png",
+          "topic": "/s1/rear/upper/image",
+          "frame_id": "sim_rear_upper_optical",
+          "sim_stamp_ns": 261500000000,
+          "encoding": "mono8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 79.31310281635803,
+            "p5": 10.0,
+            "p25": 57.0,
+            "p50": 92.0,
+            "p75": 106.0,
+            "p95": 117.0,
+            "under_16_fraction": 0.0738329475308642,
+            "at_least_32_fraction": 0.8555772569444444,
+            "at_least_64_fraction": 0.7180145640432098,
+            "over_245_fraction": 0.0
+          }
+        },
+        "lower": {
+          "file": "frames/R_arch_rear_ir_lower.png",
+          "topic": "/s1/rear/lower/image",
+          "frame_id": "sim_rear_lower_optical",
+          "sim_stamp_ns": 261500000000,
+          "encoding": "mono8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 146.44294945987653,
+            "p5": 87.0,
+            "p25": 114.0,
+            "p50": 147.0,
+            "p75": 180.0,
+            "p95": 202.0,
+            "under_16_fraction": 0.0,
+            "at_least_32_fraction": 1.0,
+            "at_least_64_fraction": 0.9987340856481481,
+            "over_245_fraction": 0.0
+          }
+        }
+      },
+      "frame_span_ms": 0.0
+    },
+    {
+      "view": "R_arch",
+      "mode": "front_only_repeat",
+      "reference_sim_ns": 262500000000,
+      "requested_angles_rad": [
+        -1.5707963267948966,
+        0.9064253832066532
+      ],
+      "physical_side": "R",
+      "joints": {
+        "sim_stamp_ns": 262514000000,
+        "yaw_pitch_rad": [
+          -1.5707963267948966,
+          0.9064253832066532
+        ]
+      },
+      "applied_rear_modes": {
+        "upper": {
+          "sim_stamp_ns": 262500000000,
+          "values": {
+            "mode": "off",
+            "white_light_on": "false"
+          }
+        },
+        "lower": {
+          "sim_stamp_ns": 262500000000,
+          "values": {
+            "mode": "off",
+            "white_light_on": "false"
+          }
+        }
+      },
+      "front_feedback": {
+        "enabled": true,
+        "clock_at_receipt_ns": 262501000000
+      },
+      "eval_pose": {
+        "sim_stamp_ns": 262500000000,
+        "xyz": [
+          10.000002045468598,
+          3.805342029221936e-20,
+          0.049999939203360336
+        ],
+        "quaternion_xyzw": [
+          1.116061080621141e-17,
+          -0.0024998823305145204,
+          9.09498933865799e-20,
+          0.9999968752892849
+        ]
+      },
+      "images": {
+        "fixed": {
+          "file": "frames/R_arch_front_only_repeat_fixed.png",
+          "topic": "/s1/camera/image",
+          "frame_id": "sim_camera_optical",
+          "sim_stamp_ns": 262500000000,
+          "encoding": "rgb8",
+          "width": 640,
+          "height": 512,
+          "luma_dn": {
+            "pixels": 327680,
+            "mean": 111.75745849609375,
+            "p5": 56.0,
+            "p25": 102.0,
+            "p50": 117.0,
+            "p75": 129.0,
+            "p95": 143.0,
+            "under_16_fraction": 0.011712646484375,
+            "at_least_32_fraction": 0.981683349609375,
+            "at_least_64_fraction": 0.9352325439453125,
+            "over_245_fraction": 0.0
+          }
+        },
+        "ptz": {
+          "file": "frames/R_arch_front_only_repeat_ptz.png",
+          "topic": "/s1/inspection/image",
+          "frame_id": "sim_ptz_optical",
+          "sim_stamp_ns": 262500000000,
+          "encoding": "rgb8",
+          "width": 480,
+          "height": 320,
+          "luma_dn": {
+            "pixels": 153600,
+            "mean": 6.931393229166667,
+            "p5": 6.0,
+            "p25": 6.0,
+            "p50": 7.0,
+            "p75": 7.0,
+            "p95": 8.0,
+            "under_16_fraction": 1.0,
+            "at_least_32_fraction": 0.0,
+            "at_least_64_fraction": 0.0,
+            "over_245_fraction": 0.0
+          }
+        },
+        "upper": {
+          "file": "frames/R_arch_front_only_repeat_upper.png",
+          "topic": "/s1/rear/upper/image",
+          "frame_id": "sim_rear_upper_optical",
+          "sim_stamp_ns": 262500000000,
+          "encoding": "rgb8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 9.225923514660494,
+            "p5": 5.0,
+            "p25": 5.0,
+            "p50": 7.0,
+            "p75": 8.0,
+            "p95": 9.0,
+            "under_16_fraction": 0.9598644868827161,
+            "at_least_32_fraction": 0.022750289351851853,
+            "at_least_64_fraction": 0.02252121913580247,
+            "over_245_fraction": 0.0
+          }
+        },
+        "lower": {
+          "file": "frames/R_arch_front_only_repeat_lower.png",
+          "topic": "/s1/rear/lower/image",
+          "frame_id": "sim_rear_lower_optical",
+          "sim_stamp_ns": 262500000000,
+          "encoding": "rgb8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 4.955271026234568,
+            "p5": 4.0,
+            "p25": 5.0,
+            "p50": 5.0,
+            "p75": 5.0,
+            "p95": 5.0,
+            "under_16_fraction": 1.0,
+            "at_least_32_fraction": 0.0,
+            "at_least_64_fraction": 0.0,
+            "over_245_fraction": 0.0
+          }
+        }
+      },
+      "frame_span_ms": 0.0
+    },
+    {
+      "view": "rear",
+      "mode": "front_only",
+      "reference_sim_ns": 265000000000,
+      "requested_angles_rad": [
+        3.141592653589793,
+        0.0
+      ],
+      "physical_side": null,
+      "joints": {
+        "sim_stamp_ns": 264996000000,
+        "yaw_pitch_rad": [
+          3.141592653589793,
+          2.3320789296636874e-21
+        ]
+      },
+      "applied_rear_modes": {
+        "upper": {
+          "sim_stamp_ns": 265000000000,
+          "values": {
+            "mode": "off",
+            "white_light_on": "false"
+          }
+        },
+        "lower": {
+          "sim_stamp_ns": 265000000000,
+          "values": {
+            "mode": "off",
+            "white_light_on": "false"
+          }
+        }
+      },
+      "front_feedback": {
+        "enabled": true,
+        "clock_at_receipt_ns": 264997000000
+      },
+      "eval_pose": {
+        "sim_stamp_ns": 265000000000,
+        "xyz": [
+          10.000002045468598,
+          3.805342029221936e-20,
+          0.049999939203360336
+        ],
+        "quaternion_xyzw": [
+          1.116061080621141e-17,
+          -0.0024998823305145204,
+          9.09498933865799e-20,
+          0.9999968752892849
+        ]
+      },
+      "images": {
+        "fixed": {
+          "file": "frames/rear_front_only_fixed.png",
+          "topic": "/s1/camera/image",
+          "frame_id": "sim_camera_optical",
+          "sim_stamp_ns": 265000000000,
+          "encoding": "rgb8",
+          "width": 640,
+          "height": 512,
+          "luma_dn": {
+            "pixels": 327680,
+            "mean": 111.76203308105468,
+            "p5": 56.0,
+            "p25": 102.0,
+            "p50": 117.0,
+            "p75": 129.0,
+            "p95": 143.0,
+            "under_16_fraction": 0.0117095947265625,
+            "at_least_32_fraction": 0.9817230224609375,
+            "at_least_64_fraction": 0.9354278564453125,
+            "over_245_fraction": 0.0
+          }
+        },
+        "ptz": {
+          "file": "frames/rear_front_only_ptz.png",
+          "topic": "/s1/inspection/image",
+          "frame_id": "sim_ptz_optical",
+          "sim_stamp_ns": 265000000000,
+          "encoding": "rgb8",
+          "width": 480,
+          "height": 320,
+          "luma_dn": {
+            "pixels": 153600,
+            "mean": 12.212890625,
+            "p5": 5.0,
+            "p25": 7.0,
+            "p50": 8.0,
+            "p75": 15.0,
+            "p95": 15.0,
+            "under_16_fraction": 0.9684700520833334,
+            "at_least_32_fraction": 0.017200520833333333,
+            "at_least_64_fraction": 0.01705078125,
+            "over_245_fraction": 0.0
+          }
+        },
+        "upper": {
+          "file": "frames/rear_front_only_upper.png",
+          "topic": "/s1/rear/upper/image",
+          "frame_id": "sim_rear_upper_optical",
+          "sim_stamp_ns": 265000000000,
+          "encoding": "rgb8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 9.225043402777779,
+            "p5": 5.0,
+            "p25": 5.0,
+            "p50": 7.0,
+            "p75": 8.0,
+            "p95": 9.0,
+            "under_16_fraction": 0.959936824845679,
+            "at_least_32_fraction": 0.022750289351851853,
+            "at_least_64_fraction": 0.02252121913580247,
+            "over_245_fraction": 0.0
+          }
+        },
+        "lower": {
+          "file": "frames/rear_front_only_lower.png",
+          "topic": "/s1/rear/lower/image",
+          "frame_id": "sim_rear_lower_optical",
+          "sim_stamp_ns": 265000000000,
+          "encoding": "rgb8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 4.955367476851852,
+            "p5": 4.0,
+            "p25": 5.0,
+            "p50": 5.0,
+            "p75": 5.0,
+            "p95": 5.0,
+            "under_16_fraction": 1.0,
+            "at_least_32_fraction": 0.0,
+            "at_least_64_fraction": 0.0,
+            "over_245_fraction": 0.0
+          }
+        }
+      },
+      "frame_span_ms": 0.0
+    },
+    {
+      "view": "rear",
+      "mode": "four_white",
+      "reference_sim_ns": 266000000000,
+      "requested_angles_rad": [
+        3.141592653589793,
+        0.0
+      ],
+      "physical_side": null,
+      "joints": {
+        "sim_stamp_ns": 266016000000,
+        "yaw_pitch_rad": [
+          3.141592653589793,
+          -4.819716126054735e-21
+        ]
+      },
+      "applied_rear_modes": {
+        "upper": {
+          "sim_stamp_ns": 266000000000,
+          "values": {
+            "mode": "white",
+            "white_light_on": "true"
+          }
+        },
+        "lower": {
+          "sim_stamp_ns": 266000000000,
+          "values": {
+            "mode": "white",
+            "white_light_on": "true"
+          }
+        }
+      },
+      "front_feedback": {
+        "enabled": true,
+        "clock_at_receipt_ns": 266001000000
+      },
+      "eval_pose": {
+        "sim_stamp_ns": 266000000000,
+        "xyz": [
+          10.000002045468598,
+          3.805342029221936e-20,
+          0.049999939203360336
+        ],
+        "quaternion_xyzw": [
+          1.116061080621141e-17,
+          -0.0024998823305145204,
+          9.09498933865799e-20,
+          0.9999968752892849
+        ]
+      },
+      "images": {
+        "fixed": {
+          "file": "frames/rear_four_white_fixed.png",
+          "topic": "/s1/camera/image",
+          "frame_id": "sim_camera_optical",
+          "sim_stamp_ns": 266000000000,
+          "encoding": "rgb8",
+          "width": 640,
+          "height": 512,
+          "luma_dn": {
+            "pixels": 327680,
+            "mean": 111.75918884277344,
+            "p5": 56.0,
+            "p25": 102.0,
+            "p50": 117.0,
+            "p75": 129.0,
+            "p95": 143.0,
+            "under_16_fraction": 0.0117095947265625,
+            "at_least_32_fraction": 0.9816864013671875,
+            "at_least_64_fraction": 0.935443115234375,
+            "over_245_fraction": 0.0
+          }
+        },
+        "ptz": {
+          "file": "frames/rear_four_white_ptz.png",
+          "topic": "/s1/inspection/image",
+          "frame_id": "sim_ptz_optical",
+          "sim_stamp_ns": 266000000000,
+          "encoding": "rgb8",
+          "width": 480,
+          "height": 320,
+          "luma_dn": {
+            "pixels": 153600,
+            "mean": 44.24607421875,
+            "p5": 7.0,
+            "p25": 15.0,
+            "p50": 15.0,
+            "p75": 80.0,
+            "p95": 116.0,
+            "under_16_fraction": 0.5476692708333334,
+            "at_least_32_fraction": 0.44574869791666666,
+            "at_least_64_fraction": 0.36888020833333335,
+            "over_245_fraction": 0.0
+          }
+        },
+        "upper": {
+          "file": "frames/rear_four_white_upper.png",
+          "topic": "/s1/rear/upper/image",
+          "frame_id": "sim_rear_upper_optical",
+          "sim_stamp_ns": 266000000000,
+          "encoding": "rgb8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 90.21076871141975,
+            "p5": 54.0,
+            "p25": 81.0,
+            "p50": 93.0,
+            "p75": 102.0,
+            "p95": 123.0,
+            "under_16_fraction": 0.0051480516975308645,
+            "at_least_32_fraction": 0.9892698688271605,
+            "at_least_64_fraction": 0.9079378858024691,
+            "over_245_fraction": 0.0
+          }
+        },
+        "lower": {
+          "file": "frames/rear_four_white_lower.png",
+          "topic": "/s1/rear/lower/image",
+          "frame_id": "sim_rear_lower_optical",
+          "sim_stamp_ns": 266000000000,
+          "encoding": "rgb8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 107.78873697916667,
+            "p5": 60.0,
+            "p25": 91.0,
+            "p50": 113.0,
+            "p75": 130.0,
+            "p95": 140.0,
+            "under_16_fraction": 0.0036048418209876543,
+            "at_least_32_fraction": 0.9948398919753086,
+            "at_least_64_fraction": 0.9340157214506173,
+            "over_245_fraction": 0.0
+          }
+        }
+      },
+      "frame_span_ms": 0.0
+    },
+    {
+      "view": "rear",
+      "mode": "rear_ir",
+      "reference_sim_ns": 268000000000,
+      "requested_angles_rad": [
+        3.141592653589793,
+        0.0
+      ],
+      "physical_side": null,
+      "joints": {
+        "sim_stamp_ns": 267988000000,
+        "yaw_pitch_rad": [
+          3.141592653589793,
+          -8.09524321504509e-21
+        ]
+      },
+      "applied_rear_modes": {
+        "upper": {
+          "sim_stamp_ns": 268000000000,
+          "values": {
+            "mode": "ir",
+            "white_light_on": "false"
+          }
+        },
+        "lower": {
+          "sim_stamp_ns": 268000000000,
+          "values": {
+            "mode": "ir",
+            "white_light_on": "false"
+          }
+        }
+      },
+      "front_feedback": {
+        "enabled": true,
+        "clock_at_receipt_ns": 268001000000
+      },
+      "eval_pose": {
+        "sim_stamp_ns": 268000000000,
+        "xyz": [
+          10.000002045468598,
+          3.805342029221936e-20,
+          0.049999939203360336
+        ],
+        "quaternion_xyzw": [
+          1.116061080621141e-17,
+          -0.0024998823305145204,
+          9.09498933865799e-20,
+          0.9999968752892849
+        ]
+      },
+      "images": {
+        "fixed": {
+          "file": "frames/rear_rear_ir_fixed.png",
+          "topic": "/s1/camera/image",
+          "frame_id": "sim_camera_optical",
+          "sim_stamp_ns": 268000000000,
+          "encoding": "rgb8",
+          "width": 640,
+          "height": 512,
+          "luma_dn": {
+            "pixels": 327680,
+            "mean": 111.76110534667968,
+            "p5": 56.0,
+            "p25": 102.0,
+            "p50": 117.0,
+            "p75": 129.0,
+            "p95": 143.0,
+            "under_16_fraction": 0.01170654296875,
+            "at_least_32_fraction": 0.9817108154296875,
+            "at_least_64_fraction": 0.935430908203125,
+            "over_245_fraction": 0.0
+          }
+        },
+        "ptz": {
+          "file": "frames/rear_rear_ir_ptz.png",
+          "topic": "/s1/inspection/image",
+          "frame_id": "sim_ptz_optical",
+          "sim_stamp_ns": 268000000000,
+          "encoding": "rgb8",
+          "width": 480,
+          "height": 320,
+          "luma_dn": {
+            "pixels": 153600,
+            "mean": 12.212994791666667,
+            "p5": 5.0,
+            "p25": 7.0,
+            "p50": 8.0,
+            "p75": 15.0,
+            "p95": 15.0,
+            "under_16_fraction": 0.9684635416666667,
+            "at_least_32_fraction": 0.017200520833333333,
+            "at_least_64_fraction": 0.01705078125,
+            "over_245_fraction": 0.0
+          }
+        },
+        "upper": {
+          "file": "frames/rear_rear_ir_upper.png",
+          "topic": "/s1/rear/upper/image",
+          "frame_id": "sim_rear_upper_optical",
+          "sim_stamp_ns": 268000000000,
+          "encoding": "mono8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 79.32841435185185,
+            "p5": 10.0,
+            "p25": 57.0,
+            "p50": 92.0,
+            "p75": 106.0,
+            "p95": 117.0,
+            "under_16_fraction": 0.07380883487654322,
+            "at_least_32_fraction": 0.8556737075617284,
+            "at_least_64_fraction": 0.7180989583333334,
+            "over_245_fraction": 0.0
+          }
+        },
+        "lower": {
+          "file": "frames/rear_rear_ir_lower.png",
+          "topic": "/s1/rear/lower/image",
+          "frame_id": "sim_rear_lower_optical",
+          "sim_stamp_ns": 268000000000,
+          "encoding": "mono8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 146.47425974151236,
+            "p5": 87.0,
+            "p25": 114.0,
+            "p50": 147.0,
+            "p75": 180.0,
+            "p95": 202.0,
+            "under_16_fraction": 0.0,
+            "at_least_32_fraction": 1.0,
+            "at_least_64_fraction": 0.9987461419753086,
+            "over_245_fraction": 0.0
+          }
+        }
+      },
+      "frame_span_ms": 0.0
+    },
+    {
+      "view": "rear",
+      "mode": "upper_ir",
+      "reference_sim_ns": 269000000000,
+      "requested_angles_rad": [
+        3.141592653589793,
+        0.0
+      ],
+      "physical_side": null,
+      "joints": {
+        "sim_stamp_ns": 269008000000,
+        "yaw_pitch_rad": [
+          3.141592653589793,
+          -1.0815747455868836e-20
+        ]
+      },
+      "applied_rear_modes": {
+        "upper": {
+          "sim_stamp_ns": 269000000000,
+          "values": {
+            "mode": "ir",
+            "white_light_on": "false"
+          }
+        },
+        "lower": {
+          "sim_stamp_ns": 269000000000,
+          "values": {
+            "mode": "off",
+            "white_light_on": "false"
+          }
+        }
+      },
+      "front_feedback": {
+        "enabled": true,
+        "clock_at_receipt_ns": 269001000000
+      },
+      "eval_pose": {
+        "sim_stamp_ns": 269000000000,
+        "xyz": [
+          10.000002045468598,
+          3.805342029221936e-20,
+          0.049999939203360336
+        ],
+        "quaternion_xyzw": [
+          1.116061080621141e-17,
+          -0.0024998823305145204,
+          9.09498933865799e-20,
+          0.9999968752892849
+        ]
+      },
+      "images": {
+        "fixed": {
+          "file": "frames/rear_upper_ir_fixed.png",
+          "topic": "/s1/camera/image",
+          "frame_id": "sim_camera_optical",
+          "sim_stamp_ns": 269000000000,
+          "encoding": "rgb8",
+          "width": 640,
+          "height": 512,
+          "luma_dn": {
+            "pixels": 327680,
+            "mean": 111.75896911621093,
+            "p5": 56.0,
+            "p25": 102.0,
+            "p50": 117.0,
+            "p75": 129.0,
+            "p95": 143.0,
+            "under_16_fraction": 0.011688232421875,
+            "at_least_32_fraction": 0.981695556640625,
+            "at_least_64_fraction": 0.9355133056640625,
+            "over_245_fraction": 0.0
+          }
+        },
+        "ptz": {
+          "file": "frames/rear_upper_ir_ptz.png",
+          "topic": "/s1/inspection/image",
+          "frame_id": "sim_ptz_optical",
+          "sim_stamp_ns": 269000000000,
+          "encoding": "rgb8",
+          "width": 480,
+          "height": 320,
+          "luma_dn": {
+            "pixels": 153600,
+            "mean": 12.213216145833334,
+            "p5": 5.0,
+            "p25": 7.0,
+            "p50": 8.0,
+            "p75": 15.0,
+            "p95": 15.0,
+            "under_16_fraction": 0.9684765625,
+            "at_least_32_fraction": 0.017200520833333333,
+            "at_least_64_fraction": 0.01705078125,
+            "over_245_fraction": 0.0
+          }
+        },
+        "upper": {
+          "file": "frames/rear_upper_ir_upper.png",
+          "topic": "/s1/rear/upper/image",
+          "frame_id": "sim_rear_upper_optical",
+          "sim_stamp_ns": 269000000000,
+          "encoding": "mono8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 79.32228973765432,
+            "p5": 10.0,
+            "p25": 57.0,
+            "p50": 92.0,
+            "p75": 106.0,
+            "p95": 117.0,
+            "under_16_fraction": 0.0738329475308642,
+            "at_least_32_fraction": 0.8556013695987654,
+            "at_least_64_fraction": 0.7180869020061729,
+            "over_245_fraction": 0.0
+          }
+        },
+        "lower": {
+          "file": "frames/rear_upper_ir_lower.png",
+          "topic": "/s1/rear/lower/image",
+          "frame_id": "sim_rear_lower_optical",
+          "sim_stamp_ns": 269000000000,
+          "encoding": "rgb8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 4.955295138888889,
+            "p5": 4.0,
+            "p25": 5.0,
+            "p50": 5.0,
+            "p75": 5.0,
+            "p95": 5.0,
+            "under_16_fraction": 1.0,
+            "at_least_32_fraction": 0.0,
+            "at_least_64_fraction": 0.0,
+            "over_245_fraction": 0.0
+          }
+        }
+      },
+      "frame_span_ms": 0.0
+    },
+    {
+      "view": "rear",
+      "mode": "lower_ir",
+      "reference_sim_ns": 270000000000,
+      "requested_angles_rad": [
+        3.141592653589793,
+        0.0
+      ],
+      "physical_side": null,
+      "joints": {
+        "sim_stamp_ns": 269994000000,
+        "yaw_pitch_rad": [
+          3.141592653589793,
+          6.477983569191851e-23
+        ]
+      },
+      "applied_rear_modes": {
+        "upper": {
+          "sim_stamp_ns": 270000000000,
+          "values": {
+            "mode": "off",
+            "white_light_on": "false"
+          }
+        },
+        "lower": {
+          "sim_stamp_ns": 270000000000,
+          "values": {
+            "mode": "ir",
+            "white_light_on": "false"
+          }
+        }
+      },
+      "front_feedback": {
+        "enabled": true,
+        "clock_at_receipt_ns": 269997000000
+      },
+      "eval_pose": {
+        "sim_stamp_ns": 270000000000,
+        "xyz": [
+          10.000002045468598,
+          3.805342029221936e-20,
+          0.049999939203360336
+        ],
+        "quaternion_xyzw": [
+          1.116061080621141e-17,
+          -0.0024998823305145204,
+          9.09498933865799e-20,
+          0.9999968752892849
+        ]
+      },
+      "images": {
+        "fixed": {
+          "file": "frames/rear_lower_ir_fixed.png",
+          "topic": "/s1/camera/image",
+          "frame_id": "sim_camera_optical",
+          "sim_stamp_ns": 270000000000,
+          "encoding": "rgb8",
+          "width": 640,
+          "height": 512,
+          "luma_dn": {
+            "pixels": 327680,
+            "mean": 111.75831909179688,
+            "p5": 56.0,
+            "p25": 102.0,
+            "p50": 117.0,
+            "p75": 129.0,
+            "p95": 143.0,
+            "under_16_fraction": 0.01170654296875,
+            "at_least_32_fraction": 0.9817718505859375,
+            "at_least_64_fraction": 0.935333251953125,
+            "over_245_fraction": 0.0
+          }
+        },
+        "ptz": {
+          "file": "frames/rear_lower_ir_ptz.png",
+          "topic": "/s1/inspection/image",
+          "frame_id": "sim_ptz_optical",
+          "sim_stamp_ns": 270000000000,
+          "encoding": "rgb8",
+          "width": 480,
+          "height": 320,
+          "luma_dn": {
+            "pixels": 153600,
+            "mean": 12.213528645833334,
+            "p5": 5.0,
+            "p25": 7.0,
+            "p50": 8.0,
+            "p75": 15.0,
+            "p95": 15.0,
+            "under_16_fraction": 0.9684440104166666,
+            "at_least_32_fraction": 0.017200520833333333,
+            "at_least_64_fraction": 0.01705078125,
+            "over_245_fraction": 0.0
+          }
+        },
+        "upper": {
+          "file": "frames/rear_lower_ir_upper.png",
+          "topic": "/s1/rear/upper/image",
+          "frame_id": "sim_rear_upper_optical",
+          "sim_stamp_ns": 270000000000,
+          "encoding": "rgb8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 9.226393711419753,
+            "p5": 5.0,
+            "p25": 5.0,
+            "p50": 7.0,
+            "p75": 8.0,
+            "p95": 9.0,
+            "under_16_fraction": 0.9598283179012346,
+            "at_least_32_fraction": 0.022762345679012346,
+            "at_least_64_fraction": 0.02252121913580247,
+            "over_245_fraction": 0.0
+          }
+        },
+        "lower": {
+          "file": "frames/rear_lower_ir_lower.png",
+          "topic": "/s1/rear/lower/image",
+          "frame_id": "sim_rear_lower_optical",
+          "sim_stamp_ns": 270000000000,
+          "encoding": "mono8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 146.44362461419752,
+            "p5": 87.0,
+            "p25": 114.0,
+            "p50": 147.0,
+            "p75": 180.0,
+            "p95": 202.0,
+            "under_16_fraction": 0.0,
+            "at_least_32_fraction": 1.0,
+            "at_least_64_fraction": 0.9987340856481481,
+            "over_245_fraction": 0.0
+          }
+        }
+      },
+      "frame_span_ms": 0.0
+    },
+    {
+      "view": "rear",
+      "mode": "front_only_repeat",
+      "reference_sim_ns": 271000000000,
+      "requested_angles_rad": [
+        3.141592653589793,
+        0.0
+      ],
+      "physical_side": null,
+      "joints": {
+        "sim_stamp_ns": 271014000000,
+        "yaw_pitch_rad": [
+          3.141592653589793,
+          -1.4065823234703217e-21
+        ]
+      },
+      "applied_rear_modes": {
+        "upper": {
+          "sim_stamp_ns": 271000000000,
+          "values": {
+            "mode": "off",
+            "white_light_on": "false"
+          }
+        },
+        "lower": {
+          "sim_stamp_ns": 271000000000,
+          "values": {
+            "mode": "off",
+            "white_light_on": "false"
+          }
+        }
+      },
+      "front_feedback": {
+        "enabled": true,
+        "clock_at_receipt_ns": 270997000000
+      },
+      "eval_pose": {
+        "sim_stamp_ns": 271000000000,
+        "xyz": [
+          10.000002045468598,
+          3.805342029221936e-20,
+          0.049999939203360336
+        ],
+        "quaternion_xyzw": [
+          1.116061080621141e-17,
+          -0.0024998823305145204,
+          9.09498933865799e-20,
+          0.9999968752892849
+        ]
+      },
+      "images": {
+        "fixed": {
+          "file": "frames/rear_front_only_repeat_fixed.png",
+          "topic": "/s1/camera/image",
+          "frame_id": "sim_camera_optical",
+          "sim_stamp_ns": 271000000000,
+          "encoding": "rgb8",
+          "width": 640,
+          "height": 512,
+          "luma_dn": {
+            "pixels": 327680,
+            "mean": 111.76033630371094,
+            "p5": 56.0,
+            "p25": 102.0,
+            "p50": 117.0,
+            "p75": 129.0,
+            "p95": 143.0,
+            "under_16_fraction": 0.011700439453125,
+            "at_least_32_fraction": 0.981634521484375,
+            "at_least_64_fraction": 0.935418701171875,
+            "over_245_fraction": 0.0
+          }
+        },
+        "ptz": {
+          "file": "frames/rear_front_only_repeat_ptz.png",
+          "topic": "/s1/inspection/image",
+          "frame_id": "sim_ptz_optical",
+          "sim_stamp_ns": 271000000000,
+          "encoding": "rgb8",
+          "width": 480,
+          "height": 320,
+          "luma_dn": {
+            "pixels": 153600,
+            "mean": 12.213170572916667,
+            "p5": 5.0,
+            "p25": 7.0,
+            "p50": 8.0,
+            "p75": 15.0,
+            "p95": 15.0,
+            "under_16_fraction": 0.9684765625,
+            "at_least_32_fraction": 0.017200520833333333,
+            "at_least_64_fraction": 0.01705078125,
+            "over_245_fraction": 0.0
+          }
+        },
+        "upper": {
+          "file": "frames/rear_front_only_repeat_upper.png",
+          "topic": "/s1/rear/upper/image",
+          "frame_id": "sim_rear_upper_optical",
+          "sim_stamp_ns": 271000000000,
+          "encoding": "rgb8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 9.225537712191358,
+            "p5": 5.0,
+            "p25": 5.0,
+            "p50": 7.0,
+            "p75": 8.0,
+            "p95": 9.0,
+            "under_16_fraction": 0.9598885995370371,
+            "at_least_32_fraction": 0.022750289351851853,
+            "at_least_64_fraction": 0.02252121913580247,
+            "over_245_fraction": 0.0
+          }
+        },
+        "lower": {
+          "file": "frames/rear_front_only_repeat_lower.png",
+          "topic": "/s1/rear/lower/image",
+          "frame_id": "sim_rear_lower_optical",
+          "sim_stamp_ns": 271000000000,
+          "encoding": "rgb8",
+          "width": 384,
+          "height": 216,
+          "luma_dn": {
+            "pixels": 82944,
+            "mean": 4.95531925154321,
+            "p5": 4.0,
+            "p25": 5.0,
+            "p50": 5.0,
+            "p75": 5.0,
+            "p95": 5.0,
+            "under_16_fraction": 1.0,
+            "at_least_32_fraction": 0.0,
+            "at_least_64_fraction": 0.0,
+            "over_245_fraction": 0.0
+          }
+        }
+      },
+      "frame_span_ms": 0.0
+    }
+  ],
+  "main_chainage_requested_m": 10.0,
+  "chassis_command_publisher": false,
+  "continuous_localization_status": null,
+  "intensity_basis": "raw delivered 8-bit luma; native RGB or synthetic rear mono8 IR; no exposure normalization",
+  "startup_applied_modes": {
+    "upper": {
+      "mode": "white",
+      "white_light_on": "true"
+    },
+    "lower": {
+      "mode": "white",
+      "white_light_on": "true"
+    }
+  },
+  "front_state_at_start": true,
+  "run_start_ns": 239412000000,
+  "comparison": {
+    "by_view": {
+      "front": {
+        "fixed": {
+          "white_minus_front_only": {
+            "pixels": 327680,
+            "mean_signed_dn": -0.0017517090309411287,
+            "mean_abs_dn": 1.0593993663787842,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 3.0,
+            "brighter_over_4_dn_fraction": 0.006201171875,
+            "abs_over_4_dn_fraction": 0.0122589111328125,
+            "gained_32_dn_coverage_fraction": 9.76562500000222e-05
+          },
+          "ir_minus_front_only": {
+            "pixels": 327680,
+            "mean_signed_dn": -0.0026611327193677425,
+            "mean_abs_dn": 0.8044494390487671,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 2.0,
+            "brighter_over_4_dn_fraction": 0.00032958984375,
+            "abs_over_4_dn_fraction": 0.0003570556640625,
+            "gained_32_dn_coverage_fraction": 0.0
+          },
+          "off_repeat": {
+            "pixels": 327680,
+            "mean_signed_dn": -4.882812572759576e-05,
+            "mean_abs_dn": 0.902569591999054,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 2.0,
+            "brighter_over_4_dn_fraction": 0.0005096435546875,
+            "abs_over_4_dn_fraction": 0.001080322265625,
+            "gained_32_dn_coverage_fraction": 1.831054687495559e-05
+          },
+          "visible_ir_isolation_pass": true
+        },
+        "ptz": {
+          "white_minus_front_only": {
+            "pixels": 153600,
+            "mean_signed_dn": 0.0,
+            "mean_abs_dn": 0.17406250536441803,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 1.0,
+            "brighter_over_4_dn_fraction": 0.0005013020833333333,
+            "abs_over_4_dn_fraction": 0.0008723958333333333,
+            "gained_32_dn_coverage_fraction": 0.0
+          },
+          "ir_minus_front_only": {
+            "pixels": 153600,
+            "mean_signed_dn": -0.0005403645918704569,
+            "mean_abs_dn": 0.012623697519302368,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 0.0,
+            "brighter_over_4_dn_fraction": 0.00026041666666666666,
+            "abs_over_4_dn_fraction": 0.00030598958333333335,
+            "gained_32_dn_coverage_fraction": 0.0
+          },
+          "off_repeat": {
+            "pixels": 153600,
+            "mean_signed_dn": -0.0006380208069458604,
+            "mean_abs_dn": 0.09242187440395355,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 1.0,
+            "brighter_over_4_dn_fraction": 3.90625e-05,
+            "abs_over_4_dn_fraction": 0.00011067708333333333,
+            "gained_32_dn_coverage_fraction": 0.0
+          },
+          "visible_ir_isolation_pass": true
+        },
+        "upper": {
+          "white_minus_front_only": {
+            "pixels": 82944,
+            "mean_signed_dn": 81.25370025634766,
+            "mean_abs_dn": 81.25370025634766,
+            "median_signed_dn": 86.0,
+            "p95_abs_dn": 112.0,
+            "brighter_over_4_dn_fraction": 0.9748263888888888,
+            "abs_over_4_dn_fraction": 0.9748263888888888,
+            "gained_32_dn_coverage_fraction": 0.9664592978395061
+          },
+          "ir_minus_front_only": {
+            "pixels": 82944,
+            "mean_signed_dn": 70.71492767333984,
+            "mean_abs_dn": 76.41600036621094,
+            "median_signed_dn": 86.0,
+            "p95_abs_dn": 114.0,
+            "brighter_over_4_dn_fraction": 0.9391999421296297,
+            "abs_over_4_dn_fraction": 0.9765022183641975,
+            "gained_32_dn_coverage_fraction": 0.8328390239197531
+          },
+          "off_repeat": {
+            "pixels": 82944,
+            "mean_signed_dn": -7.233796350192279e-05,
+            "mean_abs_dn": 9.645061800256371e-05,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 0.0,
+            "brighter_over_4_dn_fraction": 0.0,
+            "abs_over_4_dn_fraction": 0.0,
+            "gained_32_dn_coverage_fraction": 0.0
+          }
+        },
+        "lower": {
+          "white_minus_front_only": {
+            "pixels": 82944,
+            "mean_signed_dn": 103.2671890258789,
+            "mean_abs_dn": 103.2671890258789,
+            "median_signed_dn": 108.0,
+            "p95_abs_dn": 136.0,
+            "brighter_over_4_dn_fraction": 0.9967809606481481,
+            "abs_over_4_dn_fraction": 0.9967809606481481,
+            "gained_32_dn_coverage_fraction": 0.9947072723765432
+          },
+          "ir_minus_front_only": {
+            "pixels": 82944,
+            "mean_signed_dn": 142.37997436523438,
+            "mean_abs_dn": 142.37997436523438,
+            "median_signed_dn": 143.0,
+            "p95_abs_dn": 198.0,
+            "brighter_over_4_dn_fraction": 1.0,
+            "abs_over_4_dn_fraction": 1.0,
+            "gained_32_dn_coverage_fraction": 1.0
+          },
+          "off_repeat": {
+            "pixels": 82944,
+            "mean_signed_dn": 0.0,
+            "mean_abs_dn": 0.0,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 0.0,
+            "brighter_over_4_dn_fraction": 0.0,
+            "abs_over_4_dn_fraction": 0.0,
+            "gained_32_dn_coverage_fraction": 0.0
+          }
+        }
+      },
+      "L_wall": {
+        "fixed": {
+          "white_minus_front_only": {
+            "pixels": 327680,
+            "mean_signed_dn": 0.0086669921875,
+            "mean_abs_dn": 0.9964599609375,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 3.0,
+            "brighter_over_4_dn_fraction": 0.003265380859375,
+            "abs_over_4_dn_fraction": 0.006573486328125,
+            "gained_32_dn_coverage_fraction": 9.155273437477796e-06
+          },
+          "ir_minus_front_only": {
+            "pixels": 327680,
+            "mean_signed_dn": 0.00875244103372097,
+            "mean_abs_dn": 0.836254894733429,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 2.0,
+            "brighter_over_4_dn_fraction": 6.103515625e-05,
+            "abs_over_4_dn_fraction": 0.0004302978515625,
+            "gained_32_dn_coverage_fraction": -5.4931640624977796e-05
+          },
+          "off_repeat": {
+            "pixels": 327680,
+            "mean_signed_dn": 0.0059722899459302425,
+            "mean_abs_dn": 1.0301300287246704,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 3.0,
+            "brighter_over_4_dn_fraction": 0.00482177734375,
+            "abs_over_4_dn_fraction": 0.0097320556640625,
+            "gained_32_dn_coverage_fraction": 9.155273437477796e-06
+          },
+          "visible_ir_isolation_pass": true
+        },
+        "ptz": {
+          "white_minus_front_only": {
+            "pixels": 153600,
+            "mean_signed_dn": 0.0,
+            "mean_abs_dn": 0.0,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 0.0,
+            "brighter_over_4_dn_fraction": 0.0,
+            "abs_over_4_dn_fraction": 0.0,
+            "gained_32_dn_coverage_fraction": 0.0
+          },
+          "ir_minus_front_only": {
+            "pixels": 153600,
+            "mean_signed_dn": 0.0,
+            "mean_abs_dn": 0.0,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 0.0,
+            "brighter_over_4_dn_fraction": 0.0,
+            "abs_over_4_dn_fraction": 0.0,
+            "gained_32_dn_coverage_fraction": 0.0
+          },
+          "off_repeat": {
+            "pixels": 153600,
+            "mean_signed_dn": 0.0,
+            "mean_abs_dn": 0.0,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 0.0,
+            "brighter_over_4_dn_fraction": 0.0,
+            "abs_over_4_dn_fraction": 0.0,
+            "gained_32_dn_coverage_fraction": 0.0
+          },
+          "visible_ir_isolation_pass": true
+        },
+        "upper": {
+          "white_minus_front_only": {
+            "pixels": 82944,
+            "mean_signed_dn": 81.2540054321289,
+            "mean_abs_dn": 81.25431823730469,
+            "median_signed_dn": 86.0,
+            "p95_abs_dn": 112.0,
+            "brighter_over_4_dn_fraction": 0.9748263888888888,
+            "abs_over_4_dn_fraction": 0.9748263888888888,
+            "gained_32_dn_coverage_fraction": 0.9664592978395061
+          },
+          "ir_minus_front_only": {
+            "pixels": 82944,
+            "mean_signed_dn": 70.7257080078125,
+            "mean_abs_dn": 76.42750549316406,
+            "median_signed_dn": 86.0,
+            "p95_abs_dn": 114.0,
+            "brighter_over_4_dn_fraction": 0.9391396604938271,
+            "abs_over_4_dn_fraction": 0.9764178240740741,
+            "gained_32_dn_coverage_fraction": 0.8328751929012346
+          },
+          "off_repeat": {
+            "pixels": 82944,
+            "mean_signed_dn": -0.0008198302239179611,
+            "mean_abs_dn": 0.001494984608143568,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 0.0,
+            "brighter_over_4_dn_fraction": 1.2056327160493826e-05,
+            "abs_over_4_dn_fraction": 3.616898148148148e-05,
+            "gained_32_dn_coverage_fraction": 0.0
+          }
+        },
+        "lower": {
+          "white_minus_front_only": {
+            "pixels": 82944,
+            "mean_signed_dn": 103.27545166015625,
+            "mean_abs_dn": 103.27545166015625,
+            "median_signed_dn": 108.0,
+            "p95_abs_dn": 136.0,
+            "brighter_over_4_dn_fraction": 0.9967809606481481,
+            "abs_over_4_dn_fraction": 0.9967809606481481,
+            "gained_32_dn_coverage_fraction": 0.9946831597222222
+          },
+          "ir_minus_front_only": {
+            "pixels": 82944,
+            "mean_signed_dn": 142.40457153320312,
+            "mean_abs_dn": 142.40457153320312,
+            "median_signed_dn": 143.0,
+            "p95_abs_dn": 198.0,
+            "brighter_over_4_dn_fraction": 1.0,
+            "abs_over_4_dn_fraction": 1.0,
+            "gained_32_dn_coverage_fraction": 1.0
+          },
+          "off_repeat": {
+            "pixels": 82944,
+            "mean_signed_dn": 0.00012056327250320464,
+            "mean_abs_dn": 0.00012056327250320464,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 0.0,
+            "brighter_over_4_dn_fraction": 0.0,
+            "abs_over_4_dn_fraction": 0.0,
+            "gained_32_dn_coverage_fraction": 0.0
+          }
+        }
+      },
+      "L_arch": {
+        "fixed": {
+          "white_minus_front_only": {
+            "pixels": 327680,
+            "mean_signed_dn": -0.0017272948753088713,
+            "mean_abs_dn": 1.0038878917694092,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 3.0,
+            "brighter_over_4_dn_fraction": 0.0033355712890625,
+            "abs_over_4_dn_fraction": 0.0065216064453125,
+            "gained_32_dn_coverage_fraction": 7.324218749993339e-05
+          },
+          "ir_minus_front_only": {
+            "pixels": 327680,
+            "mean_signed_dn": -0.0030517578125,
+            "mean_abs_dn": 0.979400634765625,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 3.0,
+            "brighter_over_4_dn_fraction": 0.0024505615234375,
+            "abs_over_4_dn_fraction": 0.0047821044921875,
+            "gained_32_dn_coverage_fraction": 3.0517578125e-05
+          },
+          "off_repeat": {
+            "pixels": 327680,
+            "mean_signed_dn": 0.0017913818592205644,
+            "mean_abs_dn": 0.7977997064590454,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 2.0,
+            "brighter_over_4_dn_fraction": 3.0517578125e-06,
+            "abs_over_4_dn_fraction": 2.13623046875e-05,
+            "gained_32_dn_coverage_fraction": 4.57763671875e-05
+          },
+          "visible_ir_isolation_pass": true
+        },
+        "ptz": {
+          "white_minus_front_only": {
+            "pixels": 153600,
+            "mean_signed_dn": 0.0,
+            "mean_abs_dn": 0.0,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 0.0,
+            "brighter_over_4_dn_fraction": 0.0,
+            "abs_over_4_dn_fraction": 0.0,
+            "gained_32_dn_coverage_fraction": 0.0
+          },
+          "ir_minus_front_only": {
+            "pixels": 153600,
+            "mean_signed_dn": 0.0,
+            "mean_abs_dn": 0.0,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 0.0,
+            "brighter_over_4_dn_fraction": 0.0,
+            "abs_over_4_dn_fraction": 0.0,
+            "gained_32_dn_coverage_fraction": 0.0
+          },
+          "off_repeat": {
+            "pixels": 153600,
+            "mean_signed_dn": 0.0,
+            "mean_abs_dn": 0.0,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 0.0,
+            "brighter_over_4_dn_fraction": 0.0,
+            "abs_over_4_dn_fraction": 0.0,
+            "gained_32_dn_coverage_fraction": 0.0
+          },
+          "visible_ir_isolation_pass": true
+        },
+        "upper": {
+          "white_minus_front_only": {
+            "pixels": 82944,
+            "mean_signed_dn": 81.25273895263672,
+            "mean_abs_dn": 81.25273895263672,
+            "median_signed_dn": 86.0,
+            "p95_abs_dn": 112.0,
+            "brighter_over_4_dn_fraction": 0.9748263888888888,
+            "abs_over_4_dn_fraction": 0.9748263888888888,
+            "gained_32_dn_coverage_fraction": 0.9664592978395061
+          },
+          "ir_minus_front_only": {
+            "pixels": 82944,
+            "mean_signed_dn": 70.71821594238281,
+            "mean_abs_dn": 76.41925048828125,
+            "median_signed_dn": 86.0,
+            "p95_abs_dn": 114.0,
+            "brighter_over_4_dn_fraction": 0.9391878858024691,
+            "abs_over_4_dn_fraction": 0.9764901620370371,
+            "gained_32_dn_coverage_fraction": 0.8328510802469136
+          },
+          "off_repeat": {
+            "pixels": 82944,
+            "mean_signed_dn": -0.0001687885815044865,
+            "mean_abs_dn": 0.00021701389050576836,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 0.0,
+            "brighter_over_4_dn_fraction": 0.0,
+            "abs_over_4_dn_fraction": 1.2056327160493826e-05,
+            "gained_32_dn_coverage_fraction": 0.0
+          }
+        },
+        "lower": {
+          "white_minus_front_only": {
+            "pixels": 82944,
+            "mean_signed_dn": 103.265380859375,
+            "mean_abs_dn": 103.265380859375,
+            "median_signed_dn": 108.0,
+            "p95_abs_dn": 136.0,
+            "brighter_over_4_dn_fraction": 0.9967809606481481,
+            "abs_over_4_dn_fraction": 0.9967809606481481,
+            "gained_32_dn_coverage_fraction": 0.9946952160493827
+          },
+          "ir_minus_front_only": {
+            "pixels": 82944,
+            "mean_signed_dn": 142.3863525390625,
+            "mean_abs_dn": 142.3863525390625,
+            "median_signed_dn": 143.0,
+            "p95_abs_dn": 198.0,
+            "brighter_over_4_dn_fraction": 1.0,
+            "abs_over_4_dn_fraction": 1.0,
+            "gained_32_dn_coverage_fraction": 1.0
+          },
+          "off_repeat": {
+            "pixels": 82944,
+            "mean_signed_dn": 0.0,
+            "mean_abs_dn": 0.0,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 0.0,
+            "brighter_over_4_dn_fraction": 0.0,
+            "abs_over_4_dn_fraction": 0.0,
+            "gained_32_dn_coverage_fraction": 0.0
+          }
+        }
+      },
+      "R_wall": {
+        "fixed": {
+          "white_minus_front_only": {
+            "pixels": 327680,
+            "mean_signed_dn": 0.005096435546875,
+            "mean_abs_dn": 0.799487292766571,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 2.0,
+            "brighter_over_4_dn_fraction": 1.220703125e-05,
+            "abs_over_4_dn_fraction": 0.0003326416015625,
+            "gained_32_dn_coverage_fraction": -6.103515625e-05
+          },
+          "ir_minus_front_only": {
+            "pixels": 327680,
+            "mean_signed_dn": 0.0039611817337572575,
+            "mean_abs_dn": 0.933367908000946,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 2.0,
+            "brighter_over_4_dn_fraction": 0.0010406494140625,
+            "abs_over_4_dn_fraction": 0.002349853515625,
+            "gained_32_dn_coverage_fraction": -1.52587890625e-05
+          },
+          "off_repeat": {
+            "pixels": 327680,
+            "mean_signed_dn": -0.0012359619140625,
+            "mean_abs_dn": 0.8319976925849915,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 2.0,
+            "brighter_over_4_dn_fraction": 7.62939453125e-05,
+            "abs_over_4_dn_fraction": 0.0001373291015625,
+            "gained_32_dn_coverage_fraction": -5.1879882812522204e-05
+          },
+          "visible_ir_isolation_pass": true
+        },
+        "ptz": {
+          "white_minus_front_only": {
+            "pixels": 153600,
+            "mean_signed_dn": 0.0,
+            "mean_abs_dn": 0.0,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 0.0,
+            "brighter_over_4_dn_fraction": 0.0,
+            "abs_over_4_dn_fraction": 0.0,
+            "gained_32_dn_coverage_fraction": 0.0
+          },
+          "ir_minus_front_only": {
+            "pixels": 153600,
+            "mean_signed_dn": 0.0,
+            "mean_abs_dn": 0.0,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 0.0,
+            "brighter_over_4_dn_fraction": 0.0,
+            "abs_over_4_dn_fraction": 0.0,
+            "gained_32_dn_coverage_fraction": 0.0
+          },
+          "off_repeat": {
+            "pixels": 153600,
+            "mean_signed_dn": 0.0,
+            "mean_abs_dn": 0.0,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 0.0,
+            "brighter_over_4_dn_fraction": 0.0,
+            "abs_over_4_dn_fraction": 0.0,
+            "gained_32_dn_coverage_fraction": 0.0
+          },
+          "visible_ir_isolation_pass": true
+        },
+        "upper": {
+          "white_minus_front_only": {
+            "pixels": 82944,
+            "mean_signed_dn": 81.25460815429688,
+            "mean_abs_dn": 81.25482177734375,
+            "median_signed_dn": 86.0,
+            "p95_abs_dn": 112.0,
+            "brighter_over_4_dn_fraction": 0.9748263888888888,
+            "abs_over_4_dn_fraction": 0.9748263888888888,
+            "gained_32_dn_coverage_fraction": 0.9664592978395061
+          },
+          "ir_minus_front_only": {
+            "pixels": 82944,
+            "mean_signed_dn": 70.72459411621094,
+            "mean_abs_dn": 76.42617797851562,
+            "median_signed_dn": 86.0,
+            "p95_abs_dn": 114.0,
+            "brighter_over_4_dn_fraction": 0.9391517168209876,
+            "abs_over_4_dn_fraction": 0.9764298804012346,
+            "gained_32_dn_coverage_fraction": 0.8328631365740741
+          },
+          "off_repeat": {
+            "pixels": 82944,
+            "mean_signed_dn": 0.00019290123600512743,
+            "mean_abs_dn": 0.0002411265450064093,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 0.0,
+            "brighter_over_4_dn_fraction": 0.0,
+            "abs_over_4_dn_fraction": 0.0,
+            "gained_32_dn_coverage_fraction": 0.0
+          }
+        },
+        "lower": {
+          "white_minus_front_only": {
+            "pixels": 82944,
+            "mean_signed_dn": 103.27059173583984,
+            "mean_abs_dn": 103.27059173583984,
+            "median_signed_dn": 108.0,
+            "p95_abs_dn": 136.0,
+            "brighter_over_4_dn_fraction": 0.9967809606481481,
+            "abs_over_4_dn_fraction": 0.9967809606481481,
+            "gained_32_dn_coverage_fraction": 0.9946952160493827
+          },
+          "ir_minus_front_only": {
+            "pixels": 82944,
+            "mean_signed_dn": 142.4028778076172,
+            "mean_abs_dn": 142.4028778076172,
+            "median_signed_dn": 143.0,
+            "p95_abs_dn": 198.0,
+            "brighter_over_4_dn_fraction": 1.0,
+            "abs_over_4_dn_fraction": 1.0,
+            "gained_32_dn_coverage_fraction": 1.0
+          },
+          "off_repeat": {
+            "pixels": 82944,
+            "mean_signed_dn": -2.411265450064093e-05,
+            "mean_abs_dn": 2.411265450064093e-05,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 0.0,
+            "brighter_over_4_dn_fraction": 0.0,
+            "abs_over_4_dn_fraction": 0.0,
+            "gained_32_dn_coverage_fraction": 0.0
+          }
+        }
+      },
+      "R_arch": {
+        "fixed": {
+          "white_minus_front_only": {
+            "pixels": 327680,
+            "mean_signed_dn": -0.00021667480177711695,
+            "mean_abs_dn": 0.8368805050849915,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 2.0,
+            "brighter_over_4_dn_fraction": 5.4931640625e-05,
+            "abs_over_4_dn_fraction": 0.00015869140625,
+            "gained_32_dn_coverage_fraction": -3.6621093750022204e-05
+          },
+          "ir_minus_front_only": {
+            "pixels": 327680,
+            "mean_signed_dn": -0.004162597469985485,
+            "mean_abs_dn": 0.943939208984375,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 3.0,
+            "brighter_over_4_dn_fraction": 0.0013824462890625,
+            "abs_over_4_dn_fraction": 0.002618408203125,
+            "gained_32_dn_coverage_fraction": -2.4414062499977796e-05
+          },
+          "off_repeat": {
+            "pixels": 327680,
+            "mean_signed_dn": -0.004513549618422985,
+            "mean_abs_dn": 0.8492828607559204,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 2.0,
+            "brighter_over_4_dn_fraction": 0.0001556396484375,
+            "abs_over_4_dn_fraction": 0.00025634765625,
+            "gained_32_dn_coverage_fraction": -1.2207031250044409e-05
+          },
+          "visible_ir_isolation_pass": true
+        },
+        "ptz": {
+          "white_minus_front_only": {
+            "pixels": 153600,
+            "mean_signed_dn": 0.0,
+            "mean_abs_dn": 0.0,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 0.0,
+            "brighter_over_4_dn_fraction": 0.0,
+            "abs_over_4_dn_fraction": 0.0,
+            "gained_32_dn_coverage_fraction": 0.0
+          },
+          "ir_minus_front_only": {
+            "pixels": 153600,
+            "mean_signed_dn": 0.0,
+            "mean_abs_dn": 0.0,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 0.0,
+            "brighter_over_4_dn_fraction": 0.0,
+            "abs_over_4_dn_fraction": 0.0,
+            "gained_32_dn_coverage_fraction": 0.0
+          },
+          "off_repeat": {
+            "pixels": 153600,
+            "mean_signed_dn": 0.0,
+            "mean_abs_dn": 0.0,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 0.0,
+            "brighter_over_4_dn_fraction": 0.0,
+            "abs_over_4_dn_fraction": 0.0,
+            "gained_32_dn_coverage_fraction": 0.0
+          },
+          "visible_ir_isolation_pass": true
+        },
+        "upper": {
+          "white_minus_front_only": {
+            "pixels": 82944,
+            "mean_signed_dn": 81.25424194335938,
+            "mean_abs_dn": 81.25424194335938,
+            "median_signed_dn": 86.0,
+            "p95_abs_dn": 112.0,
+            "brighter_over_4_dn_fraction": 0.9748263888888888,
+            "abs_over_4_dn_fraction": 0.9748263888888888,
+            "gained_32_dn_coverage_fraction": 0.9664592978395061
+          },
+          "ir_minus_front_only": {
+            "pixels": 82944,
+            "mean_signed_dn": 70.71366119384766,
+            "mean_abs_dn": 76.41512298583984,
+            "median_signed_dn": 86.0,
+            "p95_abs_dn": 114.0,
+            "brighter_over_4_dn_fraction": 0.9391758294753086,
+            "abs_over_4_dn_fraction": 0.9764781057098766,
+            "gained_32_dn_coverage_fraction": 0.8328390239197531
+          },
+          "off_repeat": {
+            "pixels": 82944,
+            "mean_signed_dn": 0.0001687885815044865,
+            "mean_abs_dn": 0.00038580247201025486,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 0.0,
+            "brighter_over_4_dn_fraction": 1.2056327160493826e-05,
+            "abs_over_4_dn_fraction": 1.2056327160493826e-05,
+            "gained_32_dn_coverage_fraction": 0.0
+          }
+        },
+        "lower": {
+          "white_minus_front_only": {
+            "pixels": 82944,
+            "mean_signed_dn": 103.27395629882812,
+            "mean_abs_dn": 103.27395629882812,
+            "median_signed_dn": 108.0,
+            "p95_abs_dn": 136.0,
+            "brighter_over_4_dn_fraction": 0.9967809606481481,
+            "abs_over_4_dn_fraction": 0.9967809606481481,
+            "gained_32_dn_coverage_fraction": 0.9946952160493827
+          },
+          "ir_minus_front_only": {
+            "pixels": 82944,
+            "mean_signed_dn": 142.37757873535156,
+            "mean_abs_dn": 142.37757873535156,
+            "median_signed_dn": 143.0,
+            "p95_abs_dn": 198.0,
+            "brighter_over_4_dn_fraction": 1.0,
+            "abs_over_4_dn_fraction": 1.0,
+            "gained_32_dn_coverage_fraction": 1.0
+          },
+          "off_repeat": {
+            "pixels": 82944,
+            "mean_signed_dn": -2.411265450064093e-05,
+            "mean_abs_dn": 2.411265450064093e-05,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 0.0,
+            "brighter_over_4_dn_fraction": 0.0,
+            "abs_over_4_dn_fraction": 0.0,
+            "gained_32_dn_coverage_fraction": 0.0
+          }
+        }
+      },
+      "rear": {
+        "fixed": {
+          "white_minus_front_only": {
+            "pixels": 327680,
+            "mean_signed_dn": -0.0029571533668786287,
+            "mean_abs_dn": 0.9499847292900085,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 3.0,
+            "brighter_over_4_dn_fraction": 0.0016265869140625,
+            "abs_over_4_dn_fraction": 0.00313720703125,
+            "gained_32_dn_coverage_fraction": -2.7465820312433387e-05
+          },
+          "ir_minus_front_only": {
+            "pixels": 327680,
+            "mean_signed_dn": -0.0009643554803915322,
+            "mean_abs_dn": 0.795581042766571,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 2.0,
+            "brighter_over_4_dn_fraction": 6.40869140625e-05,
+            "abs_over_4_dn_fraction": 7.01904296875e-05,
+            "gained_32_dn_coverage_fraction": 2.746582031254441e-05
+          },
+          "off_repeat": {
+            "pixels": 327680,
+            "mean_signed_dn": -0.002044677734375,
+            "mean_abs_dn": 0.8749023675918579,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 2.0,
+            "brighter_over_4_dn_fraction": 0.00042724609375,
+            "abs_over_4_dn_fraction": 0.0006439208984375,
+            "gained_32_dn_coverage_fraction": -6.1035156250222045e-06
+          },
+          "visible_ir_isolation_pass": true
+        },
+        "ptz": {
+          "white_minus_front_only": {
+            "pixels": 153600,
+            "mean_signed_dn": 32.153926849365234,
+            "mean_abs_dn": 32.153926849365234,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 102.0,
+            "brighter_over_4_dn_fraction": 0.43738932291666666,
+            "abs_over_4_dn_fraction": 0.43738932291666666,
+            "gained_32_dn_coverage_fraction": 0.42845703125
+          },
+          "ir_minus_front_only": {
+            "pixels": 153600,
+            "mean_signed_dn": 8.463541598757729e-05,
+            "mean_abs_dn": 0.00014973958604969084,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 0.0,
+            "brighter_over_4_dn_fraction": 6.510416666666667e-06,
+            "abs_over_4_dn_fraction": 6.510416666666667e-06,
+            "gained_32_dn_coverage_fraction": 0.0
+          },
+          "off_repeat": {
+            "pixels": 153600,
+            "mean_signed_dn": 0.0002604166802484542,
+            "mean_abs_dn": 0.00041666667675599456,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 0.0,
+            "brighter_over_4_dn_fraction": 1.3020833333333334e-05,
+            "abs_over_4_dn_fraction": 1.3020833333333334e-05,
+            "gained_32_dn_coverage_fraction": 0.0
+          },
+          "visible_ir_isolation_pass": true
+        },
+        "upper": {
+          "white_minus_front_only": {
+            "pixels": 82944,
+            "mean_signed_dn": 81.2516860961914,
+            "mean_abs_dn": 81.2516860961914,
+            "median_signed_dn": 86.0,
+            "p95_abs_dn": 112.0,
+            "brighter_over_4_dn_fraction": 0.9748263888888888,
+            "abs_over_4_dn_fraction": 0.9748263888888888,
+            "gained_32_dn_coverage_fraction": 0.9664592978395061
+          },
+          "ir_minus_front_only": {
+            "pixels": 82944,
+            "mean_signed_dn": 70.7294692993164,
+            "mean_abs_dn": 76.42950439453125,
+            "median_signed_dn": 86.0,
+            "p95_abs_dn": 114.0,
+            "brighter_over_4_dn_fraction": 0.9392119984567902,
+            "abs_over_4_dn_fraction": 0.9765022183641975,
+            "gained_32_dn_coverage_fraction": 0.8329354745370371
+          },
+          "off_repeat": {
+            "pixels": 82944,
+            "mean_signed_dn": 0.0004701967700384557,
+            "mean_abs_dn": 0.0007113232859410346,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 0.0,
+            "brighter_over_4_dn_fraction": 2.4112654320987653e-05,
+            "abs_over_4_dn_fraction": 2.4112654320987653e-05,
+            "gained_32_dn_coverage_fraction": 0.0
+          }
+        },
+        "lower": {
+          "white_minus_front_only": {
+            "pixels": 82944,
+            "mean_signed_dn": 103.26184844970703,
+            "mean_abs_dn": 103.26184844970703,
+            "median_signed_dn": 108.0,
+            "p95_abs_dn": 136.0,
+            "brighter_over_4_dn_fraction": 0.9967809606481481,
+            "abs_over_4_dn_fraction": 0.9967809606481481,
+            "gained_32_dn_coverage_fraction": 0.9947072723765432
+          },
+          "ir_minus_front_only": {
+            "pixels": 82944,
+            "mean_signed_dn": 142.4088134765625,
+            "mean_abs_dn": 142.4088134765625,
+            "median_signed_dn": 143.0,
+            "p95_abs_dn": 198.0,
+            "brighter_over_4_dn_fraction": 1.0,
+            "abs_over_4_dn_fraction": 1.0,
+            "gained_32_dn_coverage_fraction": 1.0
+          },
+          "off_repeat": {
+            "pixels": 82944,
+            "mean_signed_dn": -9.645061800256371e-05,
+            "mean_abs_dn": 9.645061800256371e-05,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 0.0,
+            "brighter_over_4_dn_fraction": 0.0,
+            "abs_over_4_dn_fraction": 0.0,
+            "gained_32_dn_coverage_fraction": 0.0
+          }
+        }
+      }
+    },
+    "direct_target_surface": {
+      "L_wall": {
+        "mask": "intersection of projected target-side wall or half-arch in central 64% field across captures",
+        "mask_image_fraction": 0.3277864583333333,
+        "front_only": {
+          "pixels": 50348,
+          "mean": 6.099328672439819,
+          "p5": 5.0,
+          "p25": 6.0,
+          "p50": 6.0,
+          "p75": 6.0,
+          "p95": 7.0,
+          "under_16_fraction": 1.0,
+          "at_least_32_fraction": 0.0,
+          "at_least_64_fraction": 0.0,
+          "over_245_fraction": 0.0
+        },
+        "four_white": {
+          "pixels": 50348,
+          "mean": 6.099328672439819,
+          "p5": 5.0,
+          "p25": 6.0,
+          "p50": 6.0,
+          "p75": 6.0,
+          "p95": 7.0,
+          "under_16_fraction": 1.0,
+          "at_least_32_fraction": 0.0,
+          "at_least_64_fraction": 0.0,
+          "over_245_fraction": 0.0
+        },
+        "white_minus_front_only": {
+          "pixels": 50348,
+          "mean_signed_dn": 0.0,
+          "mean_abs_dn": 0.0,
+          "median_signed_dn": 0.0,
+          "p95_abs_dn": 0.0,
+          "brighter_over_4_dn_fraction": 0.0,
+          "abs_over_4_dn_fraction": 0.0,
+          "gained_32_dn_coverage_fraction": 0.0
+        },
+        "ir_minus_front_only": {
+          "pixels": 50348,
+          "mean_signed_dn": 0.0,
+          "mean_abs_dn": 0.0,
+          "median_signed_dn": 0.0,
+          "p95_abs_dn": 0.0,
+          "brighter_over_4_dn_fraction": 0.0,
+          "abs_over_4_dn_fraction": 0.0,
+          "gained_32_dn_coverage_fraction": 0.0
+        }
+      },
+      "L_arch": {
+        "mask": "intersection of projected target-side wall or half-arch in central 64% field across captures",
+        "mask_image_fraction": 0.40973307291666666,
+        "front_only": {
+          "pixels": 62935,
+          "mean": 6.267927226503535,
+          "p5": 5.0,
+          "p25": 6.0,
+          "p50": 6.0,
+          "p75": 7.0,
+          "p95": 7.0,
+          "under_16_fraction": 1.0,
+          "at_least_32_fraction": 0.0,
+          "at_least_64_fraction": 0.0,
+          "over_245_fraction": 0.0
+        },
+        "four_white": {
+          "pixels": 62935,
+          "mean": 6.267927226503535,
+          "p5": 5.0,
+          "p25": 6.0,
+          "p50": 6.0,
+          "p75": 7.0,
+          "p95": 7.0,
+          "under_16_fraction": 1.0,
+          "at_least_32_fraction": 0.0,
+          "at_least_64_fraction": 0.0,
+          "over_245_fraction": 0.0
+        },
+        "white_minus_front_only": {
+          "pixels": 62935,
+          "mean_signed_dn": 0.0,
+          "mean_abs_dn": 0.0,
+          "median_signed_dn": 0.0,
+          "p95_abs_dn": 0.0,
+          "brighter_over_4_dn_fraction": 0.0,
+          "abs_over_4_dn_fraction": 0.0,
+          "gained_32_dn_coverage_fraction": 0.0
+        },
+        "ir_minus_front_only": {
+          "pixels": 62935,
+          "mean_signed_dn": 0.0,
+          "mean_abs_dn": 0.0,
+          "median_signed_dn": 0.0,
+          "p95_abs_dn": 0.0,
+          "brighter_over_4_dn_fraction": 0.0,
+          "abs_over_4_dn_fraction": 0.0,
+          "gained_32_dn_coverage_fraction": 0.0
+        }
+      },
+      "R_wall": {
+        "mask": "intersection of projected target-side wall or half-arch in central 64% field across captures",
+        "mask_image_fraction": 0.3277864583333333,
+        "front_only": {
+          "pixels": 50348,
+          "mean": 6.575852069595615,
+          "p5": 6.0,
+          "p25": 6.0,
+          "p50": 7.0,
+          "p75": 7.0,
+          "p95": 7.0,
+          "under_16_fraction": 1.0,
+          "at_least_32_fraction": 0.0,
+          "at_least_64_fraction": 0.0,
+          "over_245_fraction": 0.0
+        },
+        "four_white": {
+          "pixels": 50348,
+          "mean": 6.575852069595615,
+          "p5": 6.0,
+          "p25": 6.0,
+          "p50": 7.0,
+          "p75": 7.0,
+          "p95": 7.0,
+          "under_16_fraction": 1.0,
+          "at_least_32_fraction": 0.0,
+          "at_least_64_fraction": 0.0,
+          "over_245_fraction": 0.0
+        },
+        "white_minus_front_only": {
+          "pixels": 50348,
+          "mean_signed_dn": 0.0,
+          "mean_abs_dn": 0.0,
+          "median_signed_dn": 0.0,
+          "p95_abs_dn": 0.0,
+          "brighter_over_4_dn_fraction": 0.0,
+          "abs_over_4_dn_fraction": 0.0,
+          "gained_32_dn_coverage_fraction": 0.0
+        },
+        "ir_minus_front_only": {
+          "pixels": 50348,
+          "mean_signed_dn": 0.0,
+          "mean_abs_dn": 0.0,
+          "median_signed_dn": 0.0,
+          "p95_abs_dn": 0.0,
+          "brighter_over_4_dn_fraction": 0.0,
+          "abs_over_4_dn_fraction": 0.0,
+          "gained_32_dn_coverage_fraction": 0.0
+        }
+      },
+      "R_arch": {
+        "mask": "intersection of projected target-side wall or half-arch in central 64% field across captures",
+        "mask_image_fraction": 0.40973307291666666,
+        "front_only": {
+          "pixels": 62935,
+          "mean": 6.273075395249067,
+          "p5": 5.0,
+          "p25": 6.0,
+          "p50": 6.0,
+          "p75": 7.0,
+          "p95": 7.0,
+          "under_16_fraction": 1.0,
+          "at_least_32_fraction": 0.0,
+          "at_least_64_fraction": 0.0,
+          "over_245_fraction": 0.0
+        },
+        "four_white": {
+          "pixels": 62935,
+          "mean": 6.273075395249067,
+          "p5": 5.0,
+          "p25": 6.0,
+          "p50": 6.0,
+          "p75": 7.0,
+          "p95": 7.0,
+          "under_16_fraction": 1.0,
+          "at_least_32_fraction": 0.0,
+          "at_least_64_fraction": 0.0,
+          "over_245_fraction": 0.0
+        },
+        "white_minus_front_only": {
+          "pixels": 62935,
+          "mean_signed_dn": 0.0,
+          "mean_abs_dn": 0.0,
+          "median_signed_dn": 0.0,
+          "p95_abs_dn": 0.0,
+          "brighter_over_4_dn_fraction": 0.0,
+          "abs_over_4_dn_fraction": 0.0,
+          "gained_32_dn_coverage_fraction": 0.0
+        },
+        "ir_minus_front_only": {
+          "pixels": 62935,
+          "mean_signed_dn": 0.0,
+          "mean_abs_dn": 0.0,
+          "median_signed_dn": 0.0,
+          "p95_abs_dn": 0.0,
+          "brighter_over_4_dn_fraction": 0.0,
+          "abs_over_4_dn_fraction": 0.0,
+          "gained_32_dn_coverage_fraction": 0.0
+        }
+      }
+    },
+    "individual_rear_modes": {
+      "upper_ir": {
+        "fixed": {
+          "encoding": "rgb8",
+          "active_ir_channel": false,
+          "difference": {
+            "pixels": 327680,
+            "mean_signed_dn": -0.0038940429221838713,
+            "mean_abs_dn": 1.0419738292694092,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 3.0,
+            "brighter_over_4_dn_fraction": 0.005535888671875,
+            "abs_over_4_dn_fraction": 0.011077880859375,
+            "gained_32_dn_coverage_fraction": 1.52587890625e-05
+          },
+          "expected_response": true
+        },
+        "ptz": {
+          "encoding": "rgb8",
+          "active_ir_channel": false,
+          "difference": {
+            "pixels": 153600,
+            "mean_signed_dn": 0.0003059895825572312,
+            "mean_abs_dn": 0.0005403645918704569,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 0.0,
+            "brighter_over_4_dn_fraction": 1.3020833333333334e-05,
+            "abs_over_4_dn_fraction": 1.3020833333333334e-05,
+            "gained_32_dn_coverage_fraction": 0.0
+          },
+          "expected_response": true
+        },
+        "upper": {
+          "encoding": "mono8",
+          "active_ir_channel": true,
+          "difference": {
+            "pixels": 82944,
+            "mean_signed_dn": 70.72334289550781,
+            "mean_abs_dn": 76.42359924316406,
+            "median_signed_dn": 86.0,
+            "p95_abs_dn": 114.0,
+            "brighter_over_4_dn_fraction": 0.9392119984567902,
+            "abs_over_4_dn_fraction": 0.9765022183641975,
+            "gained_32_dn_coverage_fraction": 0.8328631365740741
+          },
+          "expected_response": true
+        },
+        "lower": {
+          "encoding": "rgb8",
+          "active_ir_channel": false,
+          "difference": {
+            "pixels": 82944,
+            "mean_signed_dn": -9.645061800256371e-05,
+            "mean_abs_dn": 9.645061800256371e-05,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 0.0,
+            "brighter_over_4_dn_fraction": 0.0,
+            "abs_over_4_dn_fraction": 0.0,
+            "gained_32_dn_coverage_fraction": 0.0
+          },
+          "expected_response": true
+        }
+      },
+      "lower_ir": {
+        "fixed": {
+          "encoding": "rgb8",
+          "active_ir_channel": false,
+          "difference": {
+            "pixels": 327680,
+            "mean_signed_dn": -0.0035400390625,
+            "mean_abs_dn": 0.806872546672821,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 2.0,
+            "brighter_over_4_dn_fraction": 0.0004150390625,
+            "abs_over_4_dn_fraction": 0.00042724609375,
+            "gained_32_dn_coverage_fraction": 0.00010375976562504441
+          },
+          "expected_response": true
+        },
+        "ptz": {
+          "encoding": "rgb8",
+          "active_ir_channel": false,
+          "difference": {
+            "pixels": 153600,
+            "mean_signed_dn": 0.0005664062337018549,
+            "mean_abs_dn": 0.0009440103895030916,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 0.0,
+            "brighter_over_4_dn_fraction": 2.604166666666667e-05,
+            "abs_over_4_dn_fraction": 3.255208333333333e-05,
+            "gained_32_dn_coverage_fraction": 0.0
+          },
+          "expected_response": true
+        },
+        "upper": {
+          "encoding": "rgb8",
+          "active_ir_channel": false,
+          "difference": {
+            "pixels": 82944,
+            "mean_signed_dn": 0.0011815200559794903,
+            "mean_abs_dn": 0.002170138992369175,
+            "median_signed_dn": 0.0,
+            "p95_abs_dn": 0.0,
+            "brighter_over_4_dn_fraction": 6.028163580246913e-05,
+            "abs_over_4_dn_fraction": 7.233796296296296e-05,
+            "gained_32_dn_coverage_fraction": 0.0
+          },
+          "expected_response": true
+        },
+        "lower": {
+          "encoding": "mono8",
+          "active_ir_channel": true,
+          "difference": {
+            "pixels": 82944,
+            "mean_signed_dn": 142.378173828125,
+            "mean_abs_dn": 142.378173828125,
+            "median_signed_dn": 143.0,
+            "p95_abs_dn": 198.0,
+            "brighter_over_4_dn_fraction": 1.0,
+            "abs_over_4_dn_fraction": 1.0,
+            "gained_32_dn_coverage_fraction": 1.0
+          },
+          "expected_response": true
+        }
+      }
+    },
+    "visible_ir_isolation_pass": true,
+    "independent_channels_pass": true,
+    "ir_active_criterion": "active mono8 rear port must gain >1.5 DN and above mean repeat variation with >2% pixels brighter by >4 DN; off peers must stay within the repeat-frame criterion",
+    "ir_check_criterion": "mean absolute IR/off difference <= off/off repeat + 1 DN; absolute pixel change >4 DN fraction <= repeat + 1.5 percentage points"
+  },
+  "station_check": {
+    "max_horizontal_distance_from_s10_y0_m": 2.0454685980553222e-06,
+    "max_3d_displacement_from_first_capture_m": 0.0,
+    "matched_view_angles": {
+      "front": {
+        "max_body_angle_delta_deg": 0.0,
+        "max_joint_delta_deg": 4.125589692653293e-19
+      },
+      "L_wall": {
+        "max_body_angle_delta_deg": 0.0,
+        "max_joint_delta_deg": 0.0
+      },
+      "L_arch": {
+        "max_body_angle_delta_deg": 0.0,
+        "max_joint_delta_deg": 0.0
+      },
+      "R_wall": {
+        "max_body_angle_delta_deg": 0.0,
+        "max_joint_delta_deg": 0.0
+      },
+      "R_arch": {
+        "max_body_angle_delta_deg": 0.0,
+        "max_joint_delta_deg": 0.0
+      },
+      "rear": {
+        "max_body_angle_delta_deg": 0.0,
+        "max_joint_delta_deg": 7.533149616617576e-19
+      }
+    }
+  },
+  "max_capture_skew_ms": 0.0,
+  "zero_front_state_observations_during_run": [],
+  "front_feedback_timing": {
+    "samples": 316,
+    "max_gap_ms": 108.0,
+    "basis": "headerless applied Bool; simulation /clock observed at DDS receipt"
+  },
+  "comparison_conditions_met": true,
+  "exit_requested": {
+    "upper": "white",
+    "lower": "white",
+    "front_on": true,
+    "ptz_rad": [
+      0.0,
+      0.0
+    ]
+  },
+  "last_feedback_at_exit": {
+    "upper": {
+      "mode": "white",
+      "white_light_on": "true"
+    },
+    "lower": {
+      "mode": "white",
+      "white_light_on": "true"
+    }
+  }
+}

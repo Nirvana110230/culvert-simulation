@@ -1,7 +1,7 @@
 param(
   [string]$Distro = 'Ubuntu-22.04',
   [string]$LinuxUser = 'nirvana',
-  [Parameter(Mandatory = $true)][ValidateSet('setup','build','build-p1','start','status','view','stop','shell')][string]$Action,
+  [Parameter(Mandatory = $true)][ValidateSet('setup','build','generate','inspect','preview','mapping','build-p1','start','status','view','stop','shell')][string]$Action,
   [Parameter(ValueFromRemainingArguments=$true)][string[]]$Options
 )
 $ErrorActionPreference = 'Stop'
@@ -18,6 +18,10 @@ if ($Action -in @('setup','build')) {
 }
 $overlay = "$stage/tools/wsl-overlay.sh"
 switch ($Action) {
+  'generate' { wsl.exe -d $Distro -u root --cd / --exec bash "$overlay" run $LinuxUser python3 "$stage/tools/world.py" @Options }
+  'preview' { wsl.exe -d $Distro -u root --cd / --exec bash "$overlay" run $LinuxUser bash "$stage/preview.sh" @Options }
+  'mapping' { wsl.exe -d $Distro -u root --cd / --exec bash "$overlay" run $LinuxUser bash "$stage/mapping.sh" @Options }
+  'inspect' { wsl.exe -d $Distro -u root --cd / --exec bash "$overlay" run $LinuxUser bash "$stage/inspect.sh" @Options }
   'setup' { wsl.exe -d $Distro -u root --cd / --exec bash "$overlay" setup $LinuxUser @Options }
   'shell' { wsl.exe -d $Distro -u root --cd / --exec bash "$overlay" run $LinuxUser bash }
   'build-p1' { wsl.exe -d $Distro -u root --cd / --exec bash "$overlay" run $LinuxUser bash "$stage/p1.sh" build @Options }

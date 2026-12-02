@@ -12,6 +12,8 @@ import subprocess
 import sys
 import time
 
+from world import REALISTIC, scene_arguments, scene_overrides
+
 ROOT = Path(__file__).resolve().parents[1]
 WORK = Path(os.environ['S1_WORK'])
 CONTROL = WORK / 'control.sock'
@@ -37,6 +39,12 @@ def start(args):
         run.mkdir(parents=True)
         gen = [sys.executable, str(ROOT/'tools/world.py'), '--world', args.world, '--profile',
                args.profile, '--seed', str(args.seed), '--output', str(run)]
+        for key, value in scene_overrides(args).items():
+            flag = '--' + key.replace('_', '-')
+            if isinstance(value, bool):
+                gen.append(flag if value else '--no-' + flag[2:])
+            else:
+                gen.extend([flag, str(value)])
         if args.config:
             gen.extend(['--config', str(Path(args.config).resolve())])
         subprocess.run(gen, check=True)
@@ -73,9 +81,11 @@ def serve(run):
 
     ros_env = os.environ | {'ROS_LOG_DIR': str(run/'ros')}
     resolved = json.loads((run/'resolved.json').read_text())
-    x, y, _, yaw = resolved['scene']['spawn']
+    x, y, z, yaw = resolved['scene']['spawn']
     c, s = math.cos(yaw), math.sin(yaw)
     pose = (x-.96*c+.53*s, y-.96*s-.53*c, 1.35, 0, .63, yaw+.50)
+    if resolved['world'] in REALISTIC:
+        pose = (x-1.35*c+.22*s, y-1.35*s-.22*c, z+1.46, 0, .36, yaw+.1)
     gui = (ROOT/'config/gazebo.gui').read_text().replace('@CAMERA_POSE@', ' '.join(map(str, pose)))
     (run/'gui.config').write_text(gui)
 
@@ -103,8 +113,11 @@ def serve(run):
                                          str(run/'gui.config')], env=gazebo_env('gazebo_gui'))
         if which in ('rviz', 'p1-rviz'):
             config = 'view.rviz' if which == 'rviz' else 'p1.rviz'
-            return launch(which, ['rviz2', '-d', str(ROOT/'config'/config),
-                                    '--ros-args', '-p', 'use_sim_time:=true'])
+            command = ['rviz2', '-d', str(ROOT/'config'/config),
+                       '--ros-args', '-p', 'use_sim_time:=true']
+            if which == 'p1-rviz':
+                command += ['-r', '/tf:=/s1/p1/tf', '-r', '/tf_static:=/s1/p1/tf_static']
+            return launch(which, command)
         if which == 'p1':
             return launch('p1', ['bash', str(ROOT/'p1.sh'), 'run', str(run)])
         raise ValueError(f'未知视图 {which}')
@@ -185,7 +198,7 @@ def main():
     parser = argparse.ArgumentParser()
     commands = parser.add_subparsers(dest='command', required=True)
     run = commands.add_parser('start')
-    run.add_argument('--world', choices=['01', '03'], default='01')
+    scene_arguments(run)
     run.add_argument('--profile', choices=['low', 'standard'], default='low')
     run.add_argument('--config')
     run.add_argument('--seed', type=int, default=42)

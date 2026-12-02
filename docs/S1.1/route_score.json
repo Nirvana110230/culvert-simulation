@@ -1,0 +1,1110 @@
+{
+  "route": "representative",
+  "script_completed": true,
+  "error": null,
+  "sim_elapsed_s": 760.505,
+  "truth_samples": 38026,
+  "max_truth_gap_s": 0.020000000000095497,
+  "truth_coverage": true,
+  "traveled_truth_planar_m": 246.09741631350218,
+  "contacts": {
+    "published_frames": 15210,
+    "valid_heartbeats": 15210,
+    "stale_or_invalid_frames": 0,
+    "largest_gap_s": 0.05000000000006821,
+    "evidence_continuous": true,
+    "contact_frames": 0,
+    "collision_pairs": [],
+    "clear": true
+  },
+  "phases": {
+    "initialize": {
+      "samples": 31,
+      "start_pose": [
+        1.2500020454685987,
+        -1.8883922002321028e-21,
+        -1.5760872304206217e-19
+      ],
+      "end_pose": [
+        1.2500020454685987,
+        -1.8883922002321028e-21,
+        -1.5760872304206217e-19
+      ],
+      "final_window_s": 0.37999999999999545,
+      "final_window_max_speed_mps": 9.350201884083214e-11,
+      "final_window_max_yaw_rate_rps": 1.1318599874581202e-18,
+      "pass": true
+    },
+    "outbound_sample": {
+      "samples": 249,
+      "start_pose": [
+        1.2500020454685987,
+        -1.8883922002321028e-21,
+        -1.5760872304206217e-19
+      ],
+      "end_pose": [
+        2.2331561398184934,
+        0.00011994883533090893,
+        0.0001785834805421218
+      ],
+      "max_abs_cross_track_m": 0.00027546360916221957,
+      "final_axial_error_m": 0.01684386018150663,
+      "pass": true
+    },
+    "outbound_sample_stop": {
+      "samples": 37,
+      "start_pose": [
+        2.2331561398184934,
+        0.00011994883533090893,
+        0.0001785834805421218
+      ],
+      "end_pose": [
+        2.2343798390060474,
+        0.0001201375500628729,
+        0.00013871648433136477
+      ],
+      "final_window_s": 0.37999999999999545,
+      "final_window_max_speed_mps": 0.0020000018067511116,
+      "final_window_max_yaw_rate_rps": 1.223888014458734e-18,
+      "pass": true
+    },
+    "outbound_L_wall": {
+      "samples": 31,
+      "start_pose": [
+        2.2343798390060474,
+        0.0001201375500628729,
+        0.00013871648433136477
+      ],
+      "end_pose": [
+        2.2343798390060474,
+        0.0001201375500628729,
+        0.00013871648433136477
+      ],
+      "final_window_s": 0.37999999999999545,
+      "final_window_max_speed_mps": 0.0020000018067511116,
+      "final_window_max_yaw_rate_rps": 1.223888014458734e-18,
+      "pass": true
+    },
+    "outbound_L_arch": {
+      "samples": 33,
+      "start_pose": [
+        2.2343798390060474,
+        0.0001201375500628729,
+        0.00013871648433136477
+      ],
+      "end_pose": [
+        2.2343798390060474,
+        0.0001201375500628729,
+        0.00013871648433136477
+      ],
+      "final_window_s": 0.37999999999999545,
+      "final_window_max_speed_mps": 0.0020000018067511116,
+      "final_window_max_yaw_rate_rps": 1.223888014458734e-18,
+      "pass": true
+    },
+    "main_approach": {
+      "samples": 1332,
+      "start_pose": [
+        2.2343798390060474,
+        0.0001201375500628729,
+        0.00013871648433136477
+      ],
+      "end_pose": [
+        11.982386188829679,
+        0.00034361911075545757,
+        -0.0016318867252773958
+      ],
+      "max_abs_cross_track_m": 0.0004697446687341806,
+      "final_axial_error_m": 0.017613811170321014,
+      "pass": true
+    },
+    "main_approach_stop": {
+      "samples": 34,
+      "start_pose": [
+        11.982886624898796,
+        0.0003428118692855913,
+        -0.0015921403645999803
+      ],
+      "end_pose": [
+        11.983535960190986,
+        0.00034179105722424995,
+        -0.001563433069256275
+      ],
+      "final_window_s": 0.37999999999999545,
+      "final_window_max_speed_mps": 0.0020000018067512313,
+      "final_window_max_yaw_rate_rps": 6.499024375057868e-19,
+      "pass": true
+    },
+    "align_in_main": {
+      "samples": 296,
+      "start_pose": [
+        11.983535960190986,
+        0.00034179105722424995,
+        -0.001563433069256275
+      ],
+      "end_pose": [
+        11.983536959303718,
+        0.0003417895580357946,
+        1.5596605641008883
+      ],
+      "actual_signed_turn_deg": 89.45154591239366,
+      "max_center_displacement_m": 9.999298531307325e-07,
+      "final_heading_error_deg": 0.6380322040259065,
+      "whole_footprint_in_main": true,
+      "pass": true
+    },
+    "align_in_main_settle": {
+      "samples": 30,
+      "start_pose": [
+        11.983536959300592,
+        0.0003417895580443126,
+        1.5599829676021302
+      ],
+      "end_pose": [
+        11.98353695929809,
+        0.00034178955805189723,
+        1.5600983089175988
+      ],
+      "final_window_s": 0.37999999999999545,
+      "final_window_max_speed_mps": 1.5613407581449227e-10,
+      "final_window_max_yaw_rate_rps": 0.0012414283837803223,
+      "pass": true
+    },
+    "branch_enter": {
+      "samples": 4607,
+      "start_pose": [
+        11.983536990957719,
+        0.0003447556416291629,
+        1.5600957883911681
+      ],
+      "end_pose": [
+        12.003849786942327,
+        25.232955195798386,
+        1.570548057865427
+      ],
+      "max_abs_cross_track_m": 0.016463009042281485,
+      "final_axial_error_m": 0.017044804201614028,
+      "max_abs_heading_error_deg": 1.5508256961434332,
+      "signed_progress_m": 25.23261044015676,
+      "max_opposite_body_vx_mps": 0,
+      "pass": true
+    },
+    "branch_enter_stop": {
+      "samples": 34,
+      "start_pose": [
+        12.003849916966587,
+        25.23345551541682,
+        1.5705235680321226
+      ],
+      "end_pose": [
+        12.00385006466488,
+        25.233980662525436,
+        1.570512323848871
+      ],
+      "final_window_s": 0.37999999999999545,
+      "final_window_max_speed_mps": 0.0010000019039216517,
+      "final_window_max_yaw_rate_rps": 1.776854007622029e-18,
+      "pass": true
+    },
+    "branch_front": {
+      "samples": 30,
+      "start_pose": [
+        12.00385006466488,
+        25.233980662525436,
+        1.570512323848871
+      ],
+      "end_pose": [
+        12.00385006466488,
+        25.233980662525436,
+        1.570512323848871
+      ],
+      "final_window_s": 0.37999999999999545,
+      "final_window_max_speed_mps": 0.0010000019039216517,
+      "final_window_max_yaw_rate_rps": 1.776854007622029e-18,
+      "pass": true
+    },
+    "branch_reverse": {
+      "samples": 5347,
+      "start_pose": [
+        12.00385006466488,
+        25.233980662525436,
+        1.570512323848871
+      ],
+      "end_pose": [
+        12.003264756997979,
+        0.0165646149143755,
+        1.5674481908475735
+      ],
+      "max_abs_cross_track_m": 0.005721639863770278,
+      "final_axial_error_m": 0.016564614914376236,
+      "max_abs_heading_error_deg": 0.2596679288520165,
+      "signed_progress_m": 25.21741604761106,
+      "max_opposite_body_vx_mps": 0.0010000019039216436,
+      "pass": true
+    },
+    "branch_reverse_stop": {
+      "samples": 37,
+      "start_pose": [
+        12.003263084396774,
+        0.01606450709396857,
+        1.5674559348542594
+      ],
+      "end_pose": [
+        12.003258092733734,
+        0.014565249878146119,
+        1.5674745204718108
+      ],
+      "final_window_s": 0.37999999999999545,
+      "final_window_max_speed_mps": 0.002000001904257295,
+      "final_window_max_yaw_rate_rps": 6.778118352843468e-19,
+      "pass": true
+    },
+    "rejoin_in_main": {
+      "samples": 293,
+      "start_pose": [
+        12.003258089320688,
+        0.01456424987994937,
+        1.5674124601816863
+      ],
+      "end_pose": [
+        12.003258088543289,
+        0.01456424994591211,
+        0.011243652932142021
+      ],
+      "actual_signed_turn_deg": -89.16190486530623,
+      "max_center_displacement_m": 7.80192945187146e-10,
+      "final_heading_error_deg": 0.6442138593216308,
+      "whole_footprint_in_main": true,
+      "pass": true
+    },
+    "rejoin_in_main_settle": {
+      "samples": 30,
+      "start_pose": [
+        12.00325808854105,
+        0.014564249945921757,
+        0.010906277460050464
+      ],
+      "end_pose": [
+        12.003258088537022,
+        0.014564249945938615,
+        0.01046609344853545
+      ],
+      "final_window_s": 0.37999999999999545,
+      "final_window_max_speed_mps": 1.1203247382382806e-10,
+      "final_window_max_yaw_rate_rps": 0.0009552496535700212,
+      "pass": true
+    },
+    "outbound_station_1": {
+      "samples": 1748,
+      "start_pose": [
+        12.003258088537022,
+        0.014564249945938615,
+        0.01046609344853545
+      ],
+      "end_pose": [
+        24.987765116246933,
+        -3.1828620861205926e-05,
+        0.0001890549843808757
+      ],
+      "max_abs_cross_track_m": 0.014633901023217188,
+      "final_axial_error_m": 0.012234883753066583,
+      "pass": true
+    },
+    "outbound_station_1_stop": {
+      "samples": 33,
+      "start_pose": [
+        24.988265368464486,
+        -3.1739569458370374e-05,
+        0.00016572325748411882
+      ],
+      "end_pose": [
+        24.988889561710145,
+        -3.164293208307717e-05,
+        0.0001504463223999611
+      ],
+      "final_window_s": 0.37999999999999545,
+      "final_window_max_speed_mps": 0.0020000018067511116,
+      "final_window_max_yaw_rate_rps": 7.715579588562557e-20,
+      "pass": true
+    },
+    "outbound_station_1_L_wall": {
+      "samples": 31,
+      "start_pose": [
+        24.988889561710145,
+        -3.164293208307717e-05,
+        0.0001504463223999611
+      ],
+      "end_pose": [
+        24.988889561710145,
+        -3.164293208307717e-05,
+        0.0001504463223999611
+      ],
+      "final_window_s": 0.37999999999999545,
+      "final_window_max_speed_mps": 0.0020000018067511116,
+      "final_window_max_yaw_rate_rps": 7.715579588562557e-20,
+      "pass": true
+    },
+    "outbound_station_1_L_arch": {
+      "samples": 31,
+      "start_pose": [
+        24.988889561710145,
+        -3.164293208307717e-05,
+        0.0001504463223999611
+      ],
+      "end_pose": [
+        24.988889561710145,
+        -3.164293208307717e-05,
+        0.0001504463223999611
+      ],
+      "final_window_s": 0.36000000000001364,
+      "final_window_max_speed_mps": 0.0020000018067511116,
+      "final_window_max_yaw_rate_rps": 7.715579588562557e-20,
+      "pass": true
+    },
+    "outbound_station_2": {
+      "samples": 3253,
+      "start_pose": [
+        24.988889561710145,
+        -3.164293208307717e-05,
+        0.0001504463223999611
+      ],
+      "end_pose": [
+        49.986730927773564,
+        9.088394116438592e-05,
+        0.00031108627143763053
+      ],
+      "max_abs_cross_track_m": 0.0004308065010823263,
+      "final_axial_error_m": 0.013269072226435696,
+      "pass": true
+    },
+    "outbound_station_2_stop": {
+      "samples": 33,
+      "start_pose": [
+        49.98719512353786,
+        9.102371737978086e-05,
+        0.00029559355554943824
+      ],
+      "end_pose": [
+        49.98733012187159,
+        9.106362201897209e-05,
+        0.0002955935555492938
+      ],
+      "final_window_s": 0.37999999999999545,
+      "final_window_max_speed_mps": 0.0020000018067511164,
+      "final_window_max_yaw_rate_rps": 4.0230392448809034e-19,
+      "pass": true
+    },
+    "outbound_station_2_L_wall": {
+      "samples": 30,
+      "start_pose": [
+        49.98733012187159,
+        9.106362201897209e-05,
+        0.0002955935555492938
+      ],
+      "end_pose": [
+        49.98733012187159,
+        9.106362201897209e-05,
+        0.0002955935555492938
+      ],
+      "final_window_s": 0.37999999999999545,
+      "final_window_max_speed_mps": 0.0020000018067511164,
+      "final_window_max_yaw_rate_rps": 4.0230392448809034e-19,
+      "pass": true
+    },
+    "outbound_station_2_L_arch": {
+      "samples": 31,
+      "start_pose": [
+        49.98733012187159,
+        9.106362201897209e-05,
+        0.0002955935555492938
+      ],
+      "end_pose": [
+        49.98733012187159,
+        9.106362201897209e-05,
+        0.0002955935555492938
+      ],
+      "final_window_s": 0.37999999999999545,
+      "final_window_max_speed_mps": 0.0020000018067511164,
+      "final_window_max_yaw_rate_rps": 4.0230392448809034e-19,
+      "pass": true
+    },
+    "outbound_station_3": {
+      "samples": 3249,
+      "start_pose": [
+        49.98733012187159,
+        9.106362201897209e-05,
+        0.0002955935555492938
+      ],
+      "end_pose": [
+        74.98396054997811,
+        -4.784607707273348e-06,
+        -0.00025254658783688944
+      ],
+      "max_abs_cross_track_m": 0.00042303911045085495,
+      "final_axial_error_m": 0.016039450021892776,
+      "pass": true
+    },
+    "outbound_station_3_stop": {
+      "samples": 38,
+      "start_pose": [
+        74.98446088190214,
+        -4.904124410938307e-06,
+        -0.0002236603869059444
+      ],
+      "end_pose": [
+        74.98523522671289,
+        -5.062906517498603e-06,
+        -0.00019587286482080566
+      ],
+      "final_window_s": 0.37999999999999545,
+      "final_window_max_speed_mps": 0.0020000018067511107,
+      "final_window_max_yaw_rate_rps": 1.5850065561020954e-18,
+      "pass": true
+    },
+    "outbound_station_3_L_wall": {
+      "samples": 32,
+      "start_pose": [
+        74.98523522671289,
+        -5.062906517498603e-06,
+        -0.00019587286482080566
+      ],
+      "end_pose": [
+        74.98523522671289,
+        -5.062906517498603e-06,
+        -0.00019587286482080566
+      ],
+      "final_window_s": 0.37999999999999545,
+      "final_window_max_speed_mps": 0.0020000018067511107,
+      "final_window_max_yaw_rate_rps": 1.5850065561020954e-18,
+      "pass": true
+    },
+    "outbound_station_3_L_arch": {
+      "samples": 32,
+      "start_pose": [
+        74.98523522671289,
+        -5.062906517498603e-06,
+        -0.00019587286482080566
+      ],
+      "end_pose": [
+        74.98523522671289,
+        -5.062906517498603e-06,
+        -0.00019587286482080566
+      ],
+      "final_window_s": 0.37999999999999545,
+      "final_window_max_speed_mps": 0.0020000018067511107,
+      "final_window_max_yaw_rate_rps": 1.5850065561020954e-18,
+      "pass": true
+    },
+    "main_to_turn": {
+      "samples": 3135,
+      "start_pose": [
+        74.98523522671289,
+        -5.062906517498603e-06,
+        -0.00019587286482080566
+      ],
+      "end_pose": [
+        99.08686534534912,
+        0.00014333712597473254,
+        0.0003401457184407799
+      ],
+      "max_abs_cross_track_m": 0.000459169137103717,
+      "final_axial_error_m": 0.013134654650869493,
+      "pass": true
+    },
+    "main_to_turn_stop": {
+      "samples": 34,
+      "start_pose": [
+        99.08735966114841,
+        0.00014351270048905166,
+        0.00036836941071882674
+      ],
+      "end_pose": [
+        99.087589658294,
+        0.0001435974244068119,
+        0.0003683694107185802
+      ],
+      "final_window_s": 0.37999999999999545,
+      "final_window_max_speed_mps": 0.0020000018067511285,
+      "final_window_max_yaw_rate_rps": 6.010212903088826e-20,
+      "pass": true
+    },
+    "terminal_turn": {
+      "samples": 508,
+      "start_pose": [
+        99.087589658294,
+        0.0001435974244068119,
+        0.0003683694107185802
+      ],
+      "end_pose": [
+        99.08759065689078,
+        0.00014359779712956245,
+        -3.1314537771047704
+      ],
+      "actual_signed_turn_deg": -179.44019118093965,
+      "max_center_displacement_m": 9.99921620639295e-07,
+      "final_heading_error_deg": 0.5809148315962535,
+      "min_main_side_clearance_m": 0.4998564029711826,
+      "min_main_end_wall_clearance_m": 0.41376633567236354,
+      "pass": true
+    },
+    "terminal_turn_settle": {
+      "samples": 31,
+      "start_pose": [
+        99.08759065688851,
+        0.00014359779713832803,
+        -3.1317885420134495
+      ],
+      "end_pose": [
+        99.08759065688282,
+        0.00014359779715899073,
+        -3.132458362446868
+      ],
+      "final_window_s": 0.37999999999999545,
+      "final_window_max_speed_mps": 1.1203106171429476e-10,
+      "final_window_max_yaw_rate_rps": 0.000824723104288268,
+      "pass": true
+    },
+    "return_station_3": {
+      "samples": 3134,
+      "start_pose": [
+        99.08759065688282,
+        0.00014359779715899073,
+        -3.132458362446868
+      ],
+      "end_pose": [
+        75.01800463220361,
+        0.00020447323935613514,
+        -3.1405068561130682
+      ],
+      "max_abs_cross_track_m": 0.0005633443599566833,
+      "final_axial_error_m": 0.01800463220361337,
+      "pass": true
+    },
+    "return_station_3_stop": {
+      "samples": 34,
+      "start_pose": [
+        75.01751443485362,
+        0.00020394554331119773,
+        -3.140523339035626
+      ],
+      "end_pose": [
+        75.01730443754762,
+        0.00020372099006604418,
+        -3.1405233390356067
+      ],
+      "final_window_s": 0.37999999999999545,
+      "final_window_max_speed_mps": 9.31575701587375e-11,
+      "final_window_max_yaw_rate_rps": 1.5457005365995375e-18,
+      "pass": true
+    },
+    "return_station_3_R_wall": {
+      "samples": 31,
+      "start_pose": [
+        75.01730443754762,
+        0.00020372099006604418,
+        -3.1405233390356067
+      ],
+      "end_pose": [
+        75.01730443754762,
+        0.00020372099006604418,
+        -3.1405233390356067
+      ],
+      "final_window_s": 0.37999999999999545,
+      "final_window_max_speed_mps": 9.31575701587375e-11,
+      "final_window_max_yaw_rate_rps": 1.5457005365995375e-18,
+      "pass": true
+    },
+    "return_station_3_R_arch": {
+      "samples": 32,
+      "start_pose": [
+        75.01730443754762,
+        0.00020372099006604418,
+        -3.1405233390356067
+      ],
+      "end_pose": [
+        75.01730443754762,
+        0.00020372099006604418,
+        -3.1405233390356067
+      ],
+      "final_window_s": 0.37999999999999545,
+      "final_window_max_speed_mps": 9.31575701587375e-11,
+      "final_window_max_yaw_rate_rps": 1.5457005365995375e-18,
+      "pass": true
+    },
+    "return_station_2": {
+      "samples": 3248,
+      "start_pose": [
+        75.01730443754762,
+        0.00020372099006604418,
+        -3.1405233390356067
+      ],
+      "end_pose": [
+        50.01845599080424,
+        -4.93947629375268e-05,
+        -3.1410943489668597
+      ],
+      "max_abs_cross_track_m": 0.00039315850199199404,
+      "final_axial_error_m": 0.01845599080424165,
+      "pass": true
+    },
+    "return_station_2_stop": {
+      "samples": 38,
+      "start_pose": [
+        50.017955394358616,
+        -4.965938180298809e-05,
+        -3.1410303269966935
+      ],
+      "end_pose": [
+        50.017379999787494,
+        -4.9998748205003614e-05,
+        -3.140991673236084
+      ],
+      "final_window_s": 0.37999999999999545,
+      "final_window_max_speed_mps": 9.315754042822791e-11,
+      "final_window_max_yaw_rate_rps": 1.1299743558399346e-18,
+      "pass": true
+    },
+    "return_station_2_R_wall": {
+      "samples": 32,
+      "start_pose": [
+        50.017379999787494,
+        -4.9998748205003614e-05,
+        -3.140991673236084
+      ],
+      "end_pose": [
+        50.017379999787494,
+        -4.9998748205003614e-05,
+        -3.140991673236084
+      ],
+      "final_window_s": 0.37999999999999545,
+      "final_window_max_speed_mps": 9.315754042822791e-11,
+      "final_window_max_yaw_rate_rps": 1.1299743558399346e-18,
+      "pass": true
+    },
+    "return_station_2_R_arch": {
+      "samples": 38,
+      "start_pose": [
+        50.017379999787494,
+        -4.9998748205003614e-05,
+        -3.140991673236084
+      ],
+      "end_pose": [
+        50.017379999787494,
+        -4.9998748205003614e-05,
+        -3.140991673236084
+      ],
+      "final_window_s": 0.37999999999999545,
+      "final_window_max_speed_mps": 9.315754042822791e-11,
+      "final_window_max_yaw_rate_rps": 1.1299743558399346e-18,
+      "pass": true
+    },
+    "return_station_1": {
+      "samples": 3251,
+      "start_pose": [
+        50.017379999787494,
+        -4.9998748205003614e-05,
+        -3.140991673236084
+      ],
+      "end_pose": [
+        25.01643371717282,
+        -0.0003144418318835232,
+        3.1413927901759933
+      ],
+      "max_abs_cross_track_m": 0.00036605954705906646,
+      "final_axial_error_m": 0.01643371717281994,
+      "pass": true
+    },
+    "return_station_1_stop": {
+      "samples": 38,
+      "start_pose": [
+        25.01593336808534,
+        -0.00031433523856115147,
+        3.141365053228766
+      ],
+      "end_pose": [
+        25.01500792992017,
+        -0.0003141036926708485,
+        3.141329996111809
+      ],
+      "final_window_s": 0.37999999999999545,
+      "final_window_max_speed_mps": 9.315752625365027e-11,
+      "final_window_max_yaw_rate_rps": 6.921249310624251e-19,
+      "pass": true
+    },
+    "return_station_1_R_wall": {
+      "samples": 31,
+      "start_pose": [
+        25.01500792992017,
+        -0.0003141036926708485,
+        3.141329996111809
+      ],
+      "end_pose": [
+        25.01500792992017,
+        -0.0003141036926708485,
+        3.141329996111809
+      ],
+      "final_window_s": 0.37999999999999545,
+      "final_window_max_speed_mps": 9.315752625365027e-11,
+      "final_window_max_yaw_rate_rps": 6.921249310624251e-19,
+      "pass": true
+    },
+    "return_station_1_R_arch": {
+      "samples": 33,
+      "start_pose": [
+        25.01500792992017,
+        -0.0003141036926708485,
+        3.141329996111809
+      ],
+      "end_pose": [
+        25.01500792992017,
+        -0.0003141036926708485,
+        3.141329996111809
+      ],
+      "final_window_s": 0.37999999999999545,
+      "final_window_max_speed_mps": 9.315752625365027e-11,
+      "final_window_max_yaw_rate_rps": 6.921249310624251e-19,
+      "pass": true
+    },
+    "main_return": {
+      "samples": 2967,
+      "start_pose": [
+        25.01500792992017,
+        -0.0003141036926708485,
+        3.141329996111809
+      ],
+      "end_pose": [
+        2.2640318605907406,
+        0.00018388258804742424,
+        -3.1413972948107594
+      ],
+      "max_abs_cross_track_m": 0.0004961945007811841,
+      "final_axial_error_m": 0.014031860590740575,
+      "pass": true
+    },
+    "main_return_stop": {
+      "samples": 37,
+      "start_pose": [
+        2.2635312564371026,
+        0.00018377120757301967,
+        -3.14134017106784
+      ],
+      "end_pose": [
+        2.2627556524039463,
+        0.00018354614719114662,
+        -3.1412831960052503
+      ],
+      "final_window_s": 0.37999999999999545,
+      "final_window_max_speed_mps": 9.315752827863452e-11,
+      "final_window_max_yaw_rate_rps": 4.2683054920231744e-19,
+      "pass": true
+    },
+    "return_R_wall": {
+      "samples": 31,
+      "start_pose": [
+        2.2627556524039463,
+        0.00018354614719114662,
+        -3.1412831960052503
+      ],
+      "end_pose": [
+        2.2627556524039463,
+        0.00018354614719114662,
+        -3.1412831960052503
+      ],
+      "final_window_s": 0.37999999999999545,
+      "final_window_max_speed_mps": 9.315752827863452e-11,
+      "final_window_max_yaw_rate_rps": 4.2683054920231744e-19,
+      "pass": true
+    },
+    "return_R_arch": {
+      "samples": 33,
+      "start_pose": [
+        2.2627556524039463,
+        0.00018354614719114662,
+        -3.1412831960052503
+      ],
+      "end_pose": [
+        2.2627556524039463,
+        0.00018354614719114662,
+        -3.1412831960052503
+      ],
+      "final_window_s": 0.36000000000001364,
+      "final_window_max_speed_mps": 9.315752827863452e-11,
+      "final_window_max_yaw_rate_rps": 4.2683054920231744e-19,
+      "pass": true
+    },
+    "return_to_entry": {
+      "samples": 252,
+      "start_pose": [
+        2.2627556524039463,
+        0.00018354614719114662,
+        -3.1412831960052503
+      ],
+      "end_pose": [
+        1.2626571376064133,
+        2.8762412051469714e-05,
+        -3.141570374586409
+      ],
+      "max_abs_cross_track_m": 0.00018354614719142372,
+      "final_axial_error_m": 0.012657137606413293,
+      "pass": true
+    },
+    "return_to_entry_stop": {
+      "samples": 37,
+      "start_pose": [
+        1.2621567741258473,
+        2.874381236112575e-05,
+        -3.1415389083832315
+      ],
+      "end_pose": [
+        1.261431440818315,
+        2.8691387358242372e-05,
+        -3.141511686011743
+      ],
+      "final_window_s": 0.37999999999999545,
+      "final_window_max_speed_mps": 9.315752476439131e-11,
+      "final_window_max_yaw_rate_rps": 6.986146724923103e-19,
+      "pass": true
+    },
+    "park": {
+      "samples": 32,
+      "start_pose": [
+        1.261431440818315,
+        2.8691387358242372e-05,
+        -3.141511686011743
+      ],
+      "end_pose": [
+        1.261431440818315,
+        2.8691387358242372e-05,
+        -3.141511686011743
+      ],
+      "final_window_s": 0.37999999999999545,
+      "final_window_max_speed_mps": 9.315752476439131e-11,
+      "final_window_max_yaw_rate_rps": 6.986146724923103e-19,
+      "pass": true
+    }
+  },
+  "photos": [
+    {
+      "stage": "outbound_L_wall",
+      "target": "L_wall",
+      "image_stamp_s": 105.667,
+      "physical_ray_world_yaw_deg": 90.00969949872037,
+      "physical_ray_lateral": 0.9959681669056063,
+      "joint_pitch_deg": -5.146762863461346,
+      "truth_chainage_m": 2.2343798390060474,
+      "truth_body_speed_mps": 0.0020000018067511116,
+      "pass": true
+    },
+    {
+      "stage": "outbound_L_arch",
+      "target": "L_arch",
+      "image_stamp_s": 106.334,
+      "physical_ray_world_yaw_deg": 89.99095219388059,
+      "physical_ray_lateral": 0.6168216337726294,
+      "joint_pitch_deg": 51.91559642859984,
+      "truth_chainage_m": 2.2343798390060474,
+      "truth_body_speed_mps": 0.0020000018067511116,
+      "pass": true
+    },
+    {
+      "stage": "branch_front",
+      "target": "front",
+      "image_stamp_s": 233.5,
+      "physical_ray_world_yaw_deg": 89.98372782982345,
+      "physical_ray_lateral": 0.9999999596711636,
+      "joint_pitch_deg": 1.4781406938097133e-19,
+      "truth_chainage_m": 12.00385006466488,
+      "truth_body_speed_mps": 0.0010000019039216517,
+      "truth_branch_chainage_from_mouth_m": 24.233980662525436,
+      "pass": true
+    },
+    {
+      "stage": "outbound_station_1_L_wall",
+      "target": "L_wall",
+      "image_stamp_s": 384.0,
+      "physical_ray_world_yaw_deg": 89.99947574247714,
+      "physical_ray_lateral": 0.9959749544295274,
+      "joint_pitch_deg": -5.142434961608651,
+      "truth_chainage_m": 24.988889561710145,
+      "truth_body_speed_mps": 0.0020000018067511116,
+      "pass": true
+    },
+    {
+      "stage": "outbound_station_1_L_arch",
+      "target": "L_arch",
+      "image_stamp_s": 384.5,
+      "physical_ray_world_yaw_deg": 89.96232491465823,
+      "physical_ray_lateral": 0.617119213749417,
+      "joint_pitch_deg": 51.89392225100829,
+      "truth_chainage_m": 24.988889561710145,
+      "truth_body_speed_mps": 0.0020000018067511116,
+      "pass": true
+    },
+    {
+      "stage": "outbound_station_2_L_wall",
+      "target": "L_wall",
+      "image_stamp_s": 450.834,
+      "physical_ray_world_yaw_deg": 89.9940596301672,
+      "physical_ray_lateral": 0.9959750055744621,
+      "joint_pitch_deg": -5.142398872724867,
+      "truth_chainage_m": 49.98733012187159,
+      "truth_body_speed_mps": 0.0020000018067511164,
+      "pass": true
+    },
+    {
+      "stage": "outbound_station_2_L_arch",
+      "target": "L_arch",
+      "image_stamp_s": 451.5,
+      "physical_ray_world_yaw_deg": 89.97987490236571,
+      "physical_ray_lateral": 0.6166614805615729,
+      "joint_pitch_deg": 51.927251362642004,
+      "truth_chainage_m": 49.98733012187159,
+      "truth_body_speed_mps": 0.0020000018067511164,
+      "pass": true
+    },
+    {
+      "stage": "outbound_station_3_L_wall",
+      "target": "L_wall",
+      "image_stamp_s": 517.834,
+      "physical_ray_world_yaw_deg": 89.96809706605579,
+      "physical_ray_lateral": 0.9959799717908505,
+      "joint_pitch_deg": -5.1391279658684175,
+      "truth_chainage_m": 74.98523522671289,
+      "truth_body_speed_mps": 0.0020000018067511107,
+      "pass": true
+    },
+    {
+      "stage": "outbound_station_3_L_arch",
+      "target": "L_arch",
+      "image_stamp_s": 518.5,
+      "physical_ray_world_yaw_deg": 89.9904688137631,
+      "physical_ray_lateral": 0.617029281406373,
+      "joint_pitch_deg": 51.90047945859184,
+      "truth_chainage_m": 74.98523522671289,
+      "truth_body_speed_mps": 0.0020000018067511107,
+      "pass": true
+    },
+    {
+      "stage": "return_station_3_R_wall",
+      "target": "R_wall",
+      "image_stamp_s": 656.667,
+      "physical_ray_world_yaw_deg": -90.04079465022673,
+      "physical_ray_lateral": -0.9959817589623944,
+      "joint_pitch_deg": -5.137921949005995,
+      "truth_chainage_m": 75.01730443754762,
+      "truth_body_speed_mps": 9.31575701587375e-11,
+      "pass": true
+    },
+    {
+      "stage": "return_station_3_R_arch",
+      "target": "R_arch",
+      "image_stamp_s": 657.334,
+      "physical_ray_world_yaw_deg": -90.01333194194783,
+      "physical_ray_lateral": -0.6168516382671734,
+      "joint_pitch_deg": 51.913411615643895,
+      "truth_chainage_m": 75.01730443754762,
+      "truth_body_speed_mps": 9.31575701587375e-11,
+      "pass": true
+    },
+    {
+      "stage": "return_station_2_R_wall",
+      "target": "R_wall",
+      "image_stamp_s": 723.667,
+      "physical_ray_world_yaw_deg": -90.03944102833704,
+      "physical_ray_lateral": -0.9959813687767033,
+      "joint_pitch_deg": -5.138182121834119,
+      "truth_chainage_m": 50.017379999787494,
+      "truth_body_speed_mps": 9.315754042822791e-11,
+      "pass": true
+    },
+    {
+      "stage": "return_station_2_R_arch",
+      "target": "R_arch",
+      "image_stamp_s": 724.5,
+      "physical_ray_world_yaw_deg": -89.99781421341848,
+      "physical_ray_lateral": -0.61652313433432,
+      "joint_pitch_deg": 51.93732247148887,
+      "truth_chainage_m": 50.017379999787494,
+      "truth_body_speed_mps": 9.315754042822791e-11,
+      "pass": true
+    },
+    {
+      "stage": "return_station_1_R_wall",
+      "target": "R_wall",
+      "image_stamp_s": 790.834,
+      "physical_ray_world_yaw_deg": -90.02889239630653,
+      "physical_ray_lateral": -0.9959733431286162,
+      "joint_pitch_deg": -5.14338395210844,
+      "truth_chainage_m": 25.01500792992017,
+      "truth_body_speed_mps": 9.315752625365027e-11,
+      "pass": true
+    },
+    {
+      "stage": "return_station_1_R_arch",
+      "target": "R_arch",
+      "image_stamp_s": 791.5,
+      "physical_ray_world_yaw_deg": -90.02363639335822,
+      "physical_ray_lateral": -0.6163946268875647,
+      "joint_pitch_deg": 51.94666978625911,
+      "truth_chainage_m": 25.01500792992017,
+      "truth_body_speed_mps": 9.315752625365027e-11,
+      "pass": true
+    },
+    {
+      "stage": "return_R_wall",
+      "target": "R_wall",
+      "image_stamp_s": 852.167,
+      "physical_ray_world_yaw_deg": -89.97096608681754,
+      "physical_ray_lateral": -0.995975231897011,
+      "joint_pitch_deg": -5.142175873380046,
+      "truth_chainage_m": 2.2627556524039463,
+      "truth_body_speed_mps": 9.315752827863452e-11,
+      "pass": true
+    },
+    {
+      "stage": "return_R_arch",
+      "target": "R_arch",
+      "image_stamp_s": 852.834,
+      "physical_ray_world_yaw_deg": -90.03928468697283,
+      "physical_ray_lateral": -0.6167013588545698,
+      "joint_pitch_deg": 51.92434111521851,
+      "truth_chainage_m": 2.2627556524039463,
+      "truth_body_speed_mps": 9.315752827863452e-11,
+      "pass": true
+    }
+  ],
+  "branch_footprint_clearance": {
+    "lower_chainage_wall_m": {
+      "min_m": 0.0980538593979201,
+      "sim_s": 143.96,
+      "x": 12.001391426018843,
+      "y": 0.9976374338035918,
+      "yaw": 1.565020758725715
+    },
+    "higher_chainage_wall_m": {
+      "min_m": 0.09470449139094939,
+      "sim_s": 286.26,
+      "x": 12.005608208605146,
+      "y": 12.647258273476954,
+      "yaw": 1.5734014574984565
+    },
+    "end_wall_m": {
+      "min_m": 0.365934154241927,
+      "sim_s": 232.44,
+      "x": 12.00385006466488,
+      "y": 25.233980662525436,
+      "yaw": 1.570512323848871
+    },
+    "min_side_m": 0.09470449139094939,
+    "samples_intersecting_branch": 9696,
+    "method": "truth pose and chassis case corners clipped at branch mouth; external contacts scored separately for all model colliders",
+    "uses_roll_pitch": true,
+    "enlarged_case_width_plus_10mm_height_plus_20mm_min_side_m": 0.08970457085674788,
+    "pass": true
+  },
+  "fixed_camera_tf": {
+    "observed": true,
+    "violations": []
+  },
+  "finite_checks_pass": true
+}

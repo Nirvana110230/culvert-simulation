@@ -12,3 +12,6 @@ runs/
 *.vhdx
 *.tar*
 .env
+
+# 现场原件及其抽帧仅供本地建模
+/reference/real_culvert/

@@ -1,6 +1,16 @@
-# 涵洞巡检机器人仿真 · S1
+# 涵洞巡检机器人仿真 · S1.1
 
-Windows WSL2 上的 Gazebo Harmonic 物理平台。包括两套参数化涵洞、履带接触驱动、Livox Mid-360S 近似、刚体 IMU、海康相机、ROS 2 Humble 传感器桥、独立真值和冻结 FAST-LIVO2 P1 实时建图。
+真实涵洞场景用于验证 SLAM、重定位、连续定位、导航和履带底盘控制。默认场景为 `real-short`。固定前摄、Mid-360S 和 IMU 提供定位输入；独立真值用于评分。三路巡检相机、红外辅助深度图和巡检录像默认关闭。
+
+[用户操作手册](docs/S1.1/用户操作手册.md) · [正式验收报告及截图](docs/S1.1/验收报告.md) · [长期环境基准](docs/environment/real_culvert_baseline.md) · [结构化参数](config/environment/real_culvert_baseline.json)
+
+在已建好的 Windows/WSL 环境下运行代表段和 P1：
+
+```powershell
+.\wsl.ps1 -Action start -Options @('--world','real-short','--profile','low','--headless','--p1','--foreground')
+```
+
+历史 Benchmark 保留为 `01`、`03`，S1 基线提交 `3972c673459abecda1bbe1d1f8304d30fcd925aa`。以下保留原有入口。
 
 ## Windows 运行
 

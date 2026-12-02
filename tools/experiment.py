@@ -125,6 +125,7 @@ class Recorder:
         self.count = defaultdict(list)
         self.truth, self.p1, self.track, self.imu = [], [], [], []
         self.scan, self.image, self.cloud = [], [], []
+        self.scan_sample_bytes = []
         self.camera_info = None
         self.p1_cloud = None
         self.collect = False
@@ -179,8 +180,10 @@ class Recorder:
             return
         stamps = self.count['livox']
         stamps.append(self.cdr_stamp(raw))
-        if len(self.scan) >= 5 or len(stamps) not in (1, 2, 4, 7, 12):
-            return
+        if len(stamps) in (1, 2, 4, 7, 12):
+            self.scan_sample_bytes.append(raw)
+
+    def decode_scan_sample(self, raw):
         msg = deserialize_message(raw, CustomMsg)
         xyz = np.array([(p.x, p.y, p.z) for p in msg.points], dtype=np.float32)
         dt = np.array([p.offset_time for p in msg.points], dtype=np.int64)
@@ -190,7 +193,7 @@ class Recorder:
         yaw = np.arctan2(xyz[:, 1], xyz[:, 0])
         pitch = np.arcsin(xyz[:, 2]/distance)
         bins = set(zip(np.rint(np.rad2deg(yaw)).astype(int), np.rint(np.rad2deg(pitch)).astype(int)))
-        self.scan.append((dict(stamp_s=stamps[-1], header_equals_timebase=(
+        self.scan.append((dict(stamp_s=self.cdr_stamp(raw), header_equals_timebase=(
             msg.header.stamp.sec*10**9 + msg.header.stamp.nanosec == msg.timebase),
             declared_count=msg.point_num, actual_count=len(xyz), range_m=[float(min(distance)), float(max(distance))],
             frame=msg.header.frame_id, offset_values_ns=[int(t) for t in np.unique(dt)],
@@ -236,6 +239,8 @@ class Recorder:
         self.pub.publish(value)
 
     def save(self, resources, phases, complete):
+        for raw in self.scan_sample_bytes:
+            self.decode_scan_sample(raw)
         header = 't,x,y,z,qx,qy,qz,qw,vx,vy,vz,wx,wy,wz'.split(',')
         write_csv(self.out/'truth.csv', header+['phase'], self.truth)
         write_csv(self.out/'track.csv', header, self.track)

@@ -273,9 +273,55 @@ def corridor(world, scene, generator):
     return segments
 
 
-def generate(name, profile, seed, config=None):
+REALISTIC = ('real-short', 'real-full')
+WORLD_NAMES = ('01', '03', *REALISTIC)
+
+
+def scene_arguments(parser):
+    parser.add_argument('--world', choices=WORLD_NAMES, default='real-short')
+    parser.add_argument('--inspection-cameras', action='store_true', default=None,
+                        help='显式启用 PTZ、上下后摄及其红外辅助深度传感器')
+    parser.add_argument('--grade', type=float, help='dz/ds，正值为去程上坡')
+    parser.add_argument('--alignment', choices=('straight', 'gentle'))
+    parser.add_argument('--gate', choices=('open', 'closed'))
+    parser.add_argument('--water-lidar', choices=('surface', 'bottom'))
+    parser.add_argument('--water-drop', type=float, help='水材质合成额外丢失概率 [0,1]')
+    parser.add_argument('--water-noise', type=float, help='水材质合成测距噪声标准差 m')
+    parser.add_argument('--water-visible', action=argparse.BooleanOptionalAction, default=None)
+    parser.add_argument('--spawn-s', type=float)
+    parser.add_argument('--length', type=float)
+    parser.add_argument('--branch-count', type=int)
+    parser.add_argument('--branch-length', type=float)
+
+
+def scene_overrides(args):
+    keys = ('grade', 'alignment', 'gate', 'water_lidar', 'water_visible', 'spawn_s',
+            'length', 'branch_count', 'branch_length', 'water_drop', 'water_noise', 'inspection_cameras')
+    return {key: getattr(args, key) for key in keys if getattr(args, key) is not None}
+
+
+def generate(name, profile, seed, config=None, *, output_dir=None, overrides=None):
     cfg = copy.deepcopy(config) if config is not None else json.loads((ROOT/'config/s1.json').read_text())
-    scene = cfg['worlds'][name]
+    realistic = name in REALISTIC
+    if realistic:
+        from realistic_scene import scene_config
+        from realistic_robot import configure_robot
+        configure_robot(cfg)
+        values = {**cfg.get('realistic_scene', {}), **(overrides or {})}
+        cfg['inspection']['render_cameras'] = values.pop('inspection_cameras', False)
+        if not isinstance(cfg['inspection']['render_cameras'], bool):
+            raise ValueError('inspection_cameras must be boolean')
+        drop, noise = values.pop('water_drop', 0.), values.pop('water_noise', 0.)
+        if not 0 <= drop <= 1 or not math.isfinite(noise) or noise < 0:
+            raise ValueError('invalid synthetic water response')
+        cfg['lidar'].update(water_drop=drop, water_noise=noise)
+        scene = scene_config(name, values)
+        if output_dir is None:
+            raise ValueError('Realistic requires output_dir for its scene meshes')
+    else:
+        if overrides:
+            raise ValueError('场景覆盖参数仅用于 Realistic 世界')
+        scene = cfg['worlds'][name]
     options = cfg['profiles'][profile]
     cam = cfg['camera']
     scale = options['scale']
@@ -297,19 +343,34 @@ def generate(name, profile, seed, config=None):
     amb = scene['ambient']
     add(scene_el, 'ambient', (amb, amb, amb, 1))
     add(scene_el, 'background', (.17, .21, .25, 1))
-    add(scene_el, 'shadows', False)
-    for k, x in enumerate(range(1, math.ceil(scene['length']), 4)):
-        light = add(world, 'light', name=f'ceiling_{k}', type='point')
-        add(light, 'pose', (x, 0, scene['height']-.035, 0, 0, 0))
-        add(light, 'diffuse', (.80, .77, .72, 1))
-        add(light, 'specular', (.12, .12, .12, 1))
-        add(light, 'cast_shadows', False)
-        a = add(light, 'attenuation')
-        for key, value in dict(range=9, constant=.8, linear=.04, quadratic=.035).items():
-            add(a, key, value)
-    segs = corridor(world, scene, random.Random(seed))
+    add(scene_el, 'shadows', realistic)
+    if realistic:
+        from realistic_scene import build
+        segs = build(world, scene, seed, Path(output_dir))
+    else:
+        for k, x in enumerate(range(1, math.ceil(scene['length']), 4)):
+            light = add(world, 'light', name=f'ceiling_{k}', type='point')
+            add(light, 'pose', (x, 0, scene['height']-.035, 0, 0, 0))
+            add(light, 'diffuse', (.80, .77, .72, 1))
+            add(light, 'specular', (.12, .12, .12, 1))
+            add(light, 'cast_shadows', False)
+            a = add(light, 'attenuation')
+            for key, value in dict(range=9, constant=.8, linear=.04, quadratic=.035).items():
+                add(a, key, value)
+        segs = corridor(world, scene, random.Random(seed))
     transforms = frames(cfg)
-    robot(world, cfg, options, scene, transforms)
+    if realistic:
+        from realistic_robot import build_robot
+        build_robot(world, cfg, options, scene, transforms)
+        for camera_node in world.findall(".//sensor[@type='camera']/camera"):
+            camera_node.find('clip/far').text = str(scene['length'] + 40.)
+            if not scene['water_visible']:
+                add(camera_node, 'visibility_mask', 0xfffffffd)
+        if scene['water_lidar'] == 'bottom':
+            ray = world.find(".//sensor[@type='gpu_lidar']/lidar")
+            add(ray, 'visibility_mask', 0xfffffffd)
+    else:
+        robot(world, cfg, options, scene, transforms)
     add(world, 'plugin', name='culvert::TruthSystem', filename='libculvert_truth.so')
     gui = add(world, 'gui', fullscreen='0')
     camera = add(gui, 'camera', name='user_camera')
@@ -324,14 +385,15 @@ def generate(name, profile, seed, config=None):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument('--world', choices=['01', '03'], default='01')
+    scene_arguments(parser)
     parser.add_argument('--profile', choices=['standard', 'low'], default='low')
     parser.add_argument('--seed', type=int, default=42)
     parser.add_argument('--config', type=Path, default=ROOT/'config/s1.json')
     parser.add_argument('--output', type=Path, required=True)
     args = parser.parse_args()
-    tree, metadata = generate(args.world, args.profile, args.seed, json.loads(args.config.read_text()))
     args.output.mkdir(parents=True, exist_ok=True)
+    tree, metadata = generate(args.world, args.profile, args.seed, json.loads(args.config.read_text()),
+                              output_dir=args.output, overrides=scene_overrides(args))
     ET.ElementTree(tree).write(args.output/'world.sdf', encoding='utf-8', xml_declaration=True)
     (args.output/'resolved.json').write_text(json.dumps(metadata, indent=2)+'\n')
 

@@ -1,0 +1,138 @@
+{
+  "hardware": "双前灯版；双后摄追加前",
+  "run": "20261202-154123-319090",
+  "initial_gate": {
+    "samples": 80,
+    "first_s": 173.815,
+    "last_s": 174.21,
+    "acceleration_norm_mean": 9.819426674310074,
+    "max_gyro_norm": 0.00586974814384861
+  },
+  "route_distance_m": 3.073626505305316,
+  "mapping_wall_s": 26.614025395,
+  "mapping_sim_s": 20.99200000000002,
+  "RTF": 0.7887570440187452,
+  "resources": {
+    "cpu_percent": {
+      "mean": 57.29065154372733,
+      "peak": 62.30492196878752
+    },
+    "mem_mib": {
+      "mean": 6173.196120689655,
+      "peak": 6318.72265625
+    },
+    "gpu_percent": {
+      "mean": 27.821428571428573,
+      "peak": 44.0
+    },
+    "vram_mib": {
+      "mean": 501.0,
+      "peak": 501.0
+    }
+  },
+  "topics": {
+    "clock": {
+      "count": 2823,
+      "first_s": 306.801,
+      "last_s": 327.793,
+      "hz": 134.43216463414623,
+      "largest_gap_s": 0.07200000000000273,
+      "monotonic": true
+    },
+    "imu": {
+      "count": 3650,
+      "first_s": 306.795,
+      "last_s": 326.95,
+      "hz": 181.04688662862839,
+      "largest_gap_s": 0.5099999999999909,
+      "monotonic": true
+    },
+    "camera_info": {
+      "count": 210,
+      "first_s": 306.8,
+      "last_s": 327.7,
+      "hz": 10.00000000000001,
+      "largest_gap_s": 0.10000000000002274,
+      "monotonic": true
+    },
+    "image": {
+      "count": 210,
+      "first_s": 306.8,
+      "last_s": 327.7,
+      "hz": 10.00000000000001,
+      "largest_gap_s": 0.10000000000002274,
+      "monotonic": true
+    },
+    "livox": {
+      "count": 210,
+      "first_s": 306.8,
+      "last_s": 327.7,
+      "hz": 10.00000000000001,
+      "largest_gap_s": 0.10000000000002274,
+      "monotonic": true
+    },
+    "pointcloud2": {
+      "count": 210,
+      "first_s": 306.8,
+      "last_s": 327.7,
+      "hz": 10.00000000000001,
+      "largest_gap_s": 0.10000000000002274,
+      "monotonic": true
+    }
+  },
+  "p1_native_interval_sim_s": [
+    307.497,
+    327.585
+  ],
+  "p1_native_count_delta": {
+    "lidar_rx": 201,
+    "imu_rx": 4020,
+    "image_rx": 201,
+    "vio_frames": 201,
+    "visual_update_frames": 201,
+    "visual_update_steps": 2855
+  },
+  "alignment": {
+    "samples": 209,
+    "initial_alignment_only": true,
+    "rmse_m": 0.017895742551789565,
+    "median_m": 0.01449171163649122,
+    "max_m": 0.03156529393504719
+  },
+  "saved_map": {
+    "points": 13499,
+    "finite": true,
+    "unique_rgb": 1769,
+    "ranges_m": [
+      37.77938461303711,
+      2.3831095695495605,
+      15.848362922668457
+    ]
+  },
+  "stop": {
+    "bridge": {
+      "pid": 745,
+      "exit": 0
+    },
+    "gazebo": {
+      "pid": 746,
+      "exit": 0
+    },
+    "gazebo_gui": {
+      "pid": 948,
+      "exit": 0
+    },
+    "rviz": {
+      "pid": 950,
+      "exit": 0
+    },
+    "p1": {
+      "pid": 1159,
+      "exit": 0
+    },
+    "p1-rviz": {
+      "pid": 1835,
+      "exit": 0
+    }
+  }
+}

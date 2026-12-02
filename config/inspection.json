@@ -1,0 +1,21 @@
+{
+  "scope": "S1.1 straight representative segment controlled demonstration; synthetic motion and photograph settings",
+  "main_speed_mps": 0.40,
+  "branch_speed_mps": 0.28,
+  "reverse_speed_mps": 0.24,
+  "turn_rate_rps": 0.46,
+  "end_standoff_m": 0.90,
+  "branch_end_standoff_m": 0.75,
+  "short_leg_m": 3.0,
+  "representative_photo_spacing_m": 25.0,
+  "still_s": 0.60,
+  "arrival_m": 0.018,
+  "turn_arrival_rad": 0.012,
+  "wall_target_height_m": 0.83,
+  "arch_target_lateral_m": 0.65,
+  "arch_target_height_m": 1.75,
+  "ptz_reference_height_m": 0.92,
+  "max_frame_pair_skew_s": 0.22,
+  "physical_sides": {"L":"left in entrance-to-terminal centerline frame","R":"right in entrance-to-terminal centerline frame"},
+  "s2_continuous_localization_status": null
+}

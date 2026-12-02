@@ -1,0 +1,48 @@
+{
+  "robot": {
+    "length": 0.80, "width": 0.60, "height": 0.67, "case_height": 0.40,
+    "width_tolerance": 0.01, "height_tolerance": 0.02,
+    "track_width": 0.10, "track_outer_span": 0.434,
+    "effective_drive_separation": 0.334,
+    "friction": 0.72, "mass": 65, "steering_efficiency": 0.72,
+    "maximum_speed": 0.45, "maximum_yaw_rate": 0.8
+  },
+  "lidar_base_position": [0.345, 0.0, 0.84],
+  "inspection": {
+    "fixed_camera_model": "MV-CU013-A0UC",
+    "ptz_model": "ZK-TG3H8023-R",
+    "ptz_integrated_light": false,
+    "rear": {
+      "model": "DS-2CD3T86FWDV3-LS",
+      "rated_pixels_approx": 8000000, "focal_length_mm": 4,
+      "horizontal_fov_deg": 79, "vertical_fov_deg": 43.3,
+      "white_nominal_m": 30, "ir_nominal_m": 50,
+      "width": 768, "height": 432, "rate": 6,
+      "upper": {"position": [-0.374, 0.081, 0.893], "yaw_deg": 180, "down_deg": 8, "mode": "white"},
+      "lower": {"position": [-0.375, -0.081, 0.798], "yaw_deg": 180, "down_deg": 41, "mode": "white"},
+      "white": {"intensity": 2.7, "range": 30, "constant": 1.0, "linear": 0.10, "quadratic": 0.027,
+                "inner_angle": 0.46, "outer_angle": 1.46, "falloff": 0.7, "cast_shadows": true},
+      "ir": {"range": 50, "diffuse_reflectance": 0.40, "exposure": 6, "distance_scale_m": 3.0,
+             "beam_exponent": 2.5, "air_attenuation_per_m": 0.018},
+      "provenance": "用户提供两机同型号、规格、双光与参考图；上后摄看远、下后摄看近地。实际安装位置、角度、相互遮挡、光强、光束及响应未测。仿真使用独立低分辨率；合成 IR 仅模拟本机发射器与深度可见表面的往返衰减及漫反射，反射率常数、曝光和雾衰减均为占位，水面和材料的真实红外反射率未知。标称补光距离不构成现场可视距离保证。"
+    },
+    "camera": {"width": 480, "height": 320, "horizontal_fov": 1.30, "rate": 6},
+    "yaw_origin": [0, 0, 0.79], "pitch_origin": [0, 0, 0.13], "camera_offset": [0.112, 0, 0],
+    "yaw_limits": [-3.141592653589793, 3.141592653589793], "pitch_limits": [-0.60, 1.30],
+    "headlights": {
+      "enabled": true,
+      "positions": [[0.380, 0.233, 0.707], [0.380, -0.233, 0.707]],
+      "toe_out_rad": 0.07, "downward_rad": 0.09, "intensity": 3.2,
+      "range": 20, "constant": 0.9, "linear": 0.09, "quadratic": 0.028,
+      "inner_angle": 0.55, "outer_angle": 1.42, "falloff": 0.7, "cast_shadows": true
+    },
+    "provenance": {
+      "chassis": "底盘 PDF 尺寸线及用户图示；宽高公差见 robot。机箱顶自履带支承面计。",
+      "tracks": "图纸单侧 0.10 m、外缘跨度 0.434 m；几何中心距由两者相减。effective_drive_separation 独立设定，动力学尚未标定。",
+      "dynamics": "整机质量、分布、惯量、转向效率、摩擦、速度、履带细部均为仿真假设。",
+      "fixed_sensors": "前部位置为俯视图意图，安装 xyz 为仿真假设。整个传感器组作刚体平移，沿用 P1 内外参。",
+      "ptz": "图示尺寸 0.375×0.215 m，中立高度 0.67+0.35=1.02 m。零位、轴距、镜头、限位及姿态变化包络为仿真假设。",
+      "headlights": "双前灯由用户指定，车体固定；灯位、光束、强度和衰减均为仿真假设。"
+    }
+  }
+}

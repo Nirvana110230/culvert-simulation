@@ -1,0 +1,64 @@
+{
+  "default": {
+    "world": "real-short",
+    "length_m": 100.0,
+    "branch_count": 1,
+    "sensors": {
+      "lidar": "gpu_lidar",
+      "imu": "imu",
+      "camera": "camera"
+    },
+    "body_colliders": 28,
+    "lights": [
+      "headlight_0",
+      "headlight_1",
+      "rear_upper_white",
+      "rear_lower_white"
+    ],
+    "render_inspection_cameras": false,
+    "sdf_sha256": "b431ceedea9902355a199e41d616f5907fe320a26595acf57d2d7c52049aa561"
+  },
+  "optional": {
+    "world": "real-short",
+    "length_m": 100.0,
+    "branch_count": 1,
+    "sensors": {
+      "lidar": "gpu_lidar",
+      "imu": "imu",
+      "camera": "camera",
+      "rear_upper_rgb": "camera",
+      "rear_upper_depth": "depth_camera",
+      "rear_lower_rgb": "camera",
+      "rear_lower_depth": "depth_camera",
+      "inspection_camera": "camera"
+    },
+    "body_colliders": 28,
+    "lights": [
+      "headlight_0",
+      "headlight_1",
+      "rear_upper_white",
+      "rear_lower_white"
+    ],
+    "render_inspection_cameras": true,
+    "sdf_sha256": "03a7b0562a79390c105c8bd7be0c6dc4fccccfb184fe33e40f8ac333e220e835"
+  },
+  "algorithm-full": {
+    "world": "real-full",
+    "length_m": 2500.0,
+    "branch_count": 5,
+    "sensors": {
+      "lidar": "gpu_lidar",
+      "imu": "imu",
+      "camera": "camera"
+    },
+    "body_colliders": 28,
+    "lights": [
+      "headlight_0",
+      "headlight_1",
+      "rear_upper_white",
+      "rear_lower_white"
+    ],
+    "render_inspection_cameras": false,
+    "sdf_sha256": "6b68a58a013f61b6c3120bf9312b1cc04f5d7a411d506be0648c4ca62972db69"
+  }
+}
