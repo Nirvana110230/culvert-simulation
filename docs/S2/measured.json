@@ -9,6 +9,11 @@
   "small_gicp": "1.0.1",
   "S2_1": {
     "decision": "CONDITIONAL GO",
+    "decision_scope": "Short survey only",
+    "representative_survey": {
+      "decision": "NO-GO",
+      "summary": "representative_survey.json"
+    },
     "short_survey": {
       "keyframes": 34,
       "auto_loop_accepted": 2,

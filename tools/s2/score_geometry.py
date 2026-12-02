@@ -28,8 +28,11 @@ def pcd_xyz(path):
 
 
 def summarize_cloud(xyz, scene, s0, s1):
-    x, y, z = xyz.T
     grade = scene['grade']
+    all_x, all_y, all_z = xyz.T
+    near_main = ((all_x >= np.floor(s0)) & (all_x < np.ceil(s1))
+                 & (abs(all_y) <= max(.5, scene['width'] / 2 + .24)))
+    x, y, z = xyz[near_main].T
     z_local = z - grade * x
     x_bins = np.arange(np.floor(s0), np.ceil(s1) + 1)
     slices = []
@@ -51,11 +54,15 @@ def summarize_cloud(xyz, scene, s0, s1):
                                    transverse_band_p90_minus_p10_m=float(q[2] - q[0])))
     branch_walls = []
     for branch in scene['branches']:
-        depth = branch['side'] * y - scene['width'] / 2
+        depth = branch['side'] * all_y - scene['width'] / 2
+        near_branch = (abs(all_x - branch['x']) <= branch['width'] / 2 + .16) & (
+            (depth >= 0) & (depth < np.ceil(branch['length'])))
+        bx, bz, depth = all_x[near_branch], all_z[near_branch], depth[near_branch]
+        local_z = bz - grade * bx
         for lo in range(int(np.ceil(branch['length']))):
-            band = (depth >= lo) & (depth < lo + 1) & (z_local >= .26) & (z_local <= .92)
+            band = (depth >= lo) & (depth < lo + 1) & (local_z >= .26) & (local_z <= .92)
             for side in (-1, 1):
-                offset = side * (x - branch['x']) - branch['width'] / 2
+                offset = side * (bx - branch['x']) - branch['width'] / 2
                 keep = band & (abs(offset) < .16)
                 if keep.sum() >= 20:
                     q = np.quantile(offset[keep], [.10, .50, .90])

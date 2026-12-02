@@ -1,0 +1,116 @@
+{
+  "run": "20261202-211257-256348",
+  "profile": "standard",
+  "seed": 108,
+  "scene": "real-short",
+  "representative_prior_decision": "NO-GO",
+  "map_released": false,
+  "motion_completed": true,
+  "motion_distance_m": 246.11784893976022,
+  "motion_sim_s": 891.366,
+  "truth_samples": 44568,
+  "contact_heartbeats": 17828,
+  "contact_frames": 0,
+  "branch_depth_from_mouth_m": 24.233526569027486,
+  "branch_reverse_axis_travel_m": 25.21721206755121,
+  "branch_reverse_max_heading_error_deg": 0.2613190172365539,
+  "branch_min_side_clearance_m": 0.0941144971613408,
+  "terminal_chainage_m": 99.08998983346174,
+  "terminal_turn_deg": -179.35378274951262,
+  "terminal_observed_return_body_forward": true,
+  "park_x_m": 1.2519709989026084,
+  "sensor_hold_recoveries": 9,
+  "keyframes": 2067,
+  "native_geometry_points": 9000895,
+  "loops_considered": 13,
+  "loops_accepted": 0,
+  "loop_reasons": {
+    "weak_translation_direction": 9,
+    "not_converged": 5,
+    "low_bidirectional_coverage": 4,
+    "inconsistent_adjacent_scans": 3,
+    "excessive_prior_disagreement": 2
+  },
+  "direction_factors": 80,
+  "shared_planes": 0,
+  "stationary_windows_skipped_for_sparse_lio": 3,
+  "moving_windows_skipped_for_sparse_lio": 4,
+  "last_scored_pose_sim_s": 815.7,
+  "survey_end_sim_s": 894.554,
+  "unscored_tail_sim_s": 78.85399999999993,
+  "full_survey_pose_closure_measurable": false,
+  "truth_main_grade_percent": {
+    "main_outbound": 0.49999996761272053,
+    "main_forward_return": 0.5000001673451334
+  },
+  "trajectory": {
+    "p1": {
+      "longitudinal_lateral_vertical_rmse_m": [
+        3430.252128501752,
+        2414.3605787641413,
+        544.7673203140288
+      ],
+      "last_scored_relative_displacement_error_m": 28712.6270344392,
+      "branch_reverse_end_axis_error_m": 24.439146310281313,
+      "outbound_grade_percent": -0.8252740657213357,
+      "forward_return_scored_grade_percent": -17.24627999493776
+    },
+    "loop": {
+      "longitudinal_lateral_vertical_rmse_m": [
+        3430.252128501752,
+        2414.3605787641404,
+        544.7673203140274
+      ],
+      "last_scored_relative_displacement_error_m": 28712.6270344392,
+      "branch_reverse_end_axis_error_m": 24.439146310281313,
+      "outbound_grade_percent": -0.8252740657213358,
+      "forward_return_scored_grade_percent": -17.246279994937716
+    },
+    "structure": {
+      "longitudinal_lateral_vertical_rmse_m": [
+        3433.5145948854047,
+        2407.2421681690707,
+        550.391661229005
+      ],
+      "last_scored_relative_displacement_error_m": 28708.50570920425,
+      "branch_reverse_end_axis_error_m": 24.442265799835646,
+      "outbound_grade_percent": 0.024997995579032286,
+      "forward_return_scored_grade_percent": -17.443199649349097
+    }
+  },
+  "wall_geometry": {
+    "p1": {
+      "main_supported_side_slices": 31,
+      "main_supported_bin_start_x_range_m": [
+        1.0,
+        19.0
+      ],
+      "main_median_wall_band_m": 0.03188490886615991,
+      "branch_supported_side_slices": 50,
+      "branch_median_wall_band_m": 0.024056252556795686,
+      "near_reference_surface_grade_percent": 0.5596739826616492
+    },
+    "pgo": {
+      "main_supported_side_slices": 31,
+      "main_supported_bin_start_x_range_m": [
+        1.0,
+        19.0
+      ],
+      "main_median_wall_band_m": 0.03188490886615991,
+      "branch_supported_side_slices": 50,
+      "branch_median_wall_band_m": 0.024056252556795686,
+      "near_reference_surface_grade_percent": 0.5596739826616492
+    },
+    "structure": {
+      "main_supported_side_slices": 31,
+      "main_supported_bin_start_x_range_m": [
+        1.0,
+        19.0
+      ],
+      "main_median_wall_band_m": 0.03152992034879697,
+      "branch_supported_side_slices": 50,
+      "branch_median_wall_band_m": 0.024028053168088266,
+      "near_reference_surface_grade_percent": 0.7023566037792578
+    }
+  }
+}

@@ -81,6 +81,11 @@ def main():
     phase_masks = {}
     if mission_path.is_file():
         phases = json.loads(mission_path.read_text())['phases']
+        mission_end = phases[-1].get('end')
+        result['comparison_end_sim_s'] = float(time[-1])
+        result['motion_end_sim_s'] = mission_end
+        result['motion_after_last_scored_pose_s'] = (
+            max(0., mission_end - float(time[-1])) if mission_end is not None else None)
         for name, match in {
             'main_outbound': lambda n: n in ('outbound_sample', 'main_approach', 'main_to_turn')
             or n.startswith('outbound_station_'),

@@ -65,6 +65,7 @@ class Mission:
         self.pose_history = deque(maxlen=100)
         self.images = {k: deque(maxlen=5) for k in ('ptz','fixed')}
         self.photos, self.static, self.phases = [], {}, []
+        self.sensor_recoveries = []
         self.static_violations = []
         self.node.create_subscription(Clock,'/clock',self.clock,LATEST)
         self.node.create_subscription(Imu,'/s1/imu',self.imu,50)
@@ -203,6 +204,8 @@ class Mission:
             rclpy.spin_once(self.node,timeout_sec=.04)
         for stage in stages:
             begin,last_tick,still = self.t,-1,None
+            interruption = None
+            fresh_since = None
             phase = dict(name=stage.name,mode=stage.mode,start=begin,goal=stage.goal,axis=stage.axis,
                          center=stage.center,speed=stage.speed,start_estimate=self.pose.tolist())
             self.phases.append(phase)
@@ -219,8 +222,30 @@ class Mission:
                 if self.t-last_tick < .06:
                     continue
                 last_tick=self.t
-                if any(self.t-ts > .7 for ts in (self.last_imu,self.last_scan,self.last_track)):
-                    raise RuntimeError('stale motion sensor')
+                ages = {name: self.t - ts for name, ts in (
+                    ('imu', self.last_imu), ('lidar', self.last_scan), ('track', self.last_track))}
+                stale = [name for name, age in ages.items() if age > .7]
+                if stale or interruption is not None:
+                    self.command(0,0)
+                    still = None
+                    if not self.mapping_only:
+                        raise RuntimeError(f'stale motion sensor: {ages}')
+                    if interruption is None:
+                        interruption = dict(phase=stage.name, start_sim_s=self.t, initial_ages_s=ages)
+                        self.sensor_recoveries.append(interruption)
+                        print('survey hold', interruption, flush=True)
+                    if self.t - interruption['start_sim_s'] > 5.:
+                        raise RuntimeError(f'survey motion inputs did not recover: {ages}')
+                    if stale:
+                        fresh_since = None
+                    else:
+                        if fresh_since is None:
+                            fresh_since = self.t
+                        if self.t - fresh_since >= .30:
+                            interruption['end_sim_s'] = self.t
+                            print('survey inputs recovered', interruption, flush=True)
+                            interruption = fresh_since = None
+                    continue
                 self.pose_history.append((self.t,*self.pose,self.traveled))
                 a = ptz_target(stage.target,self.pose,self.scene,self.cfg)
                 v,w,done = motion(stage,self.pose,self.cfg)
@@ -288,7 +313,7 @@ def main():
             run.command(0,0)
             write_json(args.out/'mission.json',dict(route=args.route,completed=error is None,error=error,
                        phases=run.phases,gyro_bias_rps=run.gyro_bias,static_tf=run.static,
-                       static_tf_violations=run.static_violations))
+                       static_tf_violations=run.static_violations,sensor_recoveries=run.sensor_recoveries))
             run.node.destroy_node()
         if rclpy.ok():
             rclpy.shutdown()
