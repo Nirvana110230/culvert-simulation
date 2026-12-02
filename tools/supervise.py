@@ -135,6 +135,18 @@ def serve(run):
             if args['egl']:
                 gz.append('--headless-rendering')
             gz.append(str(run/'world.sdf'))
+            if args.get('capture_estimator_inputs'):
+                launch('rosbag', ['ros2', 'bag', 'record', '-p', '20',
+                       '--storage-preset-profile', 'resilient',
+                       '--qos-profile-overrides-path', str(ROOT/'config/bag_qos.yaml'),
+                       '-o', str(run/'raw_bag'), '/clock', '/tf_static', '/s1/livox/custom',
+                       '/s1/imu', '/s1/camera/image', '/s1/camera/camera_info', '/s1/p1/odom',
+                       '/s1/track/odom'])
+                deadline = time.monotonic() + 15
+                while not (run/'raw_bag/raw_bag_0.db3').exists():
+                    if proc['rosbag'].poll() is not None or time.monotonic() > deadline:
+                        raise RuntimeError('estimator input recorder did not open its database')
+                    time.sleep(.05)
             launch('bridge', [str(BRIDGE), str(run/'resolved.json')])
             launch('gazebo', gz, env=gazebo_env('gazebo'))
             if args['gui']:
@@ -142,6 +154,8 @@ def serve(run):
             if args['rviz']:
                 viewer('rviz')
             watched = ['bridge', 'gazebo']
+            if args.get('capture_estimator_inputs'):
+                watched.append('rosbag')
             if args['p1']:
                 viewer('p1')
                 if os.environ.get('S2_SIM_TIME') == '1':
@@ -222,6 +236,7 @@ def main():
     run.add_argument('--rviz', action='store_true')
     run.add_argument('--p1', action='store_true')
     if os.environ.get('S2_SIM_TIME') == '1':
+        run.add_argument('--capture-estimator-inputs', action='store_true')
         run.add_argument('--s2-prior', help='path to a completed S2.1 optimization directory')
         run.add_argument('--s2-navigation', action='store_true')
         run.add_argument('--s2-route', help='explicit directory for a validated route variant')

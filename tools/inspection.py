@@ -13,6 +13,7 @@ import time
 import cv2
 import numpy as np
 import rclpy
+from rclpy.duration import Duration
 from geometry_msgs.msg import Twist, Vector3
 from nav_msgs.msg import Odometry
 from rclpy.qos import QoSProfile, ReliabilityPolicy, qos_profile_sensor_data, DurabilityPolicy
@@ -22,6 +23,7 @@ from std_msgs.msg import Bool
 from tf2_msgs.msg import TFMessage
 
 from inspection_model import motion, plan, ptz_target, rot3, segments, wall_correction, wrap
+from s2.guard_stop_request import StopRequested, check_request
 
 ROOT = Path(__file__).resolve().parents[1]
 LATEST = QoSProfile(depth=1, reliability=ReliabilityPolicy.BEST_EFFORT)
@@ -194,10 +196,11 @@ class Mission:
         write_json(self.out/'photos.json',self.photos)
         return True
 
-    def run(self,stages,wall_cap,trace):
+    def run(self,stages,wall_cap,trace,stop_request=None):
         deadline = time.monotonic()+wall_cap
         warm_deadline = min(deadline,time.monotonic()+50)
         while not self.ready():
+            check_request(stop_request)
             if time.monotonic()>warm_deadline:
                 raise TimeoutError('startup needs clock, track, gyro, GPU LiDAR and cmd subscriber')
             self.command(0,0)
@@ -217,6 +220,7 @@ class Mission:
                 cap = 30 if stage.mode in ('photo','turn') else 15
             while True:
                 rclpy.spin_once(self.node,timeout_sec=.012)
+                check_request(stop_request)
                 if time.monotonic()>deadline or time.monotonic()-self.clock_wall>6 or self.t-begin>cap:
                     raise TimeoutError(f'{stage.name} deadline, pose={self.pose.tolist()}, sim={self.t}')
                 if self.t-last_tick < .06:
@@ -274,30 +278,41 @@ def main():
     ap.add_argument('--wall-cap',type=float,default=2400)
     ap.add_argument('--mapping-only', action='store_true',
                     help='keep representative motion and stops without inspection images or PTZ commands')
+    ap.add_argument('--stop-after-branch-return', action='store_true',
+                    help='finish the existing representative prefix after settling back in the main culvert')
+    ap.add_argument('--stop-request', type=Path, help='read a cooperative stop request from the online trial guard')
     args=ap.parse_args()
     cfg=json.loads(args.config.read_text())
     if args.mapping_only:
         cfg=json.loads((ROOT/'config/inspection.json').read_text()) | cfg
     resolved=json.loads(args.resolved.read_text())
     stages=plan(args.route,resolved,cfg)
+    if args.stop_after_branch_return:
+        if not args.mapping_only or args.route != 'representative':
+            ap.error('--stop-after-branch-return requires a representative mapping run')
+        end = next(i for i, stage in enumerate(stages) if stage.name == 'rejoin_in_main_settle')
+        stages = stages[:end + 1]
     if args.mapping_only:
         if args.route != 'representative':
             ap.error('--mapping-only requires the representative route')
         stages = [replace(stage, mode='stop') if stage.mode == 'photo' else stage for stage in stages]
     args.out.mkdir(parents=True,exist_ok=False)
     write_json(args.out/'mission_input.json',dict(route=args.route,settings=cfg,resolved=resolved,
-                                                mapping_only=args.mapping_only))
+                                                mapping_only=args.mapping_only,
+                                                stop_after_branch_return=args.stop_after_branch_return))
     recorder_command = [sys.executable,str(ROOT/'tools/inspection_record.py'),str(args.out)]
     if args.mapping_only:
         recorder_command.append('--imu')
     recorder=subprocess.Popen(recorder_command)
     run=None
     error=None
+    stopped_by_guard=None
     try:
         rclpy.init()
         run=Mission(args.out,resolved,cfg,args.mapping_only)
         deadline=time.monotonic()+15
         while not (args.out/'evaluation_ready').exists():
+            check_request(args.stop_request)
             if recorder.poll() is not None or time.monotonic()>deadline:
                 raise RuntimeError('passive evaluation process failed to start')
             time.sleep(.05)
@@ -305,21 +320,40 @@ def main():
             trace=csv.writer(stream)
             trace.writerow(['t','phase','x','y','yaw','track_traveled','measured_v','gyro_w',
                             'matched_wall_returns','command_v','command_w','ptz_yaw','ptz_pitch'])
-            run.run(stages,args.wall_cap,trace)
+            run.run(stages,args.wall_cap,trace,args.stop_request)
+    except StopRequested as exc:
+        stopped_by_guard=exc.record
+        error=str(exc)
     except (Exception,KeyboardInterrupt) as exc:
         error=repr(exc)
     finally:
-        if run:
-            run.command(0,0)
-            write_json(args.out/'mission.json',dict(route=args.route,completed=error is None,error=error,
-                       phases=run.phases,gyro_bias_rps=run.gyro_bias,static_tf=run.static,
-                       static_tf_violations=run.static_violations,sensor_recoveries=run.sensor_recoveries))
-            run.node.destroy_node()
-        if rclpy.ok():
-            rclpy.shutdown()
-        if recorder.poll() is None:
-            recorder.terminate()
-            recorder.wait(timeout=8)
+        try:
+            if run:
+                zero_published=False
+                zero_acked=None
+                try:
+                    if rclpy.ok():
+                        run.command(0,0)
+                        zero_published=True
+                        if stopped_by_guard and run.drive.get_subscription_count() > 0:
+                            zero_acked=run.drive.wait_for_all_acked(Duration(seconds=.5))
+                except Exception as exc:
+                    error=error or repr(exc)
+                    print(f'zero command cleanup: {exc!r}', file=sys.stderr)
+                report=dict(route=args.route,completed=error is None,error=error,
+                            phases=run.phases,gyro_bias_rps=run.gyro_bias,static_tf=run.static,
+                            static_tf_violations=run.static_violations,sensor_recoveries=run.sensor_recoveries)
+                if stopped_by_guard:
+                    report['guard_stop']=dict(request=stopped_by_guard, zero_published=zero_published,
+                                              zero_delivery_acknowledged=zero_acked)
+                write_json(args.out/'mission.json',report)
+                run.node.destroy_node()
+        finally:
+            if rclpy.ok():
+                rclpy.shutdown()
+            if recorder.poll() is None:
+                recorder.terminate()
+                recorder.wait(timeout=8)
     if run:
         subprocess.run([sys.executable,str(ROOT/'tools/inspection_score.py'),str(args.out)],check=True)
     if error:

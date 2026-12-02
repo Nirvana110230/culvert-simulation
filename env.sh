@@ -6,6 +6,7 @@ export ROS_DOMAIN_ID=86 ROS_LOCALHOST_ONLY=1
 if [[ ${S2_SIM_TIME:-0} == 1 ]]; then
   export ROS_DOMAIN_ID=87
 fi
+export ROS_DOMAIN_ID="${S1_ROS_DOMAIN_OVERRIDE:-$ROS_DOMAIN_ID}"
 export GZ_PARTITION="culvert_s1_${ROS_DOMAIN_ID}_$(id -u)" GZ_IP=127.0.0.1
 export QT_QPA_PLATFORM="${QT_QPA_PLATFORM:-xcb}"
 if [[ -e /dev/dxg ]]; then

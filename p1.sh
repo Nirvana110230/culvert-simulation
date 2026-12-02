@@ -35,8 +35,9 @@ case "${1:-}" in
     ;;
   run)
     run="$(realpath "${2:?missing run directory}")"
+    binary="${S1_P1_BINARY_OVERRIDE:-$p1_workspace/install/lib/fast_livo/fastlivo_mapping}"
     [[ -f "$run/resolved.json" ]]
-    [[ -x "$p1_workspace/install/lib/fast_livo/fastlivo_mapping" ]] ||
+    [[ -x "$binary" ]] ||
       { echo "请先执行 p1.sh build"; exit 2; }
     set +u
     if [[ -f "$p1_workspace/install/local_setup.bash" ]]; then
@@ -58,18 +59,29 @@ case "${1:-}" in
       export FAST_LIVO2_SESSION_ID="${run##*/}"
       export FAST_LIVO2_GRAVITY_DIR="$(pwd -P)"
       export FAST_LIVO2_CONFIG_SHA256="$(sha256sum "$run/p1/p1.yaml" | cut -d' ' -f1)"
-      export FAST_LIVO2_ALGORITHM_SHA256="$(cut -d' ' -f1 "$p1_workspace/binary.sha256")"
+      if [[ -n ${S1_P1_BINARY_OVERRIDE:-} ]]; then
+        export FAST_LIVO2_ALGORITHM_SHA256="$(sha256sum "$binary" | cut -d' ' -f1)"
+      else
+        export FAST_LIVO2_ALGORITHM_SHA256="$(cut -d' ' -f1 "$p1_workspace/binary.sha256")"
+      fi
       if [[ ${S2_SAVE_KEYFRAMES:-1} == 1 ]]; then
         export FAST_LIVO_KEYFRAMES="$run/p1/keyframes"
         export FAST_LIVO_DIAGNOSTICS_DIR="$run/p1/diagnostics"
       fi
     fi
     export OMP_NUM_THREADS="${S1_P1_THREADS:-3}"
-    exec "$p1_workspace/install/lib/fast_livo/fastlivo_mapping" --ros-args \
+    overrides=()
+    if [[ -n ${S1_P1_MIN_UPDATE_PATCHES:-} ]]; then
+      [[ $S1_P1_MIN_UPDATE_PATCHES =~ ^[0-9]+$ ]] || exit 2
+      overrides=(-p "vio.min_update_patches:=$S1_P1_MIN_UPDATE_PATCHES")
+      printf 'binary=%s\nsha256=%s\n%s\n' "$binary" "$FAST_LIVO2_ALGORITHM_SHA256" \
+        "vio.min_update_patches=$S1_P1_MIN_UPDATE_PATCHES" > launch_selection.txt
+    fi
+    exec "$binary" --ros-args \
       --params-file "$run/p1/p1.yaml" \
       -r /aft_mapped_to_init:=/s1/p1/odom -r /cloud_registered:=/s1/p1/cloud \
       -r /path:=/s1/p1/path -r /rgb_img:=/s1/p1/debug_image \
-      -r /tf:=/s1/p1/tf -r /tf_static:=/s1/p1/tf_static
+      -r /tf:=/s1/p1/tf -r /tf_static:=/s1/p1/tf_static "${overrides[@]}"
     ;;
   *)
     echo "用法：bash p1.sh fetch | build | run <运行目录>"
