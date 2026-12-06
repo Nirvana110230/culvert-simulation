@@ -1,5 +1,16 @@
 # 涵洞巡检机器人仿真 · S1
 
+## 已归档分支与项目边界
+
+| 入口 | 用途 |
+| --- | --- |
+| [S1.1](https://github.com/Nirvana110230/culvert-simulation/tree/codex/s1.1-real-culvert) | 代表段、传感器与场景基准 |
+| [S2](https://github.com/Nirvana110230/culvert-simulation/tree/codex/s2-full-stack-sil) | 第二代软件在环、任务动作与重建流程 |
+| [S2 估计诊断](https://github.com/Nirvana110230/culvert-simulation/tree/codex/fast-livo2-s2-estimation-diagnostics) | 估计异常与停止证据 |
+
+S2 的 FAST-LIVO2 和 GICP 输入依赖由其分支清单固定。第三代 FAST-LIO2 RC1、Lite 定位和 V3-EVAL 独立验收。仿真真值用于评分，真实运动许可保持关闭。
+
+
 Windows WSL2 上的 Gazebo Harmonic 物理平台。包括两套参数化涵洞、履带接触驱动、Livox Mid-360S 近似、刚体 IMU、海康相机、ROS 2 Humble 传感器桥、独立真值和冻结 FAST-LIVO2 P1 实时建图。
 
 ## Windows 运行
